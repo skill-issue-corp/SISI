@@ -41,7 +41,7 @@ public sealed partial class MoverController : SharedMoverController
         // <Goob>
         Subs.CVar(_cfg, CCVars.ToggleWalk, x => _toggleWalk = x, true);
         // update it when it changes, don't raise the event on start
-        Subs.CVar(_cfg, GoobCVars.DefaultWalk, x => { _defaultWalk = x; RaiseNetworkEvent(new UpdateInputCVarsMessage()); });
+        Subs.CVar(_cfg, GoobCVars.DefaultWalk, OnDefaultWalkChanged); // SIS-Replay_fix // SIS-TODO: Порт фикса реплеев Травме
         _defaultWalk = _cfg.GetCVar(GoobCVars.DefaultWalk);
         // </Goob>
     }
