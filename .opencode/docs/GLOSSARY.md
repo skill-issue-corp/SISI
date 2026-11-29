@@ -73,6 +73,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | pipenet | сеть труб |
 | pressure suit | гермокостюм |
 | reflection | отражение |
+| roll of gauze | марлевый бинт |
 | salvage | утилизатор |
 | scurret | слизнекотик |
 | security cadet | кадет сб |
