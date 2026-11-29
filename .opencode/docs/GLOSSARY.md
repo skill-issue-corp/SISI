@@ -2,7 +2,7 @@
 
 Use the listed Russian terms without substituting synonyms. Match source capitalization and inflect for case, gender and number as needed. For `internals`, choose by context. Transliterate codex names that cannot be translated.
 
-Keep these spellings unchanged: EVA, DEBUG, NT, NanoTrasen.
+Keep these spellings unchanged: EVA, debug, NT, NanoTrasen.
 
 For weapon names, translate generic descriptions and weapon types (`double-barreled shotgun` → `двуствольный дробовик`). Keep model names and designations in their original spelling (`Lecter` → `Lecter`, `WT550` → `WT550`), even if an older Russian localization transliterates them. In a name containing both, translate the descriptive part (`Lecter rifle` → `винтовка Lecter`).
 

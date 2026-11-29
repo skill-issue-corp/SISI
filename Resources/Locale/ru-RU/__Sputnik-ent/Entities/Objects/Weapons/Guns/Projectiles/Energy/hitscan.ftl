@@ -43,10 +43,10 @@ ent-Pulse = синий высокоэнергетический лазерный
 ent-RedShuttleLaser = красный лазерный луч шаттла
     .desc = { ent-LaserHitscanBase.desc }
 
-ent-DebugLaser = отладочный лазерный луч
+ent-DebugLaser = лазерный debug-луч
     .desc = { ent-LaserHitscanBase.desc }
     .suffix = DEBUG
 
-ent-DebugLaserGib = отладочный луч гибания
+ent-DebugLaserGib = debug-луч гибания
     .desc = { ent-DebugLaser.desc }
     .suffix = DEBUG

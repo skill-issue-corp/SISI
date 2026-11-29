@@ -8,7 +8,7 @@ ent-ExecutiveBriefcase = { ent-ExecutiveBriefcaseEmpty }
 
 ent-ExecutiveBriefcaseDebug = { ent-ExecutiveBriefcaseEmpty }
     .desc = { ent-ExecutiveBriefcaseEmpty.desc }
-    .suffix = DEBUG
+    .suffix = Debug
 
 ent-StorePresetNTR = { "" }
     .desc = { "" }

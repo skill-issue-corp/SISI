@@ -30,7 +30,7 @@ verb-self-target-pronoun = Вы
 # verb categories & common verbs. These appear across multiple systems, so they may as well go here.
 
 verb-categories-admin = Администрирование
-verb-categories-debug = Отладка
+verb-categories-debug = Debug
 verb-categories-examine = Осмотреть
 verb-categories-eject = Извлечь
 verb-categories-insert = Вставить

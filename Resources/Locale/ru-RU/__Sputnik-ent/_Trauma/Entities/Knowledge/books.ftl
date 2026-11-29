@@ -6,7 +6,7 @@ ent-BookSkillbook = { ent-BaseItem }
 
 ent-BookDebug = Путеводитель Автостопщика по Галактике
     .desc = Научит вас всему.
-    .suffix = DEBUG
+    .suffix = debug
 
 ent-BookSchematic = чертёж
     .desc = { ent-BookSkillbook.desc }

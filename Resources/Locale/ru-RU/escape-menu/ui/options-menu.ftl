@@ -232,7 +232,7 @@ ui-options-function-editor-flip-object = Перевернуть
 ui-options-function-editor-copy-object = Копировать
 
 ui-options-function-show-debug-console = Открыть Консоль
-ui-options-function-show-debug-monitors = Показать Мониторы DEBUG
+ui-options-function-show-debug-monitors = Показать Debug-Мониторы
 ui-options-function-inspect-entity = Осмотреть Сущность
 ui-options-function-inspect-entity-tooltip = Открыть окно ViewVariables для сущности, на которую указывает курсор.
 ui-options-function-inspect-server-component = Осмотреть Серверный Компонент

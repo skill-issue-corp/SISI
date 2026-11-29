@@ -3,7 +3,7 @@ ent-BaseXenoArtifactStructure = артефакт
 
 ent-DummyArtifactStructure = артефакт
     .desc = { ent-BaseXenoArtifactStructure.desc }
-    .suffix = Отладка
+    .suffix = Debug
 
 ent-ComplexXenoArtifact = { ent-BaseXenoArtifactStructure }
     .desc = { ent-BaseXenoArtifactStructure.desc }

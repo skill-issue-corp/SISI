@@ -4,7 +4,7 @@ ent-DiseaseBehaviorDebug = { ent-DiseaseBehaviorBase }
 ent-DiseaseBehaviorTurboCancer = турборак
     .desc = Со временем наносит генетический и дробящий урон. За очень короткое время.
 
-ent-DiseaseBehaviorSpreadDebug = DEBUG-распространение
+ent-DiseaseBehaviorSpreadDebug = debug-распространение
     .desc = Чума.
 
 ent-DiseaseBehaviorForceSpreadDebug = омега-распространение

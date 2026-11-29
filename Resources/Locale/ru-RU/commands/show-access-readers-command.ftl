@@ -6,4 +6,4 @@ cmd-showaccessreaders-help =
     +Набор [Индекс]: [Имя Тега]| Тег в наборе доступа (для пропуска нужен каждый тег из набора)
     +Ключ [StationUid]: [StationRecordKeyId] | Разрешённый StationRecordKey
     -Тег [Имя Тега] | Запрещённый тег (имеет приоритет над остальными разрешениями)
-cmd-showaccessreaders-status = Оверлей отладки считывателей доступа установлен на {$status}.
+cmd-showaccessreaders-status = debug-оверлей считывателей доступа установлен на {$status}.

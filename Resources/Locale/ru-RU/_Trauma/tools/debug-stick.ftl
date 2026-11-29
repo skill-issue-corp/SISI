@@ -1,1 +1,1 @@
-debug-effect-stick-window-title = DEBUG-Палочка Эффектов
+debug-effect-stick-window-title = Debug-Палочка Эффектов

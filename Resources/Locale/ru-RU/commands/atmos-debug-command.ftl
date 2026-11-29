@@ -4,13 +4,13 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-cmd-atvrange-desc = Задаёт диапазон отладки атмосферы (два числа с плавающей точкой: начало [красный] и конец [синий])
+cmd-atvrange-desc = Задаёт диапазон debug-режима атмосферы (два числа с плавающей точкой: начало [красный] и конец [синий])
 cmd-atvrange-help = Использование: {$command} <start> <end>
 cmd-atvrange-error-start = Некорректное число НАЧАЛА
 cmd-atvrange-error-end = Некорректное число КОНЦА
 cmd-atvrange-error-zero = Масштаб не может быть нулевым, иначе в AtmosDebugOverlay произойдёт деление на ноль.
 
-cmd-atvmode-desc = Устанавливает режим отладки атмосферы. Масштаб сбрасывается автоматически.
+cmd-atvmode-desc = Устанавливает режим debug для атмосферы. Масштаб сбрасывается автоматически.
 cmd-atvmode-help = Использование: {$command} <TotalMoles/GasMoles/Temperature> [<gas ID (for GasMoles)>]
 cmd-atvmode-error-invalid = Недопустимый режим
 cmd-atvmode-error-target-gas = Для этого режима нужно указать целевой газ.

@@ -1,6 +1,6 @@
 # Uplink
-store-category-debug = категория отладки
-store-category-debug2 = категория отладки 2
+store-category-debug = категория debug
+store-category-debug2 = категория debug 2
 store-category-weapons = Вооружение
 store-category-ammo = Боеприпасы
 store-category-explosives = Взрывчатка

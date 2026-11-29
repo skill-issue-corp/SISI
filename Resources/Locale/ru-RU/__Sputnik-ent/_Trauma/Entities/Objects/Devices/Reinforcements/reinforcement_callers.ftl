@@ -11,4 +11,4 @@ ent-ReinforcementCallerHoP = { ent-BaseReinforcementCaller }
 
 ent-DebugReinforcementCaller = { ent-BaseReinforcementCaller }
     .desc = { ent-BaseReinforcementCaller.desc }
-    .suffix = DEBUG
+    .suffix = Debug
