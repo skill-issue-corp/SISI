@@ -70,20 +70,22 @@ ent-OrganBaseLiver = печень
 ent-OrganBaseKidneys = почки
     .desc = { ent-OrganBase.desc }
 
-ent-OrganSpriteHumanInternal = { "" }
-    .desc = { "" }
+# SIS-Start
+ent-OrganSpriteHumanInternal = внутренний орган
+    .desc = { ent-OrganBaseChildInternal.desc }
 
-ent-OrganBaseHeadSexed = { "" }
-    .desc = { "" }
+ent-OrganBaseHeadSexed = голова
+    .desc = Верхняя часть тела.
 
-ent-OrganBaseTorsoSexed = { "" }
-    .desc = { "" }
+ent-OrganBaseTorsoSexed = торс
+    .desc = Основная часть тела.
 
-ent-OrganBaseParent = { "" }
-    .desc = { "" }
+ent-OrganBaseParent = { ent-OrganBase }
+    .desc = Часть тела, к которой крепятся другие органы.
 
-ent-OrganBaseChildExternal = { "" }
-    .desc = { "" }
+ent-OrganBaseChildExternal = { ent-OrganBaseExternal }
+    .desc = Наружная часть тела.
 
-ent-OrganBaseChildInternal = { "" }
-    .desc = { "" }
+ent-OrganBaseChildInternal = { ent-OrganBase }
+    .desc = Орган, расположенный внутри тела.
+# SIS-End
