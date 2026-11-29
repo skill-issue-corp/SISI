@@ -19,10 +19,10 @@ ent-RandomHumanoidVisitorRD = роль призрака: прибывший НР
 ent-RandomHumanoidVisitorQM = роль призрака: прибывший КМ
     .desc = { "" }
 
-ent-RandomHumanoidVisitorSecurityCadet = роль призрака: прибывший курсант службы безопасности
+ent-RandomHumanoidVisitorSecurityCadet = роль призрака: прибывший кадет сб
     .desc = { "" }
 
-ent-RandomHumanoidVisitorSecurityOfficer = роль призрака: прибывший офицер службы безопасности
+ent-RandomHumanoidVisitorSecurityOfficer = роль призрака: прибывший офицер сб
     .desc = { "" }
 
 ent-RandomHumanoidVisitorDetective = роль призрака: прибывший детектив
@@ -46,7 +46,7 @@ ent-RandomHumanoidVisitorTechnicalAssistant = роль призрака: при�
 ent-RandomHumanoidVisitorEngineer = роль призрака: прибывший инженер
     .desc = { "" }
 
-ent-RandomHumanoidVisitorMedicalIntern = роль призрака: прибывший медицинский интерн
+ent-RandomHumanoidVisitorMedicalIntern = роль призрака: прибывший интерн
     .desc = { "" }
 
 ent-RandomHumanoidVisitorMedicalDoctor = роль призрака: прибывший врач

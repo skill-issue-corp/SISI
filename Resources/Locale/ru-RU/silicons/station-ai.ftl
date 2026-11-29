@@ -9,8 +9,8 @@
 
 # General
 ai-wire-snipped = Один из проводов ваших систем перерезан в {$source}.
-wire-name-ai-vision-light = AIV
-wire-name-ai-act-light = AIA
+wire-name-ai-vision-light = ИИВ
+wire-name-ai-act-light = ИИС
 station-ai-takeover = ИИ перехватывает управление
 station-ai-eye-name = Глаз ИИ - {$name}
 station-ai-has-no-power-for-upload = Ошибка загрузки - ядро ИИ обесточено.

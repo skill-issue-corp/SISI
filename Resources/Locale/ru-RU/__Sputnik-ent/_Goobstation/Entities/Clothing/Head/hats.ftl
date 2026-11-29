@@ -10,8 +10,8 @@ ent-ClothingHeadHatPropellerFlipped = { ent-ClothingHeadHatPropeller }
 ent-ClothingHeadHatImam = головной убор имама
     .desc = Хвала Аллаху.
 
-ent-ClothingHeadHatBeretHeadOfSecurityAdvanced = парадный берет главы службы безопасности
-    .desc = Особенно пышный позолоченный берет для Главы Службы Безопасности.
+ent-ClothingHeadHatBeretHeadOfSecurityAdvanced = парадный берет главы сб
+    .desc = Особенно пышный позолоченный берет для Главы СБ.
 
 ent-ClothingHeadHatBeretSeniorBotanist = ботанический берет
     .desc = Зелёный берет с маленьким синим цветком, который выдают опытным ботаникам.

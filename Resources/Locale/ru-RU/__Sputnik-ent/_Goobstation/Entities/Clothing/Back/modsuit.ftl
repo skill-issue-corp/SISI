@@ -17,8 +17,8 @@ ent-ClothingModsuitSecurity = блок управления модсьютом �
 ent-ClothingModsuitSecurityPowerCell = { ent-ClothingModsuitSecurity }
     .desc = { ent-ClothingModsuitSecurity.desc }
 
-ent-ClothingModsuitHeadOfSecurity = блок управления модсьютом главы службы безопасности «бастион»
-    .desc = Робастный блок управления модульным МЕГАскафандром для главы службы безопасности.
+ent-ClothingModsuitHeadOfSecurity = блок управления модсьютом главы сб «бастион»
+    .desc = Робастный блок управления модульным МЕГАскафандром для главы сб.
 
 ent-ClothingModsuitHeadOfSecurityPowerCell = { ent-ClothingModsuitHeadOfSecurity }
     .desc = { ent-ClothingModsuitHeadOfSecurity.desc }

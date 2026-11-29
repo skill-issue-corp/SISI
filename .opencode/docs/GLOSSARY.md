@@ -2,7 +2,7 @@
 
 Use the listed Russian terms without substituting synonyms. Match source capitalization and inflect for case, gender and number as needed. For `internals`, choose by context. Transliterate codex names that cannot be translated.
 
-Keep these spellings unchanged: EVA, DEBUG, NT, NanoTrasen.
+Keep these spellings unchanged: EVA, debug, NT, NanoTrasen.
 
 For weapon names, translate generic descriptions and weapon types (`double-barreled shotgun` → `двуствольный дробовик`). Keep model names and designations in their original spelling (`Lecter` → `Lecter`, `WT550` → `WT550`), even if an older Russian localization transliterates them. In a name containing both, translate the descriptive part (`Lecter rifle` → `винтовка Lecter`).
 
@@ -18,6 +18,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | bluespace | блюспейс |
 | bola | бола |
 | brigmedic | бригмедик |
+| cadet | кадет |
 | CBURN | РХБЗЗ |
 | CentComm | ЦК |
 | central command | центральное командование |
@@ -33,6 +34,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | DO NOT MAP | НЕ МАППИТЬ |
 | eldritch essence | потусторонняя эссенция |
 | emitter | эмиттер |
+| enhanced / improved / upgraded (clothing and armor) | усиленный |
 | ERT | ОБР |
 | flesh mimic | мимик плоти |
 | flesh stalker | гончий плоти |
@@ -43,8 +45,11 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | gas mixer/filter | газовый смеситель / фильтр |
 | ghoul | гуль |
 | greytider | грейтайдер |
+| gripper gloves / retrieval gloves | перчатки захвата |
 | grounding rod | заземляющий стержень |
+| guidebook | руководство |
 | hardsuit | скафандр |
+| head of security | глава сб |
 | head revolutionary | глава революции |
 | hitscan | хитскан |
 | holoparasite | голопаразит |
@@ -55,6 +60,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | intent | интент |
 | internals | кислородное снаряжение / баллон |
 | jaunt | рывок |
+| manifest | манифест |
 | mansus grasp | хватка мансуса |
 | miltech | милтех |
 | mindshield | щит разума |
@@ -64,13 +70,18 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | nitrous oxide | оксид азота |
 | nuclear operative | ядерный оперативник |
 | nuclear authentication disk | диск ядерной аутентификации |
+| overlay | оверлей |
 | PDA | КПК |
 | pinpointer | пинпоинтер |
 | pipenet | сеть труб |
 | pressure suit | гермокостюм |
 | reflection | отражение |
+| roll of gauze | марлевый бинт |
 | salvage | утилизатор |
 | scurret | слизнекотик |
+| security cadet | кадет сб |
+| security clown | клоун сб |
+| security officer | офицер сб |
 | shadowling | тенеморф |
 | shield ripper | разрушитель щита |
 | silicon | синтетик |
@@ -84,9 +95,13 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | tesla coil | катушка теслы |
 | teslaloose | теслалуз |
 | tider | тайдер |
+| token | токен |
 | uplink | аплинк |
 | valid | валид |
+| -Vend (vending machine names) | -Мат |
+| Vendomat | Вендомат |
 | voiceless dead | безмолвный мертвец |
+| warp (teleportation) | телепорт |
 | waste network | сеть отходов |
 | wound | рана |
 | wraith | фантом |
@@ -205,6 +220,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | lavaland | лаваленд |
 | lesser form | форма обезьяны |
 | ling | линг |
+| log | логи |
 | loneop / lone op | лон / лон оп |
 | lord singuloth | лорд сингулот |
 | lunarmind | лунный разум |
@@ -214,6 +230,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | mansus link | связь мансуса |
 | maroon (objective) | не дать покинуть станцию |
 | medbay / med bay | медотсек / медбей |
+| medical intern | интерн |
 | midround | мидраунд |
 | mime malaise | мимическая апатия |
 | minebot | майнбот |

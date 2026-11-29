@@ -129,7 +129,7 @@ figurines-detective-1 = Это сделал дворецкий.
 figurines-detective-2 = После этого мне нужен виски.
 figurines-detective-3 = Волокна хамелеона? Как сюда попал хамелеон?
 figurines-detective-4 = Вперёд, вперёд, гаджет!
-figurines-detective-5 = Конечно я проверил журналы шлюзов!
+figurines-detective-5 = Конечно я проверил логи шлюзов!
 
 figurines-security-1 = Я – закон!
 figurines-security-2 = Вы нарушили статью 1984.

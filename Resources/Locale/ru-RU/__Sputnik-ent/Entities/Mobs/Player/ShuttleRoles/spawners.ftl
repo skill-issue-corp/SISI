@@ -13,7 +13,7 @@ ent-VisitorCMOSpawner = точка спавна прибывшего главн�
 ent-VisitorHOPSpawner = точка спавна прибывшего главы персонала
     .desc = { ent-MarkerBase.desc }
 
-ent-VisitorHOSSpawner = точка спавна прибывшего главы службы безопасности
+ent-VisitorHOSSpawner = точка спавна прибывшего главы сб
     .desc = { ent-MarkerBase.desc }
 
 ent-VisitorRDSpawner = точка спавна прибывшего научного руководителя
@@ -25,10 +25,10 @@ ent-VisitorQMSpawner = точка спавна прибывшего кварти
 ent-SecurityVisitorSpawner = точка спавна посетителя из службы безопасности
     .desc = { ent-MarkerBase.desc }
 
-ent-VisitorSecurityCadetSpawner = точка спавна прибывшего курсанта службы безопасности
+ent-VisitorSecurityCadetSpawner = точка спавна прибывшего кадета сб
     .desc = { ent-MarkerBase.desc }
 
-ent-VisitorSecurityOfficerSpawner = точка спавна прибывшего офицера службы безопасности
+ent-VisitorSecurityOfficerSpawner = точка спавна прибывшего офицера сб
     .desc = { ent-MarkerBase.desc }
 
 ent-VisitorDetective = точка спавна прибывшего детектива
@@ -64,7 +64,7 @@ ent-VisitingMedicalSpawner = точка спавна посетителя из �
 ent-VisitorChemistSpawner = точка спавна прибывшего химика
     .desc = { ent-MarkerBase.desc }
 
-ent-VisitorMedicalInternSpawner = точка спавна прибывшего медицинского интерна
+ent-VisitorMedicalInternSpawner = точка спавна прибывшего интерна
     .desc = { ent-MarkerBase.desc }
 
 ent-VisitorMedicalDoctorSpawner = точка спавна прибывшего врача

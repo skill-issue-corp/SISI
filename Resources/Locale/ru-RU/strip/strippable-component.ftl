@@ -26,7 +26,7 @@ strippable-component-alert-owner-insert-hand = {CAPITALIZE($user)} кладёт 
 strippable-component-alert-owner-interact = {CAPITALIZE($user)} возится с вашим снаряжением: {$item}!
 
 # StripVerb
-strip-verb-get-data-text = Снять экипировку
+strip-verb-get-data-text = Обыскать
 strip-all-verb-get-data-text = Снять Всю Экипировку
 
 ## UI

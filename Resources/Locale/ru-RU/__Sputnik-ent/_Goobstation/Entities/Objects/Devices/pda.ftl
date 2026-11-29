@@ -25,7 +25,7 @@ ent-HighCommandPDA = КПК верховного командующего
 ent-VirologistPDA = КПК вирусолога
     .desc = Вы не уверены, что к нему безопасно прикасаться.
 
-ent-SecurityClownPDA = КПК клоуна службы безопасности
+ent-SecurityClownPDA = КПК клоуна сб
     .desc = У кого в службе безопасности розовый КПК?
 
 ent-CommandMaidPDA = КПК командной горничной

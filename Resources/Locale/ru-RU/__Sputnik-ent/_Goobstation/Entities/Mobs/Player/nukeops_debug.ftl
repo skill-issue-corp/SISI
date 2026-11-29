@@ -1,20 +1,20 @@
-ent-MobHumanLoneNuclearOperativeSuitDebug = Одиночный Оперативник в Скафандре DEBUG
+ent-MobHumanLoneNuclearOperativeSuitDebug = Одиночный Оперативник в Скафандре Debug
     .desc = { ent-MobHuman.desc }
 
-ent-MobHumanLoneNuclearOperativeSuitEliteDebug = Одиночный Оперативник в Элитном Скафандре DEBUG
+ent-MobHumanLoneNuclearOperativeSuitEliteDebug = Одиночный Оперативник в Элитном Скафандре Debug
     .desc = { ent-MobHuman.desc }
 
-ent-MobHumanLoneNuclearOperativeSuitJuggDebug = Одиночный Оперативник в Скафандре Джаггернаута DEBUG
+ent-MobHumanLoneNuclearOperativeSuitJuggDebug = Одиночный Оперативник в Скафандре Джаггернаута Debug
     .desc = { ent-MobHuman.desc }
 
-ent-MobHumanLoneNuclearOperativeSuitCommanderDebug = Одиночный Оперативник в Командирском Скафандре DEBUG
+ent-MobHumanLoneNuclearOperativeSuitCommanderDebug = Одиночный Оперативник в Командирском Скафандре Debug
     .desc = { ent-MobHuman.desc }
 
-ent-MobHumanLoneNuclearOperativeSuitStealthDebug = Одиночный Оперативник в Скафандре Скрытности DEBUG
+ent-MobHumanLoneNuclearOperativeSuitStealthDebug = Одиночный Оперативник в Скафандре Скрытности Debug
     .desc = { ent-MobHuman.desc }
 
-ent-MobHumanLoneNuclearOperativeSuitMedicDebug = Одиночный Оперативник в Медицинском Скафандре DEBUG
+ent-MobHumanLoneNuclearOperativeSuitMedicDebug = Одиночный Оперативник в Медицинском Скафандре Debug
     .desc = { ent-MobHuman.desc }
 
-ent-MobHumanLoneNuclearOperativeSuitDreadDebug = Одиночный Оперативник в Скафандре «Ужас» DEBUG
+ent-MobHumanLoneNuclearOperativeSuitDreadDebug = Одиночный Оперативник в Скафандре «Ужас» Debug
     .desc = { ent-MobHuman.desc }

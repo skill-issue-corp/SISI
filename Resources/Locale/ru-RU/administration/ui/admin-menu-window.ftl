@@ -13,7 +13,7 @@
 
 admin-menu-title = Меню Администратора
 admin-menu-admin-tab = Админ
-admin-menu-adminbus-tab = Админбас
+admin-menu-adminbus-tab = Админабуз
 admin-menu-atmos-tab = Атмос
 admin-menu-round-tab = Раунд
 admin-menu-server-tab = Сервер

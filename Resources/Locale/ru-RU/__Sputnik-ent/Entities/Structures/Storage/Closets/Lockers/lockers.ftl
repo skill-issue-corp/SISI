@@ -66,7 +66,7 @@ ent-LockerResearchDirector = шкаф научного руководителя
 ent-LockerScientist = шкаф учёного
     .desc = { ent-LockerBase.desc }
 
-ent-LockerHeadOfSecurity = шкаф главы службы безопасности
+ent-LockerHeadOfSecurity = шкаф главы сб
     .desc = { ent-LockerBase.desc }
 
 ent-LockerWarden = шкаф смотрителя
@@ -75,7 +75,7 @@ ent-LockerWarden = шкаф смотрителя
 ent-LockerBrigmedic = шкаф бригмедика
     .desc = { ent-LockerBase.desc }
 
-ent-LockerSecurity = шкаф офицера службы безопасности
+ent-LockerSecurity = шкаф офицера сб
     .desc = { ent-LockerBase.desc }
 
 ent-GunSafe = оружейный сейф

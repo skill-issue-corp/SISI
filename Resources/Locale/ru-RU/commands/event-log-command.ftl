@@ -1,2 +1,2 @@
-cmd-eventlog-desc = Открывает окно записи события в журнал.
+cmd-eventlog-desc = Открывает окно для записи события в логи.
 cmd-eventlog-help = Использование: eventlog

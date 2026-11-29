@@ -23,7 +23,7 @@ ent-ClothingUniformJumpsuitColorDarkGreen = тёмно-зелёный комби
     .desc = Обычный тёмно-зелёный комбинезон без знаков различия.
 
 ent-ClothingUniformJumpsuitColorOrange = оранжевый комбинезон
-    .desc = Не носите рядом с параноидальными офицерами службы безопасности.
+    .desc = Не носите рядом с параноидальными офицерами сб.
 
 ent-ClothingUniformJumpsuitColorPink = розовый комбинезон
     .desc = Достаточно одного взгляда, чтобы почувствовать себя [italic]великолепно[/italic].

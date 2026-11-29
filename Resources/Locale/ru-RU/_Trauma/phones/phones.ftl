@@ -6,7 +6,7 @@ phone-speakerphone = Переключить громкую связь
 phone-speakerphone-message = Включить или выключить громкую связь телефона
 phone-speakerphone-onoff = Громкая связь: {$status}.
 
-phone-speak = {$name} говорит: «{$message}»
+phone-speak = {$name} говорит: {$message}
 
 phone-menu-title = Телефон
 

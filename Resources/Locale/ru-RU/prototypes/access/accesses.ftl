@@ -23,7 +23,7 @@ id-card-access-level-head-of-personnel = Глава Персонала
 id-card-access-level-cryogenics = Криогеника
 id-card-access-level-emergency-shuttle-repeal = Отмена Всех Вызовов Эвак. Шаттла
 
-id-card-access-level-head-of-security = Глава Службы Безопасности
+id-card-access-level-head-of-security = Глава СБ
 id-card-access-level-security = Служба Безопасности
 id-card-access-level-armory = Оружейная
 id-card-access-level-brig = Бриг

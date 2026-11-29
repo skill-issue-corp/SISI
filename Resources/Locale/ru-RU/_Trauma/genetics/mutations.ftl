@@ -33,7 +33,7 @@ MutationMindReader-popup-not-evil = Что с этим человеком не �
 MutationMindReader-popup-plunge = Вы погружаетесь в разум {$target}...
 MutationMindReader-popup-alert = Вы чувствуете, как в ваш разум проникает что-то чужое.
 MutationMindReader-popup-messages = Вы улавливаете обрывки воспоминаний. Это {POSS-ADJ($target)} прошлые разговоры...
-MutationMindReader-popup-message-format = «{$message}»
+MutationMindReader-popup-message-format = "{$message}"
 MutationMindReader-popup-combat-mode = Вы выясняете, что {POSS-ADJ($target)} интент — {$combat ->
     [true] навредить
     *[false] помочь

@@ -22,7 +22,7 @@ ent-VendingMachineBoozeSyndicate = Ушиб-О-Мат
 ent-VendingMachineCart = ПиТех
     .desc = Автомат ПиТех! РОБАСТНЫЙ выбор КПК, картриджей и всего остального, что нужно унылому бюрократу!
 
-ent-VendingMachineChefvend = ШефВенд
+ent-VendingMachineChefvend = ШефМат
     .desc = Автомат с ингредиентами на все случаи шефской жизни.
 
 ent-VendingMachineCigs = МутныеСиги Делюкс
@@ -72,13 +72,13 @@ ent-VendingMachineSmite = Автомат «Смайт»
 ent-VendingMachineDinnerware = Автомат Посуды «Пласталевый Шеф»
     .desc = Автомат с кухонным и ресторанным оборудованием.
 
-ent-VendingMachineMagivend = МагиВенд
+ent-VendingMachineMagivend = МагиМат
     .desc = Магический торговый автомат.
 
 ent-VendingMachineDiscount = Дисконт Дэна
     .desc = Автомат с дешёвыми закусками от печально известной сети «Дисконт Дэна».
 
-ent-VendingMachineEngivend = Инж-Венд
+ent-VendingMachineEngivend = ИнжеМат
     .desc = Автомат с запасными инструментами. Что? Вы ждали остроумное описание?
 
 ent-VendingMachineMedicalBase = НаноМед Гражданский
@@ -163,7 +163,7 @@ ent-VendingMachineSecDrobe = СБШкаф
 ent-VendingBarDrobe = БароШкаф
     .desc = Стильный автомат, который выдаёт самую стильную одежду для бара!
 
-ent-VendingMachineChapel = СвятоВенд
+ent-VendingMachineChapel = СвятоМат
     .desc = { ent-VendingMachine.desc }
 
 ent-VendingMachineCargoDrobe = КаргоШкаф
@@ -225,7 +225,7 @@ ent-VendingMachineTankDispenserEngineering = раздатчик газовых �
     .desc = Автомат для выдачи газовых баллонов. Этот в цветах инженерного отдела.
     .suffix = ИНЖ [O2, Плазма]
 
-ent-VendingMachineChemicals = ХимоВенд
+ent-VendingMachineChemicals = ХимоМат
     .desc = Скорее всего, не кофемашина.
 
 ent-VendingMachineChemicalsSyndicate = СиндиСок

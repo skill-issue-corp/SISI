@@ -7,13 +7,13 @@ ent-PassengerIDCard = ID-карта ассистента
 ent-TechnicalAssistantIDCard = ID-карта технического ассистента
     .desc = { ent-PassengerIDCard.desc }
 
-ent-MedicalInternIDCard = ID-карта медицинского интерна
+ent-MedicalInternIDCard = ID-карта интерна
     .desc = { ent-PassengerIDCard.desc }
 
 ent-ResearchAssistantIDCard = ID-карта научного ассистента
     .desc = { ent-PassengerIDCard.desc }
 
-ent-SecurityCadetIDCard = ID-карта кадета службы безопасности
+ent-SecurityCadetIDCard = ID-карта кадета сб
     .desc = { ent-PassengerIDCard.desc }
 
 ent-ServiceWorkerIDCard = ID-карта работника сервиса
@@ -22,7 +22,7 @@ ent-ServiceWorkerIDCard = ID-карта работника сервиса
 ent-CaptainIDCard = ID-карта капитана
     .desc = { ent-IDCardStandard.desc }
 
-ent-SecurityIDCard = ID-карта офицера службы безопасности
+ent-SecurityIDCard = ID-карта офицера сб
     .desc = { ent-IDCardStandard.desc }
 
 ent-WardenIDCard = ID-карта смотрителя
@@ -97,7 +97,7 @@ ent-CMOIDCard = ID-карта главного врача
 ent-RDIDCard = ID-карта научного руководителя
     .desc = { ent-IDCardStandard.desc }
 
-ent-HoSIDCard = ID-карта главы службы безопасности
+ent-HoSIDCard = ID-карта главы сб
     .desc = { ent-IDCardStandard.desc }
 
 ent-VisitorIDCard = ID-карта посетителя

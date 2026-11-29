@@ -26,7 +26,7 @@ ent-SpawnPointPassenger = пассажир
 ent-SpawnPointTechnicalAssistant = технический ассистент
     .desc = { ent-SpawnPointJobBase.desc }
 
-ent-SpawnPointMedicalIntern = медицинский интерн
+ent-SpawnPointMedicalIntern = интерн
     .desc = { ent-SpawnPointJobBase.desc }
 
 ent-SpawnPointSecurityCadet = кадет СБ
@@ -104,7 +104,7 @@ ent-SpawnPointResearchDirector = директор по исследования�
 ent-SpawnPointScientist = учёный
     .desc = { ent-SpawnPointJobBase.desc }
 
-ent-SpawnPointHeadOfSecurity = глава службы безопасности
+ent-SpawnPointHeadOfSecurity = глава сб
     .desc = { ent-SpawnPointJobBase.desc }
 
 ent-SpawnPointWarden = смотритель

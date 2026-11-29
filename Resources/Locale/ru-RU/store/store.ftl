@@ -13,7 +13,7 @@ store-ui-button-out-of-stock = {""} (Нет в Наличии)
 store-not-account-owner = Этот {$store} не привязан к вам!
 
 store-preset-name-uplink = Аплинк
-store-preset-name-uplink-ghost = Аплинк Контравенда
+store-preset-name-uplink-ghost = Аплинк КонтраМата
 store-preset-name-spellbook = Книга заклинаний
 store-preset-name-nukie-delivery = Блюспейс-Доставка Ядерных Оперативников
 store-preset-name-changeling = Магазин ДНК

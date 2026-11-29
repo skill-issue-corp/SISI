@@ -208,8 +208,8 @@ marking-MothBeetleTail-beetle3 = Блеск
 marking-MothFirefly = Крылья (Светлячок, Нижний Слой, вид раскрытых крыльев отсутствует)
 marking-MothFirefly-firefly2 = Крылья Светлячка
 
-marking-MothFireflyOverlay = Светлячок (Верхний Слой, вид раскрытых крыльев отсутствует)
-marking-MothFireflyOverlay-firefly1 = Светлячок (Верхний Слой)
+marking-MothFireflyOverlay = Светлячок (Оверлей, вид раскрытых крыльев отсутствует)
+marking-MothFireflyOverlay-firefly1 = Светлячок (Оверлей)
 
 marking-MothGlasswing = Крылья (Стеклянница, вид раскрытых крыльев отсутствует)
 marking-MothGlasswing-glasswing1 = Внешняя Часть

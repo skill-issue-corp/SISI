@@ -42,7 +42,7 @@
 
     <ColorBox><Box HorizontalAlignment="Center" VerticalAlignment="Center" Margin="5">Бремя Хранителя Ключей</Box></ColorBox>
     <ColorBox><Box HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="5">Дверь, ID-карта, железный стержень</Box></ColorBox>
-    <ColorBox><Box HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="5">Создаёт потустороннюю карту, связывающую две двери. Еретики могут пройти через них как через портал, а язычников перенесёт в случайное место. Карта также поглощает доступы, поедая ID-карты.</Box></ColorBox>
+    <ColorBox><Box HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="5">Создаёт потустороннюю карту, связывающую две двери. Еретики могут перемещаться между ними как через портал, а язычников перенесёт в случайное место. Карта также поглощает доступы, поедая ID-карты.</Box></ColorBox>
 
     <ColorBox><Box HorizontalAlignment="Center" VerticalAlignment="Center" Margin="5">Неверный Ключ</Box></ColorBox>
     <ColorBox><Box HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="5">Отвёртка, изолированные перчатки (подойдут и дешёвые), кусачки</Box></ColorBox>

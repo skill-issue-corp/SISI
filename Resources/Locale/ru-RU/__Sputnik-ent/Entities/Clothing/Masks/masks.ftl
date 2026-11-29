@@ -8,7 +8,7 @@ ent-ClothingMaskGasSyndicate = противогаз синдиката
     .desc = Плотно прилегающая тактическая маска, которую можно подключить к источнику воздуха.
 
 ent-ClothingMaskGasAtmos = атмосферный противогаз
-    .desc = Улучшенный противогаз для атмосферных техников. Огнеупорный!
+    .desc = Усиленный противогаз для атмосферных техников. Огнеупорный!
 
 ent-ClothingMaskGasCaptain = противогаз капитана
     .desc = NanoTrasen сэкономила и перекрасила запасной атмосферный противогаз, но вы никому не говорите.
@@ -37,7 +37,7 @@ ent-ClothingMaskClown = { ent-ClothingMaskClownBase }
 ent-ClothingMaskClownBanana = парик и маска бананового клоуна
     .desc = { ent-ClothingMaskClownBase.desc }
 
-ent-ClothingMaskClownSecurity = парик и маска клоуна службы безопасности
+ent-ClothingMaskClownSecurity = парик и маска клоуна сб
     .desc = Пожалуй, несовместимые, зато защитные маска и парик.
 
 ent-ClothingMaskJoy = маска радости

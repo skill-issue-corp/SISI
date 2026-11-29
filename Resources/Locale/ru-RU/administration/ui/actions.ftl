@@ -10,13 +10,13 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 admin-player-actions-reason = Причина
-admin-player-actions-logs = Журнал игрока
+admin-player-actions-logs = Логи игрока
 admin-player-actions-notes = Примечания
 admin-player-actions-kick = Кикнуть
 admin-player-actions-ban = Забанить
 admin-player-actions-ahelp = ahelp
-admin-player-actions-respawn = Возродить Через Лобби
-admin-player-actions-respawn-message = Возвращает игрока в лобби, позволяя ему по желанию возродиться новым персонажем.
+admin-player-actions-respawn = Респавн Через Лобби
+admin-player-actions-respawn-message = Возвращает игрока в лобби, чтобы он мог при желании респавниться за нового персонажа.
 admin-player-actions-spawn = Создать здесь
 admin-player-actions-spawn-message = Создаёт копию этого персонажа и сразу переносит в неё его разум.
 admin-player-spawn-failed = Не удалось найти подходящие координаты

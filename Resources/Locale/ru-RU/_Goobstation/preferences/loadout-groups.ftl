@@ -34,7 +34,7 @@ loadout-group-salvage-specialist-neck = Аксессуар на шею Утил�
 
 loadout-group-chemist-head = Головной убор Химика
 
-loadout-group-hos-shoes = Обувь Главы Службы Безопасности
+loadout-group-hos-shoes = Обувь Главы СБ
 
 loadout-group-brigmedic-jumpsuit = Комбинезон Бригмедика
 loadout-group-brigmedic-head = Головной убор Бригмедика

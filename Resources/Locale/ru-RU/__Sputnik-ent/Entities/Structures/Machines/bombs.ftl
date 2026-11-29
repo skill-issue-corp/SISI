@@ -11,6 +11,6 @@ ent-SyndicateBombFake = { ent-SyndicateBomb }
     .desc = { ent-SyndicateBomb.desc }
     .suffix = подделка
 
-ent-DebugHardBomb = отладочная бомба
+ent-DebugHardBomb = debug-бомба
     .desc = Вот же блядь, сейчас рванёт.
     .suffix = DEBUG

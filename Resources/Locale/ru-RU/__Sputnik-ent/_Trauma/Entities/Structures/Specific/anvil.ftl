@@ -1,5 +1,5 @@
 ent-AnvilComplete = наковальня
     .desc = Позволяет придать слиткам нужную форму.
 
-ent-AnvilDebug = наковальня DEBUG
+ent-AnvilDebug = debug-наковальня
     .desc = Куйте что угодно из ничего одним ударом кулака.

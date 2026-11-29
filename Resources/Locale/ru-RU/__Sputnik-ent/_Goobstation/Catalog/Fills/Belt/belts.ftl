@@ -16,7 +16,7 @@ ent-ClothingBeltSecurityWebbingFilledMedical = { ent-ClothingBeltSecurityWebbing
 
 ent-ClothingBeltSheathHeadOfSecurityFilled = { ent-ClothingBeltSheathHeadOfSecurity }
     .desc = { ent-ClothingBeltSheathHeadOfSecurity.desc }
-    .suffix = Заполнено, Глава Службы Безопасности
+    .suffix = Заполнено, Глава СБ
 
 ent-ClothingBeltCorporateJudoFilled = { ent-ClothingBeltCorporateJudo }
     .desc = { ent-ClothingBeltCorporateJudo.desc }

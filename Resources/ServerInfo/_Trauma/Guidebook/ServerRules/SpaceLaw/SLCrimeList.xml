@@ -16,7 +16,7 @@
     </Box></ColorBox>
     <ColorBox Color="#000000"><Box>Нарушения 4-го Типа | Преступления, за Которые Возможно Увольнение</Box></ColorBox>
     <ColorBox Color="#5c1417"><Box HorizontalAlignment="Left" Margin="4">
-      Такое нарушение может повлечь лишение прав, предоставленных корпоративным законом. Обычно за него назначают понижение до класса D, пять минут в бриге \n и/или суровое телесное наказание. Могут применить все три меры. В исключительных случаях возможно бессрочное заключение с условно-досрочным освобождением за хорошее поведение, \n но только с одобрения главы службы безопасности или капитана.
+      Такое нарушение может повлечь лишение прав, предоставленных корпоративным законом. Обычно за него назначают понижение до класса D, пять минут в бриге \n и/или суровое телесное наказание. Могут применить все три меры. В исключительных случаях возможно бессрочное заключение с условно-досрочным освобождением за хорошее поведение, \n но только с одобрения Главы СБ или капитана.
     </Box></ColorBox>
     <ColorBox Color="#000000"><Box>Нарушения 5-го Типа | Преступления, Караемые Смертью</Box></ColorBox>
     <ColorBox Color="#571d50"><Box HorizontalAlignment="Left" Margin="4">
@@ -79,7 +79,7 @@
     </Box></ColorBox>
     <ColorBox Color="#000000"><Box HorizontalAlignment="Left" Margin="4">Дерзость</Box></ColorBox>
     <ColorBox Color="#1b5712"><Box HorizontalAlignment="Left" Margin="4">
-      Неуважение или оскорбление сотрудников службы безопасности либо своего начальства.
+      Неуважение или оскорбление сотрудников сб либо своего начальства.
     </Box></ColorBox>
     <ColorBox Color="#000000"><Box HorizontalAlignment="Left" Margin="4">Взяточничество</Box></ColorBox>
     <ColorBox Color="#1b5712"><Box HorizontalAlignment="Left" Margin="4">
@@ -234,7 +234,7 @@
     </Box></ColorBox>
     <ColorBox Color="#000000"><Box HorizontalAlignment="Left" Margin="4">Сопротивление Аресту</Box></ColorBox>
     <ColorBox Color="#734225"><Box HorizontalAlignment="Left" Margin="4">
-      Сопротивление аресту сотрудниками службы безопасности с применением силы.
+      Сопротивление аресту сотрудниками сб с применением силы.
     </Box></ColorBox>
     <ColorBox Color="#000000"><Box HorizontalAlignment="Left" Margin="4">Самосуд</Box></ColorBox>
     <ColorBox Color="#734225"><Box HorizontalAlignment="Left" Margin="4">
@@ -242,11 +242,11 @@
     </Box></ColorBox>
     <ColorBox Color="#000000"><Box HorizontalAlignment="Left" Margin="4">Неисполнение Служебных Обязанностей</Box></ColorBox>
     <ColorBox Color="#734225"><Box HorizontalAlignment="Left" Margin="4">
-      Умышленное неподчинение начальнику или отказ выполнять его указания. Неподчинение офицера СБ главе службы безопасности считается значительно более тяжким нарушением. Глава службы безопасности может принять дополнительные меры по своему усмотрению.
+      Умышленное неподчинение начальнику или отказ выполнять его указания. Неподчинение офицера сб Главе СБ считается значительно более тяжким нарушением. Глава СБ может принять дополнительные меры по своему усмотрению.
     </Box></ColorBox>
     <ColorBox Color="#000000"><Box HorizontalAlignment="Left" Margin="4">Грубое Нарушение Стандартов</Box></ColorBox>
     <ColorBox Color="#734225"><Box HorizontalAlignment="Left" Margin="4">
-      Чрезмерное обострение конфликта, нарушение корпоративного закона и/или хартии прав сотрудником службы безопасности. См. «Особые Наказания», пункт 3.2.
+      Чрезмерное обострение конфликта, нарушение корпоративного закона и/или хартии прав сотрудником СБ. См. «Особые Наказания», пункт 3.2.
     </Box></ColorBox>
     <ColorBox Color="#000000"><Box HorizontalAlignment="Left" Margin="4">Оставление Должности</Box></ColorBox>
     <ColorBox Color="#734225"><Box HorizontalAlignment="Left" Margin="4">
@@ -337,11 +337,11 @@
   <Table Columns="2">
     <ColorBox Color="#000000"><Box HorizontalAlignment="Left" Margin="4">Особо Тяжкое Нападение</Box></ColorBox>
     <ColorBox Color="#5c1417"><Box HorizontalAlignment="Left" Margin="4">
-      Любое нападение на сотрудника службы безопасности, капитана или представителя NanoTrasen, независимо от намерения убить.
+      Любое нападение на сотрудника сб, капитана или представителя NanoTrasen, независимо от намерения убить.
     </Box></ColorBox>
     <ColorBox Color="#000000"><Box HorizontalAlignment="Left" Margin="4">Угроза Особо Тяжким Нападением</Box></ColorBox>
     <ColorBox Color="#5c1417"><Box HorizontalAlignment="Left" Margin="4">
-      Любая угроза причинить вред сотруднику службы безопасности, капитану или представителю NanoTrasen, независимо от намерения убить.
+      Любая угроза причинить вред сотруднику сб, капитану или представителю NanoTrasen, независимо от намерения убить.
     </Box></ColorBox>
     <ColorBox Color="#000000"><Box HorizontalAlignment="Left" Margin="4">Покушение на Убийство</Box></ColorBox>
     <ColorBox Color="#5c1417"><Box HorizontalAlignment="Left" Margin="4">

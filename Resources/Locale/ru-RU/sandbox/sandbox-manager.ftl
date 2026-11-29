@@ -5,7 +5,7 @@ sandbox-window-visibility-label = Видимость
 sandbox-window-your-character-label = Ваш Персонаж
 
 sandbox-window-ai-overlay-button = Оверлей ИИ
-sandbox-window-respawn-button = Возродиться
+sandbox-window-respawn-button = Респавн
 sandbox-window-spawn-entities-button = Создать Сущности
 sandbox-window-spawn-tiles-button = Разместить Тайлы
 sandbox-window-spawn-decals-button = Разместить Декали

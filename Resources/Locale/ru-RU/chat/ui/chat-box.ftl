@@ -16,9 +16,9 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-hud-chatbox-info = {$talk-key} — открыть чат, {$cycle-key} — сменить канал.
-hud-chatbox-info-talk = {$talk-key} — открыть чат.
-hud-chatbox-info-cycle = Нажмите здесь, чтобы открыть чат. {$cycle-key} — сменить канал.
+hud-chatbox-info = {$talk-key} – открыть чат, {$cycle-key} – сменить канал.
+hud-chatbox-info-talk = {$talk-key} – открыть чат.
+hud-chatbox-info-cycle = Нажмите здесь, чтобы открыть чат. {$cycle-key} – сменить канал.
 hud-chatbox-info-unbound = Нажмите здесь, чтобы открыть чат.
 
 hud-chatbox-select-name-prefixed = {$prefix} {$name}

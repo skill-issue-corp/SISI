@@ -11,7 +11,7 @@ ent-ClothingHeadHelmetHardsuitDreadnought = шлем скафандра «Дре
 ent-ClothingHeadHelmetVoidsuitSecurity = шлем скафандра службы безопасности
     .desc = Добротное забрало, прикреплённое к скафандру службы безопасности.
 
-ent-ClothingHeadHelmetHardsuitHeadOfSecurityExperimental = шлем усовершенствованного скафандра главы службы безопасности
+ent-ClothingHeadHelmetHardsuitHeadOfSecurityExperimental = шлем усовершенствованного скафандра главы сб
     .desc = Шлем скафандра службы безопасности с новейшим сверхсекретным ПО NT-ВИЗОРА. Похоже, прочнее штатных шлемов.
 
 ent-ClothingHeadHelmetHardsuitExperimentalNanorep = шлем NTX5-Миррордусс

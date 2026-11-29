@@ -12,7 +12,7 @@ cmd-mapping-try-grid = Не удалось загрузить файл как к
 cmd-mapping-success-load = Из файла {$path} создана неинициализированная карта с id {$mapId}.
 cmd-mapping-success-load-grid = Неинициализированная сетка из файла {$path} загружена на новую карту с id {$mapId}.
 cmd-mapping-success = Создана неинициализированная карта с id {$mapId}.
-cmd-mapping-warning = ВНИМАНИЕ: Сервер использует отладочную сборку. Вы рискуете потерять правки.
+cmd-mapping-warning = ВНИМАНИЕ: Сервер использует debug-сборку. Вы рискуете потерять правки.
 
 
 # duplicate text from engine load/save map commands.

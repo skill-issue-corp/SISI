@@ -70,8 +70,8 @@ ent-ActionVendingThrow = Выдать Предмет
 ent-ActionToggleBlock = Блокировать
     .desc = Поднимите или опустите щит.
 
-ent-ActionClearNetworkLinkOverlays = Скрыть отображение сетевых связей
-    .desc = Скройте отображение сетевых связей.
+ent-ActionClearNetworkLinkOverlays = Очистить оверлеи сетевых связей
+    .desc = Очистите оверлеи сетевых связей.
 
 ent-ActionAnimalLayEgg = Снести яйцо
     .desc = Снести яйцо можно за счёт сытости.

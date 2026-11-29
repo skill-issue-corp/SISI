@@ -1,7 +1,11 @@
-shared-solution-container-component-on-examine-main-text = Внутри [color={$color}]{$colorName} {$desc}[/color]. { $chemCount ->
-    [1] один химикат.
-   *[other] смесь химикатов.
-    }
+# SIS-Start
+shared-solution-container-component-on-examine-main-text = Внутри { $chemCount ->
+    [1] одно вещество
+   *[other] смесь веществ
+    }.
+    Цвет: [color={$color}]■[/color] {$colorName}.
+    Свойства: {$desc}.
+# SIS-End
 
 examinable-solution-has-recognizable-chemicals = Вы узнаёте в растворе {$recognizedString}.
 examinable-solution-recognized = [color={$color}]{$chemical}[/color]

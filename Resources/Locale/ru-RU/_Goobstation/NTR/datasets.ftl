@@ -108,13 +108,13 @@ ntr-document-funny-service4-15 = вы прочитали всё это и осо
 # SECURITY
 
 # funny verbs SECURITY 1 (Corporate wants you to check some stuff before stamping this document, make sure that)
-ntr-document-funny-sec1-1 = Глава Службы Безопасности действительно всё это прочитал,
-ntr-document-funny-sec1-2 = хотя бы одного кадета повысили до офицера службы безопасности,
+ntr-document-funny-sec1-1 = Глава СБ действительно всё это прочитал,
+ntr-document-funny-sec1-2 = хотя бы одного кадета повысили до офицера сб,
 ntr-document-funny-sec1-3 = служба безопасности успешно забила кого-то боевыми дубинками почти до смерти,
 ntr-document-funny-sec1-4 = смотритель находится в бриге,
 ntr-document-funny-sec1-5 = бинглы бинглят свои бингль-бонгли,
 ntr-document-funny-sec1-6 = на станции нет текущих угроз,
-ntr-document-funny-sec1-7 = тот самый кадет службы безопасности разумен, любой ценой,
+ntr-document-funny-sec1-7 = тот самый кадет сб разумен, любой ценой,
 ntr-document-funny-sec1-8 = в службе безопасности хотя бы один человек умеет применять дзюдо,
 ntr-document-funny-sec1-9 = служба безопасности не пьёт в баре на смене,
 ntr-document-funny-sec1-10 = все в службе безопасности прочитали «1984» Джорджа Оруэлла,

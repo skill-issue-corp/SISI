@@ -1,8 +1,10 @@
 ent-ClothingOuterArmorBase = бронежилет
     .desc = Стандартный бронежилет Класса I. Обеспечивает неплохую защиту от большинства видов урона.
 
-ent-ClothingOuterArmorBasic = { ent-BaseSecurityContraband }
-    .desc = { ent-BaseSecurityContraband.desc }
+# SIS-Start
+ent-ClothingOuterArmorBasic = { ent-ClothingOuterArmorBase }
+    .desc = { ent-ClothingOuterArmorBase.desc }
+# SIS-End
 
 ent-ClothingOuterArmorBasicSlim = бронежилет
     .desc = Тонкий бронежилет Класса I. Обеспечивает неплохую защиту от большинства видов урона.

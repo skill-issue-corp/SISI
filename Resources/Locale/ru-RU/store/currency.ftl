@@ -18,9 +18,9 @@ store-currency-inserted-implant = {CAPITALIZE($used)} вставляется в 
 
 store-currency-free = Бесплатно
 store-currency-display-debugdollar = {$amount ->
-    [one] Отладочный Доллар
-    [few] Отладочных Доллара
-    *[many] Отладочных Долларов
+    [one] Debug-Доллар
+    [few] Debug-Доллара
+    *[many] Debug-Долларов
 }
 store-currency-display-telecrystal = ТК
 store-currency-display-stolen-essence = Украденная Эссенция

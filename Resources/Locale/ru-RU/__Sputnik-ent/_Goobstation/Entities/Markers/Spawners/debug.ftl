@@ -30,19 +30,19 @@ ent-SpawnMobHumanLoneNuclearOperativeSuitDread = Точка Спавна Опе�
     .desc = { ent-MarkerBase.desc }
     .suffix = DEBUG
 
-ent-SpawnMobHumanSecurityOfficerSuit = Точка Спавна Офицера Службы Безопасности в Скафандре
+ent-SpawnMobHumanSecurityOfficerSuit = Точка Спавна Офицера СБ в Скафандре
     .desc = { ent-MarkerBase.desc }
     .suffix = DEBUG
 
-ent-SpawnMobHumanHosModSuit = Точка Спавна Главы Службы Безопасности в Модсьюте
+ent-SpawnMobHumanHosModSuit = Точка Спавна Главы СБ в Модсьюте
     .desc = { ent-MarkerBase.desc }
     .suffix = DEBUG
 
-ent-SpawnMobHumanSecurityOfficerModSuit = Точка Спавна Офицера Службы Безопасности в Модсьюте
+ent-SpawnMobHumanSecurityOfficerModSuit = Точка Спавна Офицера СБ в Модсьюте
     .desc = { ent-MarkerBase.desc }
     .suffix = DEBUG
 
-ent-SpawnMobHumanHoSSuit = Точка Спавна Главы Службы Безопасности в Скафандре
+ent-SpawnMobHumanHoSSuit = Точка Спавна Главы СБ в Скафандре
     .desc = { ent-MarkerBase.desc }
     .suffix = DEBUG
 
@@ -54,23 +54,23 @@ ent-SpawnMobHumanBrigmedicSuit = Точка Спавна Бригмедика в
     .desc = { ent-MarkerBase.desc }
     .suffix = DEBUG
 
-ent-SpawnMobHumanSecurityOfficerBulletproofArmorHelmet = Точка Спавна Офицера Службы Безопасности в Пуленепробиваемой Броне
+ent-SpawnMobHumanSecurityOfficerBulletproofArmorHelmet = Точка Спавна Офицера СБ в Пуленепробиваемой Броне
     .desc = { ent-MarkerBase.desc }
     .suffix = DEBUG
 
-ent-SpawnMobHumanSecurityOfficerRiotArmorHelmet = Точка Спавна Офицера Службы Безопасности в Противоударной Броне
+ent-SpawnMobHumanSecurityOfficerRiotArmorHelmet = Точка Спавна Офицера СБ в Противоударной Броне
     .desc = { ent-MarkerBase.desc }
     .suffix = DEBUG
 
-ent-SpawnMobHumanSecurityOfficerReflectiveArmorHelmet = Точка Спавна Офицера Службы Безопасности в Отражающей Броне
+ent-SpawnMobHumanSecurityOfficerReflectiveArmorHelmet = Точка Спавна Офицера СБ в Отражающей Броне
     .desc = { ent-MarkerBase.desc }
     .suffix = DEBUG
 
-ent-SpawnMobHumanSecurityOfficerBasicArmorHelmet = Точка Спавна Офицера Службы Безопасности в Базовой Броне
+ent-SpawnMobHumanSecurityOfficerBasicArmorHelmet = Точка Спавна Офицера СБ в Базовой Броне
     .desc = { ent-MarkerBase.desc }
     .suffix = DEBUG
 
-ent-SpawnMobHumanHos = Точка Спавна Главы Службы Безопасности
+ent-SpawnMobHumanHos = Точка Спавна Главы СБ
     .desc = { ent-MarkerBase.desc }
     .suffix = DEBUG
 

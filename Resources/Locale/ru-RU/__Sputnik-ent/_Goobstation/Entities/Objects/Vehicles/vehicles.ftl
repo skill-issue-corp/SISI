@@ -2,7 +2,7 @@ ent-BaseVehicle = { "" }
     .desc = { "" }
 
 ent-VehicleSecway = сегвей сб
-    .desc = Будущее транспорта. Прославлен Св. Иаковом, покровителем офицеров безопасности и модераторов интернет-форумов.
+    .desc = Будущее транспорта. Прославлен Св. Иаковом, покровителем офицеров сб и модераторов интернет-форумов.
 
 ent-VehicleSyndicateSegway = сегвей синдиката
     .desc = Будьте врагом корпорации со стилем.
@@ -23,7 +23,7 @@ ent-VehicleWheelchairFolded = { ent-VehicleWheelchair }
 ent-VehicleHoverchair = парящее кресло
     .desc = Роскошное парящее кресло, откиньтесь на спинку и расслабьтесь.
 
-ent-VehicleForkliftOverlay = накладка погрузчика
+ent-VehicleForkliftOverlay = оверлей погрузчика
     .desc = { "" }
 
 ent-VehicleForklift = погрузчик

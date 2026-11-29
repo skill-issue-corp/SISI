@@ -62,5 +62,5 @@ markings-layer-RLeg = Правая Нога
 markings-layer-LLeg = Левая Нога
 markings-layer-RFoot = Правая Стопа
 markings-layer-LFoot = Левая Стопа
-markings-layer-Overlay = Накладка
-markings-layer-TailOverlay = Накладка
+markings-layer-Overlay = Оверлей
+markings-layer-TailOverlay = Оверлей

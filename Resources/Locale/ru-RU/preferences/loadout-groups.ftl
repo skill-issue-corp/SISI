@@ -152,10 +152,10 @@ loadout-group-scientist-id = ID-карта Учёного
 loadout-group-research-assistant-jumpsuit = Комбинезон Научного Ассистента
 
 # Security
-loadout-group-head-of-security-head = Головной убор Главы Службы Безопасности
-loadout-group-head-of-security-jumpsuit = Комбинезон Главы Службы Безопасности
-loadout-group-head-of-security-neck = Аксессуар на шею Главы Службы Безопасности
-loadout-group-head-of-security-outerclothing = Верхняя одежда Главы Службы Безопасности
+loadout-group-head-of-security-head = Головной убор Главы СБ
+loadout-group-head-of-security-jumpsuit = Комбинезон Главы СБ
+loadout-group-head-of-security-neck = Аксессуар на шею Главы СБ
+loadout-group-head-of-security-outerclothing = Верхняя одежда Главы СБ
 
 loadout-group-warden-head = Головной убор Смотрителя
 loadout-group-warden-jumpsuit = Комбинезон Смотрителя
@@ -174,7 +174,7 @@ loadout-group-detective-neck = Аксессуар на шею Детектива
 loadout-group-detective-jumpsuit = Комбинезон Детектива
 loadout-group-detective-outerclothing = Верхняя одежда Детектива
 
-loadout-group-security-cadet-jumpsuit = Комбинезон Курсанта службы безопасности
+loadout-group-security-cadet-jumpsuit = Комбинезон кадета СБ
 loadout-group-security-star = Звезда Службы Безопасности
 
 # Medical
@@ -193,7 +193,7 @@ loadout-group-medical-doctor-backpack = Рюкзак Врача
 loadout-group-medical-doctor-shoes = Обувь Врача
 loadout-group-medical-doctor-id = ID-карта Врача
 
-loadout-group-medical-intern-jumpsuit = Комбинезон Медицинского интерна
+loadout-group-medical-intern-jumpsuit = Комбинезон интерна
 
 loadout-group-chemist-jumpsuit = Комбинезон Химика
 loadout-group-chemist-outerclothing = Верхняя одежда Химика

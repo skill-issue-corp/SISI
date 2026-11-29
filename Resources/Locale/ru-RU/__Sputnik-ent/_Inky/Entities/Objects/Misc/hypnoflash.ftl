@@ -4,7 +4,7 @@ ent-HypnoflashSyndicate = гипновспышка
 
 ent-HypnoflashDebug = { ent-HypnoflashSyndicate }
     .desc = { ent-HypnoflashSyndicate.desc }
-    .suffix = Отладка
+    .suffix = Debug
 
 ent-BriefcaseSyndieSuperValidEmpty = портфель
     .desc = Один лысый тип точно носил такой.

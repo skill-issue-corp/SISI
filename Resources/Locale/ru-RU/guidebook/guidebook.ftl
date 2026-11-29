@@ -7,7 +7,7 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-guidebook-window-title = Справочник
+guidebook-window-title = Руководство
 guidebook-placeholder-text = Выберите статью.
 guidebook-placeholder-text-2 = Если вы новичок, откройте раздел «Новичок? Начните здесь!»
 guidebook-filter-placeholder-text = Фильтр статей

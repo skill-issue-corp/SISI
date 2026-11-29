@@ -32,7 +32,7 @@ steal-target-groups-encryption-keys = ключ шифрования
 steal-target-groups-technology-disks = диск технологии
 steal-target-groups-mail = почта
 steal-target-groups-id-cards = ID-карта
-steal-target-groups-officer-handguns = пистолет офицера службы безопасности
+steal-target-groups-officer-handguns = пистолет офицера сб
 steal-target-groups-lamps = ЛАМПА
 steal-target-groups-huds = индикатор
 

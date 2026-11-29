@@ -1,7 +1,11 @@
-shared-solution-container-component-on-examine-main-text = It contains {INDEFINITE($desc)} [color={$color}]{$colorName} {$desc}[/color] { $chemCount ->
-    [1] chemical.
-   *[other] mixture of chemicals.
-    }
+# SIS-Start
+shared-solution-container-component-on-examine-main-text = It contains { $chemCount ->
+    [1] one substance
+   *[other] a mixture of substances
+    }.
+    Color: [color={$color}]■[/color] {$colorName}.
+    Properties: {$desc}.
+# SIS-End
 
 examinable-solution-has-recognizable-chemicals = You can recognize {$recognizedString} in the solution.
 examinable-solution-recognized = [color={$color}]{$chemical}[/color]

@@ -3,11 +3,11 @@ store-preset-name-reinforcements = Подкрепления
 reinforcement-detective-name = Нанять Детектива
 reinforcement-detective-desc = Нанять детектива для расследования преступлений и помощи службе безопасности. Прибудет не раньше чем через три минуты.
 
-reinforcement-sec-name = Нанять Офицера Службы Безопасности
-reinforcement-sec-desc = Нанять офицера службы безопасности, чтобы он помогал поддерживать порядок на станции. Прибудет не раньше чем через три минуты.
+reinforcement-sec-name = Нанять Офицера СБ
+reinforcement-sec-desc = Нанять офицера сб, чтобы он помогал поддерживать порядок на станции. Прибудет не раньше чем через три минуты.
 
-reinforcement-sec-express-name = Нанять Офицера Службы Безопасности (Экспресс)
-reinforcement-sec-express-desc = Нанять офицера службы безопасности для быстрого реагирования. Прибудет не раньше чем через тридцать секунд.
+reinforcement-sec-express-name = Нанять Офицера СБ (Экспресс)
+reinforcement-sec-express-desc = Нанять офицера сб для быстрого реагирования. Прибудет не раньше чем через тридцать секунд.
 
 reinforcement-sec-specialist-name = Нанять Специалиста Службы Безопасности
 reinforcement-sec-specialist-desc = Нанять специалиста службы безопасности с бронёй и оружием. Прибудет не раньше чем через три минуты.
@@ -30,8 +30,8 @@ reinforcement-sec-specialist-shield-desc = Нанять специалиста �
 reinforcement-sec-specialist-brigmedic-name = Нанять Специалиста Службы Безопасности (Бригмедик)
 reinforcement-sec-specialist-brigmedic-desc = Нанять бригмедика с боевой и медицинской подготовкой. Прибудет не раньше чем через три минуты.
 
-reinforcement-cadet-name = Нанять Курсанта Службы Безопасности
-reinforcement-cadet-desc = Нанять курсанта службы безопасности, готового учиться и помогать отделу. Прибудет не раньше чем через три минуты.
+reinforcement-cadet-name = Нанять Кадета СБ
+reinforcement-cadet-desc = Нанять кадета сб, готового учиться и помогать отделу. Прибудет не раньше чем через три минуты.
 
 reinforcement-doctor-name = Нанять Врача
 reinforcement-doctor-desc = Нанять врача, чтобы он лечил экипаж и сохранял ему жизнь. Прибудет не раньше чем через три минуты.
@@ -48,8 +48,8 @@ reinforcement-virologist-desc = Нанять вирусолога, чтобы о
 reinforcement-psychologist-name = Нанять Психолога
 reinforcement-psychologist-desc = Нанять психолога, чтобы он помогал экипажу сохранить рассудок в тяжёлых ситуациях. Прибудет не раньше чем через три минуты.
 
-reinforcement-medical-intern-name = Нанять Медицинского Интерна
-reinforcement-medical-intern-desc = Нанять медицинского интерна, чтобы он помогал врачам и учился на практике. Прибудет не раньше чем через три минуты.
+reinforcement-medical-intern-name = Нанять Интерна
+reinforcement-medical-intern-desc = Нанять интерна, чтобы он помогал врачам и учился на практике. Прибудет не раньше чем через три минуты.
 
 reinforcement-scientist-name = Нанять Учёного
 reinforcement-scientist-desc = Нанять учёного для проведения опасных экспериментов и развития науки на станции. Прибудет не раньше чем через три минуты.

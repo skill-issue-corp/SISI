@@ -234,7 +234,7 @@ accent-caveman-words-replace-65 = руг-рог, ненавижу
 accent-caveman-words-66 = гсб
 accent-caveman-words-replace-66 = большой злюка
 
-accent-caveman-words-67 = глава службы безопасности
+accent-caveman-words-67 = (?:глава сб|глава службы безопасности)
 accent-caveman-words-replace-67 = большой охотник
 
 accent-caveman-words-68 = умный

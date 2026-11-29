@@ -7,7 +7,7 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-admin-logs-title = Панель Административного Журнала
+admin-logs-title = Панель Административных Логов
 admin-logs-count = Показано {$showing}/{$total} из раунда {$round}
 admin-logs-export = Экспорт
 admin-logs-pop-out = Отделить Окно
@@ -24,9 +24,9 @@ admin-logs-select-none = Ни одного
 
 # Players
 admin-logs-search-players-placeholder = Поиск Игроков (ИЛИ)
-admin-logs-include-non-player = Включить Объекты без игроков
+admin-logs-include-non-player = Включая не-игроков
 
 # Logs
-admin-logs-search-logs-placeholder = Поиск по Журналу
+admin-logs-search-logs-placeholder = Поиск по Логам
 admin-logs-refresh = Обновить
 admin-logs-next = Далее

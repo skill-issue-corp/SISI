@@ -3,4 +3,4 @@ ent-CosmicMalignRift = зловещий разлом
 
 ent-CosmicMalignRiftDebug = { ent-CosmicMalignRift }
     .desc = { ent-CosmicMalignRift.desc }
-    .suffix = Отладка
+    .suffix = Debug

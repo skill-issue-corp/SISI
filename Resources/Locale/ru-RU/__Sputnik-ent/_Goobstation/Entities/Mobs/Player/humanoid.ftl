@@ -66,11 +66,11 @@ ent-RandomHumanoidSpawnerERTEngineerEVANoReq = Инженер-Стажёр ОБ�
     .desc = { ent-RandomHumanoidSpawnerERTEngineerNoReq.desc }
     .suffix = РольОБР, Экокостюм EVA, Без Требований
 
-ent-RandomHumanoidSpawnerERTSecurityNoReq = Кадет Службы Безопасности ОБР
+ent-RandomHumanoidSpawnerERTSecurityNoReq = Кадет СБ ОБР
     .desc = { ent-RandomHumanoidSpawnerERTLeaderNoReq.desc }
     .suffix = РольОБР, Базовый, Без Требований
 
-ent-RandomHumanoidSpawnerERTSecurityEVANoReq = Кадет Службы Безопасности ОБР
+ent-RandomHumanoidSpawnerERTSecurityEVANoReq = Кадет СБ ОБР
     .desc = { ent-RandomHumanoidSpawnerERTSecurity.desc }
     .suffix = РольОБР, Бронированный EVA, Без Требований
 

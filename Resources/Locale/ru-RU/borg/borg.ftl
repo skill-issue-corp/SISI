@@ -47,7 +47,7 @@ borg-select-type-menu-available = Доступные типы
 borg-select-type-menu-information = Сведения
 borg-select-type-menu-select-type = Выберите тип, чтобы просмотреть сведения
 borg-select-type-menu-confirm = Подтвердить выбор
-borg-select-type-menu-guidebook = Справочник
+borg-select-type-menu-guidebook = Руководство
 
 ## Borg type information
 

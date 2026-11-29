@@ -23,7 +23,7 @@ ent-WallMeat = мясная стена
 ent-WallCult = стена культа
     .desc = Культ держит внутри, экипаж - снаружи.
 
-ent-WallDebug = отладочная стена
+ent-WallDebug = debug-стена
     .desc = { ent-BaseWall.desc }
     .suffix = DEBUG
 

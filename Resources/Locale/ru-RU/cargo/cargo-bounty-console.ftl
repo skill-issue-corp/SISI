@@ -27,7 +27,7 @@ bounty-console-flavor-left = Заказы от местных недобросо
 bounty-console-flavor-right = v1.4
 
 bounty-manifest-header = [font size=14][bold]Официальный манифест заказа карго[/bold] (ID#{$id})[/font]
-bounty-manifest-list-start = Список товаров:
+bounty-manifest-list-start = Манифест товаров:
 
 bounty-console-tab-available-label = Доступные
 bounty-console-tab-history-label = История

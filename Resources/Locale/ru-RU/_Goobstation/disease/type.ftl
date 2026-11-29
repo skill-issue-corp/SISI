@@ -6,4 +6,4 @@ disease-type-parasite = Паразитарная
 disease-type-debug = Неизвестная
 disease-spread-aerial = Воздушный
 disease-spread-blood = Через Кровь
-disease-spread-debug = Отладочный
+disease-spread-debug = Debug

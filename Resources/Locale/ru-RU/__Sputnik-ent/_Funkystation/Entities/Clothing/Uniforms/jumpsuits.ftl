@@ -44,7 +44,7 @@ ent-ClothingUniformJumpsuitAncientEng = древний комбинезон ин
     .desc = Древний комбинезон под стать древнему инженеру.
 
 ent-ClothingUniformJumpsuitAncientSec = древний комбинезон службы безопасности
-    .desc = Древний комбинезон под стать древнему офицеру службы безопасности.
+    .desc = Древний комбинезон под стать древнему офицеру сб.
 
 ent-ClothingUniformJumpsuitAncientRep = древний комбинезон NanoTrasen
     .desc = Древний комбинезон под стать древнему представителю NanoTrasen.

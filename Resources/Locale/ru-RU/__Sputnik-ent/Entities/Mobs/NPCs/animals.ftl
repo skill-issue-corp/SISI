@@ -134,7 +134,7 @@ ent-MobKoboldSyndicateAgentNukeops = { ent-MobBaseSyndicateKobold }
     .desc = { ent-MobBaseSyndicateKobold.desc }
     .suffix = Ядерные Оперативники
 
-ent-MobGuidebookMonkey = обезьяна из справочника
+ent-MobGuidebookMonkey = обезьяна из руководства
     .desc = Обезьяна, которая, будем надеяться, чем-то вам поможет. Её единственное предназначение - чтобы вы на неё нажали. Можно ли считать, что теперь вас обучает обезьяна?
 
 ent-MobMouse = мышь

@@ -6,7 +6,7 @@ job-name-tider = Тайдер
 job-name-exec = Допуск Руководства
 
 # event-resctricted jobs
-job-name-security-clown = Клоун Службы Безопасности
+job-name-security-clown = Клоун СБ
 job-name-command-maid = Горничная Командования
 job-name-party-maker = Организатор Вечеринок
 
@@ -37,5 +37,5 @@ JobMercenaryCaptain = Капитан Наёмников
 JobPartyMaker = Организатор Вечеринок
 JobRoboticist = Робототехник
 JobRadioHost = Радиоведущий
-JobSecurityClown = Клоун Службы Безопасности
+JobSecurityClown = Клоун СБ
 JobVirologist = Вирусолог

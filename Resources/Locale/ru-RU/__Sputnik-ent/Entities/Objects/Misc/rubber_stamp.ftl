@@ -28,7 +28,7 @@ ent-RubberStampCMO = печать главного врача
 ent-RubberStampHop = печать главы персонала
     .desc = { ent-RubberStampBase.desc }
 
-ent-RubberStampHos = печать главы службы безопасности
+ent-RubberStampHos = печать главы сб
     .desc = { ent-RubberStampBase.desc }
 
 ent-RubberStampMime = печать мима

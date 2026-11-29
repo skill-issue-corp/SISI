@@ -6,8 +6,10 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Trauma - changed all Goob Coin to Evil Coin // inky - no
-server-currency-name-singular = Монета Инки
-server-currency-name-plural = Монеты Инки
+# SIS-Start
+server-currency-name-singular = СИСИ Коин
+server-currency-name-plural = СИСИ Коины
+# SIS-End
 
 ## Commands
 
@@ -57,33 +59,36 @@ gs-balanceui-gift-player-tooltip = Введите имя игрока, кото�
 gs-balanceui-gift-value = Сумма
 gs-balanceui-gift-value-tooltip = Сумма перевода
 
-gs-balanceui-shop-label = Магазин Жетонов
+gs-balanceui-shop-label = Магазин Токенов
 gs-balanceui-shop-empty = Товар закончился!
 gs-balanceui-shop-buy = Купить
-gs-balanceui-shop-footer = ⚠ Чтобы использовать жетон, напишите в Ahelp. Только 1 использование в день.
+gs-balanceui-shop-footer = ⚠ Чтобы использовать токен, напишите в Ahelp. Только 1 использование в день.
 
-gs-balanceui-shop-token-label = Жетоны
+gs-balanceui-shop-token-label = Токены
 gs-balanceui-shop-tittle-label = Титулы
 
-gs-balanceui-shop-buy-token-antag = Купить Жетон Антага - {$price} { $price ->
-    [one] Монета Инки
-    [few] Монеты Инки
-   *[other] Монет Инки
+gs-balanceui-shop-buy-token-antag = Купить Токен Антага - {$price} { $price ->
+    [one] Коин Инки
+    [few] Коина Инки
+    [many] Коинов Инки
+   *[other] Коина Инки
 }
-gs-balanceui-shop-buy-token-admin-abuse = Купить Жетон Админского Произвола - {$price} { $price ->
-    [one] Монета Инки
-    [few] Монеты Инки
-   *[other] Монет Инки
+gs-balanceui-shop-buy-token-admin-abuse = Купить Токен Админского Произвола - {$price} { $price ->
+    [one] Коин Инки
+    [few] Коина Инки
+    [many] Коинов Инки
+   *[other] Коина Инки
 }
-gs-balanceui-shop-buy-token-hat = Купить Жетон Шляпы - {$price} { $price ->
-    [one] Монета Инки
-    [few] Монеты Инки
-   *[other] Монет Инки
+gs-balanceui-shop-buy-token-hat = Купить Токен Шляпы - {$price} { $price ->
+    [one] Коин Инки
+    [few] Коина Инки
+    [many] Коинов Инки
+   *[other] Коина Инки
 }
 
-gs-balanceui-shop-token-antag = Жетон Антага Высокого Уровня
-gs-balanceui-shop-token-admin-abuse = Жетон Админского Произвола
-gs-balanceui-shop-token-hat = Жетон Шляпы
+gs-balanceui-shop-token-antag = Токен Антага Высокого Уровня
+gs-balanceui-shop-token-admin-abuse = Токен Админского Произвола
+gs-balanceui-shop-token-hat = Токен Шляпы
 
 gs-balanceui-shop-buy-token-antag-desc = Позволяет стать любым антагом. (Кроме Волшебников)
 gs-balanceui-shop-buy-token-admin-abuse-desc = Позволяет попросить администратора использовать свои полномочия против вас. Администраторам рекомендуется оторваться по полной.
@@ -93,8 +98,8 @@ gs-balanceui-admin-add-label = Добавить (или вычесть) день
 gs-balanceui-admin-add-player = Имя игрока
 gs-balanceui-admin-add-value = Сумма
 
-gs-balanceui-remark-token-antag = Куплен жетон антага.
-gs-balanceui-remark-token-admin-abuse = Куплен жетон админского произвола.
-gs-balanceui-remark-token-hat = Куплен жетон шляпы.
+gs-balanceui-remark-token-antag = Куплен токен антага.
+gs-balanceui-remark-token-admin-abuse = Куплен токен админского произвола.
+gs-balanceui-remark-token-hat = Куплен токен шляпы.
 gs-balanceui-shop-click-confirm = Нажмите ещё раз для подтверждения
 gs-balanceui-shop-purchased = Куплено: {$item}
