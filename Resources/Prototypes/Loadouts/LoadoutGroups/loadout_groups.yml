@@ -1378,6 +1378,7 @@
   - SecurityBelt
   - SecurityWebbing
   - SecurityJudoBelt # Goobstation - Martial Arts # inky
+  - SecurityKatanaLoadout # SIS
 
 - type: loadoutGroup
   id: SecurityOuterClothing

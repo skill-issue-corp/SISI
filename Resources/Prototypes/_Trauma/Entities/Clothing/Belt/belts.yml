@@ -102,6 +102,15 @@
         whitelist:
           tags:
           - Katana
+# SIS-Start
+  - type: ClothingGrantComponent
+    component:
+    - type: SpaceNinja
+    - type: FlipDoStatusEffect
+  - type: GuideHelp
+    guides:
+    - Dodge
+# SIS-End
   - type: ItemMapper
     mapLayers:
       sheath-katana:
