@@ -57,7 +57,7 @@ ent-ClothingOuterCoatLabGeneOpened = лабораторный халат ген�
     .desc = { ent-ClothingOuterStorageFoldableBaseOpened.desc }
 
 ent-ClothingOuterCoatLabCmo = лабораторный халат главного врача
-    .desc = Синий лабораторный халат, сшитый на заказ для Главного Врача. Лучше защищает от брызг химикатов и мелких порезов.
+    .desc = Синий лабораторный халат, сшитый на заказ для Главного Врача. У него усиленная защита от брызг химикатов и мелких порезов.
 
 ent-ClothingOuterCoatLabCmoOpened = лабораторный халат главного врача
     .desc = { ent-ClothingOuterStorageFoldableBaseOpened.desc }

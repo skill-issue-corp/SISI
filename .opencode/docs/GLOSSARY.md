@@ -34,6 +34,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | DO NOT MAP | НЕ МАППИТЬ |
 | eldritch essence | потусторонняя эссенция |
 | emitter | эмиттер |
+| enhanced / improved / upgraded (clothing and armor) | усиленный |
 | ERT | ОБР |
 | flesh mimic | мимик плоти |
 | flesh stalker | гончий плоти |
@@ -44,6 +45,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | gas mixer/filter | газовый смеситель / фильтр |
 | ghoul | гуль |
 | greytider | грейтайдер |
+| gripper gloves / retrieval gloves | перчатки захвата |
 | grounding rod | заземляющий стержень |
 | guidebook | руководство |
 | hardsuit | скафандр |

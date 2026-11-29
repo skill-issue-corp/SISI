@@ -105,7 +105,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   <Box>
     <GuideEntityEmbed Entity="WeaponEnergyMagnum" Caption=""/>
   </Box>
-  - Украсть у [color=#f39f27]Старшего Инженера[/color] [bold]улучшенные магнитные ботинки[/bold].
+  - Украсть у [color=#f39f27]Старшего Инженера[/color] [bold]продвинутые магнитные ботинки[/bold].
   <Box>
     <GuideEntityEmbed Entity="ClothingShoesBootsMagAdv" Caption=""/>
   </Box>
