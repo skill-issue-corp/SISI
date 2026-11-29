@@ -22,7 +22,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 ghost-gui-return-to-body-button = Вернуться в тело
-ghost-gui-ghost-warp-button = Перемещение Призрака
+ghost-gui-ghost-warp-button = Телепорт Призрака
 ghost-gui-ghost-roles-button = Роли Призраков ({$count})
 ghost-gui-toggle-ghost-visibility-popup-on = Видимость призраков включена.
 ghost-gui-toggle-ghost-visibility-popup-off = Видимость призраков выключена.
@@ -34,15 +34,15 @@ ghost-gui-toggle-fov-popup = Режим поля зрения переключё
 ghost-gui-toggle-hearing-popup-on = Теперь вы слышите все сообщения.
 ghost-gui-toggle-hearing-popup-off = Теперь вы слышите только радио и сообщения поблизости.
 
-ghost-target-window-title = Перемещение Призрака
-ghost-target-window-current-button = Переместиться: {$name}
-ghost-target-window-warp-to-title = [bold]Быстрое Перемещение[/bold]
+ghost-target-window-title = Телепорт Призрака
+ghost-target-window-current-button = Телепорт: {$name}
+ghost-target-window-warp-to-title = [bold]Быстрый Телепорт[/bold]
 ghost-target-window-warp-to-most-followed = Больше Всего Наблюдателей
 ghost-target-window-warp-to-random-followed = Случайный Игрок с Наблюдателями
 ghost-target-window-warp-to-random = Случайный игрок
-ghost-target-window-warp-to-most-followed-tooltip = Переместиться к игроку с наибольшим числом наблюдателей
-ghost-target-window-warp-to-random-followed-tooltip = Переместиться к случайному игроку, за которым наблюдают
-ghost-target-window-warp-to-random-tooltip = Переместиться к случайному игроку
+ghost-target-window-warp-to-most-followed-tooltip = Телепортироваться к игроку с наибольшим числом наблюдателей
+ghost-target-window-warp-to-random-followed-tooltip = Телепортироваться к случайному игроку, за которым наблюдают
+ghost-target-window-warp-to-random-tooltip = Телепортироваться к случайному игроку
 
 ghost-roles-window-title = Роли Призраков
 ghost-roles-window-available-button = Доступно ({$rolesCount})

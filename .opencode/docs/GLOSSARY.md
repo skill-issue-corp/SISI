@@ -95,6 +95,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | uplink | аплинк |
 | valid | валид |
 | voiceless dead | безмолвный мертвец |
+| warp (teleportation) | телепорт |
 | waste network | сеть отходов |
 | wound | рана |
 | wraith | фантом |
