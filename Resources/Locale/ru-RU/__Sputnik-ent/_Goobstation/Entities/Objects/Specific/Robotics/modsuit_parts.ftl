@@ -28,7 +28,7 @@ ent-ModsuitPlatingEngineer = стандартная обшивка МОД инж
 ent-ModsuitPlatingSecurity = стандартная обшивка МОД службы безопасности «солдат»
     .desc = Деталь для сборки модсьюта.
 
-ent-ModsuitPlatingHeadOfSecurity = стандартная обшивка МОД главы службы безопасности «бастион»
+ent-ModsuitPlatingHeadOfSecurity = стандартная обшивка МОД главы сб «бастион»
     .desc = Деталь для сборки модсьюта.
 
 ent-ModsuitPlatingCaptain = стандартная обшивка МОД капитана «магнат»

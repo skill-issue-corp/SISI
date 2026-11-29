@@ -4,7 +4,7 @@ ent-UndeterminedVoidsuitParamedic = селектор скафандра пара
 ent-UndeterminedVoidsuitSecurity = селектор скафандра службы безопасности
     .desc = Небольшой пульт, который доставляет выбранный скафандр или модсьют с помощью блюспейс-технологии.
 
-ent-UndeterminedVoidsuitHeadOfSecurity = селектор скафандра главы службы безопасности
+ent-UndeterminedVoidsuitHeadOfSecurity = селектор скафандра главы сб
     .desc = Небольшой пульт, который доставляет выбранный скафандр или модсьют с помощью блюспейс-технологии.
 
 ent-UndeterminedVoidsuitEngineer = селектор скафандра инженера

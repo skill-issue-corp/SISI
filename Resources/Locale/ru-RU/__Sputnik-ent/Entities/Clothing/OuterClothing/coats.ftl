@@ -19,7 +19,7 @@ ent-ClothingOuterArmorHoS = { ent-ClothingOuterArmorBase }
 ent-ClothingOuterArmorWarden = { ent-ClothingOuterArmorBase }
     .desc = { ent-ClothingOuterArmorBase.desc }
 
-ent-ClothingOuterCoatHoSTrench = бронированный плащ главы службы безопасности
+ent-ClothingOuterCoatHoSTrench = бронированный плащ главы сб
     .desc = Шинель, усиленная особым сплавом. Дополнительная защита и стиль для тех, кто привык командовать.
 
 ent-ClothingOuterCoatJensen = плащ дженсена

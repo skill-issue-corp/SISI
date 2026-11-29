@@ -46,14 +46,14 @@ ent-ClothingUniformJumpskirtEngineering = юбка-комбинезон инже
 ent-ClothingUniformJumpskirtHoP = юбка-комбинезон главы персонала
     .desc = Довольно скучная и безобидная. Идеально подходит, чтобы исчезнуть с лица вселенной.
 
-ent-ClothingUniformJumpskirtHoS = юбка-комбинезон главы службы безопасности
+ent-ClothingUniformJumpskirtHoS = юбка-комбинезон главы сб
     .desc = Ярко-красная и отутюженная, как это часто и бывает с жертвами службы безопасности.
 
-ent-ClothingUniformJumpskirtHoSAlt = водолазка главы службы безопасности
-    .desc = Водолазка для тех, у кого хватило силы и дисциплины стать Главой Службы Безопасности.
+ent-ClothingUniformJumpskirtHoSAlt = водолазка главы сб
+    .desc = Водолазка для тех, у кого хватило силы и дисциплины стать Главой СБ.
 
-ent-ClothingUniformJumpskirtHoSParadeMale = парадная форма главы службы безопасности
-    .desc = Роскошная форма главы службы безопасности для особых случаев.
+ent-ClothingUniformJumpskirtHoSParadeMale = парадная форма главы сб
+    .desc = Роскошная форма главы сб для особых случаев.
 
 ent-ClothingUniformJumpskirtCommandGeneric = юбка-комбинезон командования
     .desc = Обычный комбинезон в цветах Командования, без принадлежности к конкретному отделу.
@@ -98,7 +98,7 @@ ent-ClothingUniformJumpskirtSec = юбка-комбинезон службы б�
     .desc = Юбка-комбинезон из прочного материала, обеспечивающего надёжную защиту.
 
 ent-ClothingUniformJumpskirtWarden = форма смотрителя
-    .desc = Парадная форма офицеров службы безопасности в комплекте с пряжкой NanoTrasen.
+    .desc = Парадная форма офицеров сб в комплекте с пряжкой NanoTrasen.
 
 ent-ClothingUniformJumpskirtLibrarian = юбка-комбинезон библиотекаря
     .desc = Уютный зелёный наряд, достойный хранителя книг.
@@ -115,7 +115,7 @@ ent-ClothingUniformJumpskirtCapFormalDress = парадное платье ка�
 ent-ClothingUniformJumpskirtCentcomFormalDress = парадное платье центрального командования
     .desc = Платье для особых случаев.
 
-ent-ClothingUniformJumpskirtHosFormal = парадное платье главы службы безопасности
+ent-ClothingUniformJumpskirtHosFormal = парадное платье главы сб
     .desc = Платье для особых случаев.
 
 ent-ClothingUniformJumpskirtOperative = юбка-комбинезон оперативника

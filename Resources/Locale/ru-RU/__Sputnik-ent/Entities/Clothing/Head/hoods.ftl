@@ -79,7 +79,7 @@ ent-ClothingHeadHatHoodWinterEngineer = капюшон зимней куртки
 ent-ClothingHeadHatHoodWinterHOP = капюшон зимней куртки главы персонала
     .desc = { ent-ClothingHeadHatHoodWinterBase.desc }
 
-ent-ClothingHeadHatHoodWinterHOS = капюшон зимней куртки главы службы безопасности
+ent-ClothingHeadHatHoodWinterHOS = капюшон зимней куртки главы сб
     .desc = { ent-ClothingHeadHatHoodWinterBase.desc }
 
 ent-ClothingHeadHatHoodWinterHydro = капюшон куртки гидропоники

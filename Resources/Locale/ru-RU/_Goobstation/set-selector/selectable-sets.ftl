@@ -168,15 +168,15 @@ selectable-set-security-modsuit-desc =
     Модульный скафандр с керамическими вставками. Защищает лучше
     обычного скафандра, но сильнее сковывает движения.
 
-selectable-set-headofsecurity-voidsuit-name = Скафандр Главы службы безопасности
+selectable-set-headofsecurity-voidsuit-name = Скафандр Главы сб
 selectable-set-headofsecurity-voidsuit-desc =
     Лёгкий скафандр. Часть материала убрали с менее важных участков, чтобы немного усилить
     защиту жизненно важных органов и повысить подвижность
     по сравнению со стандартным скафандром службы безопасности.
 
-selectable-set-headofsecurity-modsuit-name = Модсьют Главы службы безопасности «бастион»
+selectable-set-headofsecurity-modsuit-name = Модсьют Главы сб «бастион»
 selectable-set-headofsecurity-modsuit-desc =
-    Модульный скафандр с дорогой пластитановой бронёй для главы службы безопасности.
+    Модульный скафандр с дорогой пластитановой бронёй для главы сб.
     Оснащён встроенным внутривенным инъектором стимуляторов под управлением ИИ.
 
 selectable-set-engineering-voidsuit-name = Инженерный скафандр

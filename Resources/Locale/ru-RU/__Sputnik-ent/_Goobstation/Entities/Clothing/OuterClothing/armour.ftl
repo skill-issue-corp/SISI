@@ -7,7 +7,7 @@ ent-ClothingOuterArmourDurathread = дюратканевая броня
 ent-ClothingOuterArmorHelldiver = тактический скафандр утилизатора NT-01
     .desc = Эта броня входит в стандартное снаряжение NanoTrasen и сделана из того же титанового сплава, что и корпус Голиафа.
 
-ent-ClothingOuterArmorHoSVestWeb = бронежилет-разгрузка главы службы безопасности
+ent-ClothingOuterArmorHoSVestWeb = бронежилет-разгрузка главы сб
     .desc = Качественный бронежилет из прочного синтетического материала. Несмотря на серьёзное бронирование, он на удивление гибкий и лёгкий.
 
 ent-ClothingOuterCapJacket = бронированная куртка капитана

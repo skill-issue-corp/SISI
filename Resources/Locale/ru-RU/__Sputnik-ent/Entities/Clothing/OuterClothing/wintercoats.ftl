@@ -43,10 +43,10 @@ ent-ClothingOuterWinterGen = зимняя куртка генетика
 ent-ClothingOuterWinterHoP = зимняя куртка главы персонала
     .desc = { ent-ClothingOuterWinterCoatToggleable.desc }
 
-ent-ClothingOuterWinterHoS = бронированная зимняя куртка главы службы безопасности
-    .desc = Прочная, практичная зимняя куртка защищает главу службы безопасности от любых угроз, которым самое место в бриге, и от переохлаждения.
+ent-ClothingOuterWinterHoS = бронированная зимняя куртка главы сб
+    .desc = Прочная, практичная зимняя куртка защищает главу сб от любых угроз, которым самое место в бриге, и от переохлаждения.
 
-ent-ClothingOuterWinterHoSUnarmored = зимняя куртка главы службы безопасности
+ent-ClothingOuterWinterHoSUnarmored = зимняя куртка главы сб
     .desc = Куртка прочная, куртка тёплая, но куртка не бронированная.
 
 ent-ClothingOuterWinterHydro = зимняя куртка гидропоники

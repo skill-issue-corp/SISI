@@ -19,7 +19,7 @@ ent-TechnicalAssistantPDA = КПК технического ассистента
 ent-MedicalInternPDA = КПК интерна
     .desc = Почему он не белый?
 
-ent-SecurityCadetPDA = КПК курсанта службы безопасности
+ent-SecurityCadetPDA = КПК кадета сб
     .desc = Почему он не красный?
 
 ent-ResearchAssistantPDA = КПК научного ассистента
@@ -114,7 +114,7 @@ ent-RnDPDA = КПК научного руководителя
 ent-SciencePDA = КПК научного отдела
     .desc = Покрыт неизвестной липкой субстанцией.
 
-ent-HoSPDA = КПК главы службы безопасности
+ent-HoSPDA = КПК главы сб
     .desc = Кто носит этот КПК, тот и есть закон.
 
 ent-WardenPDA = КПК смотрителя

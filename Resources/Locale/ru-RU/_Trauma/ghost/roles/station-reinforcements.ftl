@@ -1,6 +1,6 @@
 ghost-role-information-reinforcement-detective-name = Подкрепление Станции (Детектив)
-ghost-role-information-reinforcement-sec-name = Подкрепление Станции (Офицер Службы Безопасности)
-ghost-role-information-reinforcement-fast-sec-name = Подкрепление Станции (Офицер Службы Безопасности)(Экспресс)
+ghost-role-information-reinforcement-sec-name = Подкрепление Станции (Офицер СБ)
+ghost-role-information-reinforcement-fast-sec-name = Подкрепление Станции (Офицер СБ)(Экспресс)
 ghost-role-information-reinforcement-specialist-sec-name = Подкрепление Станции (Специалист Службы Безопасности)
 ghost-role-information-reinforcement-specialist-laser-name = Подкрепление Станции (Специалист Службы Безопасности - Лазер)
 ghost-role-information-reinforcement-specialist-riot-melee-name = Подкрепление Станции (Специалист Службы Безопасности - Беспорядки)
@@ -8,7 +8,7 @@ ghost-role-information-reinforcement-specialist-riot-ranged-name = Подкре�
 ghost-role-information-reinforcement-specialist-heavy-laser-name = Подкрепление Станции (Специалист Службы Безопасности - Тяжёлый Лазер)
 ghost-role-information-reinforcement-specialist-shield-name = Подкрепление Станции (Специалист Службы Безопасности - Щит)
 ghost-role-information-reinforcement-specialist-brigmedic-name = Подкрепление Станции (Специалист Службы Безопасности - Бригмедик)
-ghost-role-information-reinforcement-cadet-name = Подкрепление Станции (Кадет Службы Безопасности)
+ghost-role-information-reinforcement-cadet-name = Подкрепление Станции (Кадет СБ)
 
 ghost-role-information-reinforcement-doctor-name = Подкрепление Станции (Врач)
 ghost-role-information-reinforcement-chemist-name = Подкрепление Станции (Химик)

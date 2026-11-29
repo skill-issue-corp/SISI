@@ -1,7 +1,7 @@
 job-supervisors-centcom = Центральное Командование
 job-supervisors-captain = Капитан
 job-supervisors-hop = Глава Персонала
-job-supervisors-hos = Глава Службы Безопасности
+job-supervisors-hos = Глава СБ
 job-supervisors-ce = Старший Инженер
 job-supervisors-cmo = Главный Врач
 job-supervisors-rd = Научный Руководитель
@@ -9,7 +9,7 @@ job-supervisors-qm = Квартирмейстер
 job-supervisors-service = Повара, Ботаники, Бармен и Глава Персонала
 job-supervisors-engineering = Станционные Инженеры, Атмосферные Техники и Старший Инженер
 job-supervisors-medicine = Врачи, Парамедики, Химики и Главный Врач
-job-supervisors-security = Офицеры Службы Безопасности, Смотритель и Глава Службы Безопасности
+job-supervisors-security = Офицеры СБ, Смотритель и Глава СБ
 job-supervisors-science = Учёные и Научный Руководитель
 job-supervisors-hire = наниматель
 job-supervisors-everyone = абсолютно все

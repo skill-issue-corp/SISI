@@ -37,7 +37,7 @@ ent-ClothingHeadHelmetHardsuitMedical = шлем скафандра главно
 ent-ClothingHeadHelmetHardsuitRd = шлем экспериментального научного скафандра
     .desc = Лёгкий шлем скафандра, который не стесняет движений головы.
 
-ent-ClothingHeadHelmetHardsuitSecurityRed = шлем скафандра главы службы безопасности
+ent-ClothingHeadHelmetHardsuitSecurityRed = шлем скафандра главы сб
     .desc = Шлем скафандра службы безопасности с новейшим совершенно секретным ПО NT-HUD. Принадлежит ГСБ.
 
 ent-ClothingHeadHelmetHardsuitLuxury = шлем роскошного скафандра шахтёра

@@ -52,7 +52,7 @@ ent-SuitStorageRD = { ent-SuitStorageBase }
 
 ent-SuitStorageHOS = { ent-SuitStorageBase }
     .desc = { ent-SuitStorageBase.desc }
-    .suffix = Глава Службы Безопасности
+    .suffix = Глава СБ
 
 ent-SuitStorageWarden = { ent-SuitStorageBase }
     .desc = { ent-SuitStorageBase.desc }

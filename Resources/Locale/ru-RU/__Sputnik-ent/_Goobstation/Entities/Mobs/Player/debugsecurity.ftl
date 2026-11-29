@@ -1,13 +1,13 @@
-ent-MobHumanSecurityOfficerSuit = Офицер Службы Безопасности в Скафандре
+ent-MobHumanSecurityOfficerSuit = Офицер СБ в Скафандре
     .desc = { ent-MobHumanSecurityBase.desc }
 
-ent-MobHumanSecurityOfficerModSuit = Офицер Службы Безопасности в Модсьюте
+ent-MobHumanSecurityOfficerModSuit = Офицер СБ в Модсьюте
     .desc = { ent-MobHumanSecurityBase.desc }
 
-ent-MobHumanHosModSuit = Глава Службы Безопасности в Модсьюте
+ent-MobHumanHosModSuit = Глава СБ в Модсьюте
     .desc = { ent-MobHumanSecurityBase.desc }
 
-ent-MobHumanHoSSuit = Глава Службы Безопасности в Скафандре
+ent-MobHumanHoSSuit = Глава СБ в Скафандре
     .desc = { ent-MobHumanSecurityBase.desc }
 
 ent-MobHumanWardenSuit = Смотритель в Скафандре
@@ -16,19 +16,19 @@ ent-MobHumanWardenSuit = Смотритель в Скафандре
 ent-MobHumanBrigmedicSuit = Бригмедик в Скафандре
     .desc = { ent-MobHumanSecurityBase.desc }
 
-ent-MobHumanSecurityOfficerBulletproofArmorHelmet = Офицер Службы Безопасности в Пуленепробиваемой Броне
+ent-MobHumanSecurityOfficerBulletproofArmorHelmet = Офицер СБ в Пуленепробиваемой Броне
     .desc = { ent-MobHumanSecurityBase.desc }
 
-ent-MobHumanSecurityOfficerRiotArmorHelmet = Офицер Службы Безопасности в Противоударной Броне
+ent-MobHumanSecurityOfficerRiotArmorHelmet = Офицер СБ в Противоударной Броне
     .desc = { ent-MobHumanSecurityBase.desc }
 
-ent-MobHumanSecurityOfficerReflectiveArmorHelmet = Офицер Службы Безопасности в Отражающей Броне
+ent-MobHumanSecurityOfficerReflectiveArmorHelmet = Офицер СБ в Отражающей Броне
     .desc = { ent-MobHumanSecurityBase.desc }
 
-ent-MobHumanSecurityOfficerBasicArmorHelmet = Офицер Службы Безопасности в Базовой Броне
+ent-MobHumanSecurityOfficerBasicArmorHelmet = Офицер СБ в Базовой Броне
     .desc = { ent-MobHumanSecurityBase.desc }
 
-ent-MobHumanHos = Глава Службы Безопасности
+ent-MobHumanHos = Глава СБ
     .desc = { ent-MobHumanSecurityBase.desc }
 
 ent-MobHumanBrigmedic = Бригмедик
@@ -37,6 +37,6 @@ ent-MobHumanBrigmedic = Бригмедик
 ent-MobHumanWarden = Смотритель
     .desc = { ent-MobHumanSecurityBase.desc }
 
-ent-MobHumanSecurityBase = Базовый Сотрудник Службы Безопасности
+ent-MobHumanSecurityBase = Базовый Сотрудник СБ
     .desc = { ent-MobHuman.desc }
     .suffix = DEBUG

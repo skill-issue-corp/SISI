@@ -22,7 +22,7 @@ ent-GmanIDCard = странная ID-карта
 ent-HighCommandIDCard = ID-карта верховного командования
     .desc = Особенно вычурная ID-карта Синдиката. Встроенный взломщик доступа открывает почти любую дверь.
 
-ent-SecurityClownIDCard = ID-карта клоуна службы безопасности
+ent-SecurityClownIDCard = ID-карта клоуна сб
     .desc = { ent-IDCardStandard.desc }
 
 ent-CommandMaidIDCard = ID-карта командной горничной

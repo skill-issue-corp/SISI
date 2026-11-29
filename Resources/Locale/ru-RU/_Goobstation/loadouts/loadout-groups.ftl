@@ -74,14 +74,14 @@ loadout-group-chief-engineer-envirosuit = Старшего Инженера: э�
 loadout-group-chief-engineer-envirogloves = Старшего Инженера: экоперчатки
 
 # Security Officer
-loadout-group-security-officer-envirohelm = Офицера Службы Безопасности: экошлем
-loadout-group-security-officer-envirosuit = Офицера Службы Безопасности: экокостюм
-loadout-group-security-officer-envirogloves = Офицера Службы Безопасности: экоперчатки
+loadout-group-security-officer-envirohelm = Офицера СБ: экошлем
+loadout-group-security-officer-envirosuit = Офицера СБ: экокостюм
+loadout-group-security-officer-envirogloves = Офицера СБ: экоперчатки
 
 # Security Cadet
-loadout-group-security-cadet-envirohelm = Курсанта Службы Безопасности: экошлем
-loadout-group-security-cadet-envirosuit = Курсанта Службы Безопасности: экокостюм
-loadout-group-security-cadet-envirogloves = Курсанта Службы Безопасности: экоперчатки
+loadout-group-security-cadet-envirohelm = Кадета СБ: экошлем
+loadout-group-security-cadet-envirosuit = Кадета СБ: экокостюм
+loadout-group-security-cadet-envirogloves = Кадета СБ: экоперчатки
 
 # Detective
 loadout-group-detective-envirohelm = Детектива: экошлем
@@ -196,9 +196,9 @@ loadout-group-chemist-envirosuit = Химика: экокостюм
 loadout-group-chemist-envirogloves = Химика: экоперчатки
 
 # Head of Security
-loadout-group-head-of-security-envirohelm = Главы Службы Безопасности: экошлем
-loadout-group-head-of-security-envirosuit = Главы Службы Безопасности: экокостюм
-loadout-group-head-of-security-envirogloves = Главы Службы Безопасности: экоперчатки
+loadout-group-head-of-security-envirohelm = Главы СБ: экошлем
+loadout-group-head-of-security-envirosuit = Главы СБ: экокостюм
+loadout-group-head-of-security-envirogloves = Главы СБ: экоперчатки
 
 # Brigmedic
 loadout-group-brigmedic-envirohelm = Бригмедика: экошлем

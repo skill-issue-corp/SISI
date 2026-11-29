@@ -85,20 +85,20 @@ ent-ClothingUniformJumpsuitEngineeringHazard = комбинезон для оп�
 ent-ClothingUniformJumpsuitHoP = комбинезон главы персонала
     .desc = Довольно скучный и безобидный. Идеально подходит, чтобы исчезнуть с лица вселенной.
 
-ent-ClothingUniformJumpsuitHoS = комбинезон главы службы безопасности
+ent-ClothingUniformJumpsuitHoS = комбинезон главы сб
     .desc = Ярко-красный и отутюженный, как это часто и бывает с жертвами службы безопасности.
 
-ent-ClothingUniformJumpsuitHoSAlt = водолазка главы службы безопасности
-    .desc = Водолазка для тех, у кого хватило силы и дисциплины стать Главой Службы Безопасности.
+ent-ClothingUniformJumpsuitHoSAlt = водолазка главы сб
+    .desc = Водолазка для тех, у кого хватило силы и дисциплины стать Главой СБ.
 
-ent-ClothingUniformJumpsuitHoSBlue = синий комбинезон главы службы безопасности
-    .desc = Синий комбинезон Главы Службы Безопасности.
+ent-ClothingUniformJumpsuitHoSBlue = синий комбинезон главы сб
+    .desc = Синий комбинезон Главы СБ.
 
-ent-ClothingUniformJumpsuitHoSGrey = серый комбинезон главы службы безопасности
-    .desc = Серый комбинезон Главы Службы Безопасности, в котором он немного похож на пассажира.
+ent-ClothingUniformJumpsuitHoSGrey = серый комбинезон главы сб
+    .desc = Серый комбинезон Главы СБ, в котором он немного похож на пассажира.
 
-ent-ClothingUniformJumpsuitHoSParadeMale = парадная форма главы службы безопасности
-    .desc = Роскошная мужская форма главы службы безопасности для особых случаев.
+ent-ClothingUniformJumpsuitHoSParadeMale = парадная форма главы сб
+    .desc = Роскошная мужская форма главы сб для особых случаев.
 
 ent-ClothingUniformJumpsuitCommandGeneric = комбинезон командования
     .desc = Обычный комбинезон в цветах Командования, без принадлежности к конкретному отделу.
@@ -161,7 +161,7 @@ ent-ClothingUniformSecurityTrooper = форма патрульного
     .desc = Парадная форма, которую выдают Патрульным NanoTrasen. Обычно в комплекте идёт машина.
 
 ent-ClothingUniformJumpsuitWarden = форма смотрителя
-    .desc = Парадная форма офицеров службы безопасности в комплекте с пряжкой NanoTrasen.
+    .desc = Парадная форма офицеров сб в комплекте с пряжкой NanoTrasen.
 
 ent-ClothingUniformOveralls = рабочий полукомбинезон
     .desc = Отлично подходит для работы на улице.
@@ -205,7 +205,7 @@ ent-ClothingUniformJumpsuitCapFormal = парадный костюм капит�
 ent-ClothingUniformJumpsuitCentcomFormal = парадный костюм центрального командования
     .desc = Костюм для особых случаев.
 
-ent-ClothingUniformJumpsuitHosFormal = парадный костюм главы службы безопасности
+ent-ClothingUniformJumpsuitHosFormal = парадный костюм главы сб
     .desc = Костюм для особых случаев.
 
 ent-ClothingUniformJumpsuitOperative = комбинезон оперативника

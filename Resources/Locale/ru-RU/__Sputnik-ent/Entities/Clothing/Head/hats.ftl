@@ -25,7 +25,7 @@ ent-ClothingHeadHatBeretEngineering = инженерный берет
 ent-ClothingHeadHatBeretQM = берет квартирмейстера
     .desc = Берет с эмблемой отдела карго.
 
-ent-ClothingHeadHatBeretHoS = берет главы службы безопасности
+ent-ClothingHeadHatBeretHoS = берет главы сб
     .desc = Чёрный берет со знаком командирского звания. Для офицеров, которым стиль важнее безопасности.
 
 ent-ClothingHeadHatBeretWarden = берет смотрителя
@@ -73,8 +73,8 @@ ent-ClothingHeadHatFez = феска
 ent-ClothingHeadHatHopcap = фуражка главы персонала
     .desc = Стильная фуражка Главы Персонала. Показывает бумагам, кто тут главный.
 
-ent-ClothingHeadHatHoshat = фуражка главы службы безопасности
-    .desc = Стильная фуражка Главы Службы Безопасности. Показывает офицерам, кто тут главный.
+ent-ClothingHeadHatHoshat = фуражка главы сб
+    .desc = Стильная фуражка Главы СБ. Показывает офицерам, кто тут главный.
 
 ent-ClothingHeadHatOutlawHat = шляпа бандита
     .desc = В этой шляпе вы выглядите так, будто на рукояти вашего пистолета одна зарубка и ещё девятнадцать.

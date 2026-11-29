@@ -16,7 +16,7 @@ ent-ClothingHeadsetAltEngineering = полноразмерная гарниту�
 ent-ClothingHeadsetAltMedical = полноразмерная гарнитура главного врача
     .desc = { ent-ClothingHeadsetAltLoudspeaker.desc }
 
-ent-ClothingHeadsetAltSecurity = полноразмерная гарнитура главы службы безопасности
+ent-ClothingHeadsetAltSecurity = полноразмерная гарнитура главы сб
     .desc = { ent-ClothingHeadsetAltLoudspeaker.desc }
 
 ent-ClothingHeadsetAltScience = полноразмерная гарнитура научного руководителя

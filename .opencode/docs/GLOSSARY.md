@@ -18,6 +18,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | bluespace | блюспейс |
 | bola | бола |
 | brigmedic | бригмедик |
+| cadet | кадет |
 | CBURN | РХБЗЗ |
 | CentComm | ЦК |
 | central command | центральное командование |
@@ -46,6 +47,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | grounding rod | заземляющий стержень |
 | guidebook | руководство |
 | hardsuit | скафандр |
+| head of security | глава сб |
 | head revolutionary | глава революции |
 | hitscan | хитскан |
 | holoparasite | голопаразит |
@@ -73,6 +75,9 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | reflection | отражение |
 | salvage | утилизатор |
 | scurret | слизнекотик |
+| security cadet | кадет сб |
+| security clown | клоун сб |
+| security officer | офицер сб |
 | shadowling | тенеморф |
 | shield ripper | разрушитель щита |
 | silicon | синтетик |

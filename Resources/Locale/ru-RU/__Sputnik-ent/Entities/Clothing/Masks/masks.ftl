@@ -37,7 +37,7 @@ ent-ClothingMaskClown = { ent-ClothingMaskClownBase }
 ent-ClothingMaskClownBanana = парик и маска бананового клоуна
     .desc = { ent-ClothingMaskClownBase.desc }
 
-ent-ClothingMaskClownSecurity = парик и маска клоуна службы безопасности
+ent-ClothingMaskClownSecurity = парик и маска клоуна сб
     .desc = Пожалуй, несовместимые, зато защитные маска и парик.
 
 ent-ClothingMaskJoy = маска радости

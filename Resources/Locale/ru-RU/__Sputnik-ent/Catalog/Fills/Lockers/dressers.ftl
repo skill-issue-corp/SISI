@@ -16,7 +16,7 @@ ent-DresserHeadOfPersonnelFilled = { ent-Dresser }
 
 ent-DresserHeadOfSecurityFilled = { ent-Dresser }
     .desc = { ent-Dresser.desc }
-    .suffix = Заполнено, Глава Службы Безопасности
+    .suffix = Заполнено, Глава СБ
 
 ent-DresserQuarterMasterFilled = { ent-Dresser }
     .desc = { ent-Dresser.desc }

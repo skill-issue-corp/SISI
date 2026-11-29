@@ -104,7 +104,7 @@ ent-SpawnPointResearchDirector = директор по исследования�
 ent-SpawnPointScientist = учёный
     .desc = { ent-SpawnPointJobBase.desc }
 
-ent-SpawnPointHeadOfSecurity = глава службы безопасности
+ent-SpawnPointHeadOfSecurity = глава сб
     .desc = { ent-SpawnPointJobBase.desc }
 
 ent-SpawnPointWarden = смотритель

@@ -37,7 +37,7 @@ ent-ClothingOuterHardsuitMedical = скафандр главного врача
 ent-ClothingOuterHardsuitRd = экспериментальный научный скафандр
     .desc = Специальный костюм для работы в опасных условиях при низком давлении. Имеет дополнительный слой брони.
 
-ent-ClothingOuterHardsuitSecurityRed = скафандр главы службы безопасности
+ent-ClothingOuterHardsuitSecurityRed = скафандр главы сб
     .desc = Немного легче стандартного скафандра службы безопасности и немного лучше защищает.
 
 ent-ClothingOuterHardsuitLuxury = роскошный скафандр шахтёра

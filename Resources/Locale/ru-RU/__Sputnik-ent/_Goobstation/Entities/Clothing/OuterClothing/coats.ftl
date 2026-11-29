@@ -1,4 +1,4 @@
-ent-ClothingOuterArmorHoSExperimental = экспериментальный бронированный плащ главы службы безопасности
+ent-ClothingOuterArmorHoSExperimental = экспериментальный бронированный плащ главы сб
     .desc = Пальто, усиленное экспериментальным блюспейс-сплавом для дополнительной защиты и стиля тем, кто умеет держаться с достоинством.
 
 ent-ClothingOuterCoatZeusJacket = куртка «зевс»
