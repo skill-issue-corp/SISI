@@ -6,5 +6,5 @@
 
 cmd-showhealthbars-desc = Переключает отображение полос здоровья над существами.
 cmd-showhealthbars-help = Использование: showhealthbars [<DamageContainerId>]
-cmd-showhealthbars-notify-enabled = Слой здоровья включён для DamageContainers: {$args}.
-cmd-showhealthbars-notify-disabled = Слой здоровья отключён.
+cmd-showhealthbars-notify-enabled = Оверлей здоровья включён для DamageContainers: {$args}.
+cmd-showhealthbars-notify-disabled = Оверлей здоровья отключён.

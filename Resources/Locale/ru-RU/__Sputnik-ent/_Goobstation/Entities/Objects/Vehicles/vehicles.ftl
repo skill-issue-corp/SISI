@@ -23,7 +23,7 @@ ent-VehicleWheelchairFolded = { ent-VehicleWheelchair }
 ent-VehicleHoverchair = парящее кресло
     .desc = Роскошное парящее кресло, откиньтесь на спинку и расслабьтесь.
 
-ent-VehicleForkliftOverlay = накладка погрузчика
+ent-VehicleForkliftOverlay = оверлей погрузчика
     .desc = { "" }
 
 ent-VehicleForklift = погрузчик

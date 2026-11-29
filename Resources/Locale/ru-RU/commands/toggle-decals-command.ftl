@@ -1,2 +1,2 @@
-cmd-toggledecals-desc = Переключает слой декалей.
+cmd-toggledecals-desc = Переключает оверлей декалей.
 cmd-toggledecals-help = Использование: toggledecals

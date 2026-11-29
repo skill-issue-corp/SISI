@@ -68,6 +68,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | nitrous oxide | оксид азота |
 | nuclear operative | ядерный оперативник |
 | nuclear authentication disk | диск ядерной аутентификации |
+| overlay | оверлей |
 | PDA | КПК |
 | pinpointer | пинпоинтер |
 | pipenet | сеть труб |
