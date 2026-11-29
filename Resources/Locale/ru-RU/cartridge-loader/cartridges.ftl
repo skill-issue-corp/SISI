@@ -21,9 +21,9 @@ notekeeper-program-name = Заметки
 nano-task-program-name = НаноТаск
 news-read-program-name = Новости станции
 
-crew-manifest-program-name = Список экипажа
+crew-manifest-program-name = Манифест экипажа
 crew-manifest-cartridge-loading = Загрузка ...
-crew-manifest-cartridge-loading-failed = Не удалось загрузить список экипажа!
+crew-manifest-cartridge-loading-failed = Не удалось загрузить манифест экипажа!
 
 net-probe-program-name = СетевойСканер
 net-probe-scan = Устройство {$device} просканировано!

@@ -55,6 +55,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | intent | интент |
 | internals | кислородное снаряжение / баллон |
 | jaunt | рывок |
+| manifest | манифест |
 | mansus grasp | хватка мансуса |
 | miltech | милтех |
 | mindshield | щит разума |

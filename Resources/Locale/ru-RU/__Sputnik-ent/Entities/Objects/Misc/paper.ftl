@@ -22,7 +22,7 @@ ent-PaperCargoInvoice = накладная карго
 ent-PaperNanoTaskItem = задание НаноТаска
     .desc = Распечатанное задание НаноТаска. Вставьте его в КПК, чтобы добавить в свой список задач.
 
-ent-PaperCargoBountyManifest = опись заказа
+ent-PaperCargoBountyManifest = манифест заказа
     .desc = Бумажная этикетка, отмечающая ящик с заказом. Продайте ящик с этой этикеткой, чтобы выполнить заказ.
 
 ent-PaperSalvageJobLabel = этикетка поставки утилизаторов

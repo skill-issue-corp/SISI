@@ -10,7 +10,7 @@ ent-NanoTaskCartridge = картридж НаноТаска
 ent-NewsReaderCartridge = картридж новостей
     .desc = Программа для чтения новостей.
 
-ent-CrewManifestCartridge = картридж списка экипажа
+ent-CrewManifestCartridge = картридж манифеста экипажа
     .desc = Программа для просмотра списка членов экипажа.
 
 ent-NetProbeCartridge = картридж СетевогоЗонда

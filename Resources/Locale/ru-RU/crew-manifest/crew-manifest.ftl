@@ -6,7 +6,7 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-crew-manifest-window-title = Список Экипажа
-crew-manifest-button-label = Список Экипажа
+crew-manifest-window-title = Манифест Экипажа
+crew-manifest-button-label = Манифест Экипажа
 crew-manifest-button-description = Показать список членов вашего экипажа
-crew-manifest-no-valid-station = Недопустимая станция или пустой список!
+crew-manifest-no-valid-station = Недопустимая станция или пустой манифест!
