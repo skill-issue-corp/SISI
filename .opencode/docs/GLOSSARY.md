@@ -85,6 +85,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | tesla coil | катушка теслы |
 | teslaloose | теслалуз |
 | tider | тайдер |
+| token | токен |
 | uplink | аплинк |
 | valid | валид |
 | voiceless dead | безмолвный мертвец |

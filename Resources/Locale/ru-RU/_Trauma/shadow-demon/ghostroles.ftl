@@ -7,4 +7,4 @@ ghost-role-information-shadow-demon-rules =
     Используйте темноту в свою пользу: там с вами никто не справится,
     и помните, что [color=red]все демоны — ваши союзники[/color], поэтому смело действуйте сообща.
 
-roles-shadow-demon-name-token = Тенедемон (Жетон)
+roles-shadow-demon-name-token = Тенедемон (Токен)
