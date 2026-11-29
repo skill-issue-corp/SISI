@@ -1,58 +1,36 @@
 <Document>
-  # Space Law
-  The charter of corporate rights grants the following rights to Nanotrasen Employees, in order of importance.
+  # Корпоративный Закон
+  Этим законом NanoTrasen поддерживает порядок на станции.
 
-  - 1. The right to follow corporate law.
-  - 2. The right to work towards the greater wealth and prosperity of Nanotrasen.
-  - 3. The right to respect one's superiors in management and understand the hard work they accomplished to achieve their position.
-  - 4. The right to a Nanotrasen appointed public defender. If no lawyer is currently available, then the security officer who arrested the employee will be appointed as their defender.
-  - 5. The right to not be prosecuted under a C§ 01 offense. This right is waived if the party fails to comply with lawful orders from security officers that resolves this offence.
 
-  ## Treatment Of Prisoners
 
-  The charter of corporate rights grants the following rights to Nanotrasen Prisoners, in order of importance.
 
-  - 1. The right to medical treatment.
-  - 2. The right to communications equipment, if not abused.
-  - 3. The right to food and water.
-  - 4. The right to their shift mandated PDA, unless tampered with; in which case a replacement will be issued.
-  - 5. The right to freedom of movement within the designated brig.
+  ## Эскалация
+  Ниже изложены общие правила применения силы. При грубом нарушении этих правил из-за чрезмерного применения силы нарушителя корпоративного закона могут освободить от наказания.
+  - Арест. Перед арестом нарушителя, совершившего нарушение 3-го типа или ниже, нужно окликнуть. Если он подчиняется, силу применять нельзя, кроме случаев, когда ему полагается телесное наказание.
+  - Назначение телесного наказания. Если нарушителю 1-го типа приказали устранить нарушение и он не выполнил первое требование, можно применить телесное наказание. В остальных случаях допускается применить его немедленно.
+  - Разрешение на применение смертоносной силы. Допускается, если офицер обоснованно опасается за свою жизнь или если лицо совершило нарушение 4-го или 5-го типа либо нестандартное нарушение и отказывается подчиниться.
 
-  ## Security
+  ## Особые Наказания
+  - 1.1: Сотрудников NanoTrasen без выданной компанией ID-карты следует держать под стражей, пока им не вернут карту или не выдадут новую. При необходимости их удерживают силой.
+  - 3.1: За неисполнение служебных обязанностей не назначают заключение в бриг. Сначала следует применить телесное наказание или ограничить доступ, если сотрудник занимает опасную должность.
+  - 3.2: Офицера, не соответствующего указанным стандартам, немедленно понижают до кадета, чтобы ограничить его доступ. За дальнейшее нарушение применяют правила о нестандартных нарушениях, повышая его до 4-го типа, и немедленно понижают офицера до класса D даже за один повторный проступок. Это правило в полной мере распространяется на смотрителя и Главу сб.
+  - 4.1: Любого члена командования, проявившего грубую некомпетентность, как описано в составе нарушения, немедленно понижают до класса D.
+  - 4.2: Если глава отдела не проходит оценку, ему назначают курс лечения и ограничивают доступ до его завершения. Отказ соблюдать план лечения может повлечь понижение до класса D.
 
-  The charter of corporate rights grants the following rights to Security Employees, in order of importance.
-
-  - 1. The right to search employees possessions on blue or higher alert, and to secure any contraband.
-  - 2. The right to search employees suspected of a crime on any alert, and to secure any contraband.
-  - 3. The right to check and remove any suspected illegal implants from crewmates suspected of possessing one.
-  - 4. The right to implant any crewmate convicted of any crime with tracking and/or mindshield implants.
-  - 5. The right to execute any crewmate refusing a mindshield implant.
-  - 6. The right to waive brig time for corporal punishment, not exceeding critical condition.
-
-  ## Sentencing
-
-  The charter of corporate rights grants the following rights to the Warden, Head of Security, and in their absence other security employees.
-
-  - 1. The right to sentence crewmates convicted of a crime for an appropriate time in the brig.
-  - 2. The right to extend brig times for trouble caused.
-  - 3. The right to use corporal punishment to retaliate against trouble caused.
-  - 4. The right to the responsibility to preserve the life of all captured terrorists, magic users, and alien creatures for study at centcom.
-
-  [color=red][bold]YOU MAY NOT EXCEED 5 MINUTES AS A BRIG TIME[/bold][/color]
-
-  ## Any total brig time that adds up to above 5 minutes will be shortened to meet this limit.
-
-  ## If it goes above 20 minutes, you may perma the person.
-
-  # Execution
-  - [bold]All executions are to be confirmed and overseen by the Captain.
-
-  # Narcotics and Prohibited substances
-
-  Schedule A: Any substance that is deemed minor or department-only contraband by the NT chemical compendium.
-  Schedule B: Any substance that is deemed major contraband by the NT chemical compendium.
-  Pyrotechnic: Any substance that is used for the purpose of arson or inciendiary attacks.
-
-  ## Crime Listing
-  - [textlink="Crime Listing" link="SpaceLawCrimeList"]
+  ## Определения
+  - Наркотики Списка A - химические вещества с ограничениями для отдельных отделов или незначительными ограничениями.
+  - Наркотики Списка B - химические вещества со строгими ограничениями.
+  - Пиротехнические Вещества - легковоспламеняющиеся и взрывчатые химические вещества.
+  - Сотрудник, Сотрудник NanoTrasen - разумное существо, работающее на борту станции по контракту с NanoTrasen.
+  - Сторонние Лица - любые разумные гуманоиды, не совершившие запретных нарушений.
+  - Командование - разумные сотрудники с командным доступом, назначенные NanoTrasen или капитаном.
+  - Глава Отдела - член командования, руководящий определённым отделом.
+  - Капитан - капитан станции, назначенный NanoTrasen. Исполняющий обязанности капитана не получает тех же прав, что назначенный NanoTrasen капитан.
+  - Класс D - расходное имущество NanoTrasen для экспериментов, нежелательных работ и любых других задач.
+  - Священник - сотрудник, способный к прорицанию и сверхъестественному исцелению с помощью священного писания одобренной веры.
+  - Казнь - наказание, порядок назначения которого установлен в разделе хартии о полномочиях капитана. Способ казни всегда должен исключать воскрешение: обезглавливание и изъятие головы, кремация или иной способ, полностью исключающий возвращение к жизни.
+  - Суд - на пограничной станции NanoTrasen Глава СБ выступает судьёй и обвинителем, а другой стороной выступают подсудимый и назначенный по закону защитник. В отсутствие Главы СБ его место занимает смотритель, а в отсутствие смотрителя - капитан.
+  - Магические Органы - органы с необычными магическими эффектами, например органы космической кобры. Единственные исключения - космические сердца и лёгкие, поскольку механизм их действия объясняется наукой.
+  - Одобренная Вера - сверхъестественная сущность или явление, о которых говорится как о благих в канонических текстах Библии, Корана, свитков Танаха или Заводной Скрижали.
 </Document>

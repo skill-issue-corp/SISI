@@ -1,10 +1,11 @@
-ent-MindRoleWizard = Роль призрак
+ent-MindRoleWizard = Роль Волшебника
     .desc = { ent-BaseMindRoleAntag.desc }
+
 ent-MindRoleApprentice = Роль Ученика
     .desc = { ent-BaseMindRoleAntag.desc }
-ent-SpawnPointWizard = { ent-BaseAntagSpawner }
-    .desc = { ent-BaseAntagSpawner.desc }
+
 ent-SpawnPointMarkerWizard = волшебник
     .desc = { ent-MarkerBase.desc }
+
 ent-BaseStationWizardTarget = { "" }
     .desc = { "" }

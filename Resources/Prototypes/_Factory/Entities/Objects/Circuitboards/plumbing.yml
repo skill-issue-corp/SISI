@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  parent: BaseMachineCircuitboard
+  id: PlumbingPumpCircuitboard
+  name: liquid pump board
+  components:
+  - type: Sprite
+    state: engineering
+  - type: MachineBoard
+    prototype: PlumbingPump

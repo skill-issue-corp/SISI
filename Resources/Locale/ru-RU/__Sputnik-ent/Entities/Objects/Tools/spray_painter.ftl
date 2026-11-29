@@ -1,10 +1,17 @@
-ent-SprayPainter = краскопульт
-    .desc = Краскопульт для окрашивания шлюзов и труб.
-ent-SprayPainterRecharging = { ent-SprayPainter }
-    .suffix = Адмем
-    .desc = { ent-SprayPainter.desc }
+ent-SprayPainterRecharging = краскопульт
+    .desc = Краскопульт для окрашивания шлюзов, труб и других предметов.
+    .suffix = Адмеме
+
+ent-SprayPainter = { ent-SprayPainterRecharging }
+    .desc = { ent-SprayPainterRecharging.desc }
+
+ent-SprayPainterBorg = экспериментальный краскопульт
+    .desc = Экспериментальный самозаряжающийся краскопульт, способный бесконечно воспроизводить сжатую краску.
+    .suffix = Борг
+
 ent-SprayPainterEmpty = { ent-SprayPainter }
-    .suffix = Пустой
     .desc = { ent-SprayPainter.desc }
-ent-SprayPainterAmmo = картридж краски
-    .desc = Картридж с жёстко спресованной краской, обычно используемый для краскопульта.
+    .suffix = Пусто
+
+ent-SprayPainterAmmo = сжатая краска
+    .desc = Картридж с сильно сжатой краской, обычно используется в краскопультах.

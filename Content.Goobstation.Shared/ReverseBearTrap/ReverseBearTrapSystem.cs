@@ -76,14 +76,16 @@ public sealed partial class ReverseBearTrapSystem : EntitySystem
         if (args.Handled)
             return;
 
+        if (args.HitEntities.Count == 0)
+            return;
+
         // Ensure we're actually hitting a valid target
-        if (args.HitEntities.Count == 0 ||
-            !HasComp<HumanoidProfileComponent>(args.HitEntities.First()) ||
+        var target = args.HitEntities.First();
+        if (!HasComp<HumanoidProfileComponent>(args.HitEntities.First()) ||
             _inventory.TryGetSlotEntity(args.HitEntities.First(), "head", out _))
             return;
 
         args.Handled = true;
-        var target = args.HitEntities[0];
         var user = args.User;
 
         _popup.PopupEntity(Loc.GetString("reverse-bear-trap-component-start-cuffing-observer",
@@ -130,7 +132,7 @@ public sealed partial class ReverseBearTrapSystem : EntitySystem
                 {
                     Act = () => AttemptEscape(uid, trap, args.User),
                     DoContactInteraction = true,
-                    Text = "Attempt escape"
+                    Text = "Попытаться выбраться" // SIS-TODO: Анхаркод локали
                 });
             }
             else
@@ -138,7 +140,7 @@ public sealed partial class ReverseBearTrapSystem : EntitySystem
                 args.Verbs.Add(new Verb()
                 {
                     DoContactInteraction = true,
-                    Text = "Remove trap",
+                    Text = "Снять ловушку", // SIS-TODO: Анхаркод локали
                     Disabled = activeItem is not {} tool || !_tool.HasQuality(tool, Welding),
                     Act = () =>
                     {
@@ -163,7 +165,7 @@ public sealed partial class ReverseBearTrapSystem : EntitySystem
                 args.Verbs.Add(new Verb()
                 {
                     DoContactInteraction = true,
-                    Text = "Unlock trap",
+                    Text = "Отпереть ловушку", // SIS-TODO: Анхаркод локали
                     Act = () =>
                     {
                         var user = args.User;

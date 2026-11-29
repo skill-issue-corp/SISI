@@ -1,9 +1,10 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 - type: entity
-  parent: BaseSkillChipAPTR
+  parent: BaseSkillChipIVYL
   id: SkillChipNukie
-  name: MRAM-Chip (gorlex)
+  name: IVYL-Chip (Gorlex)
+  description: A highly advanced skill chip used by Nuclear operatives.
   components:
   # TODO: evil sprite
   - type: Cybernetics
@@ -40,7 +41,7 @@
   components:
   - type: KnowledgeGrantOnWear
     skills:
-      MartialArtCQC: 50
+      MartialArtCQC: 100
 
 - type: entity
   parent: SkillChipNukie
@@ -54,7 +55,7 @@
       # still trained with guns but not much else
       MeleeKnowledge: 28
       ShootingKnowledge: 28
-      MartialArtCQC: 28
+      MartialArtCQC: 50
 
 - type: entity
   parent: BaseSkillChipAPTR
@@ -132,3 +133,14 @@
       KnowledgeWeaponsBludgeon: 10
       KnowledgeWeaponsShortBlade: 10
       KnowledgeWeaponsRifle: 30
+
+- type: entity
+  parent: BaseSkillChipIVYL
+  id: SkillChipMagicalKnowledge
+  name: IVYL-Chip (Magical Knowledge)
+  components:
+  - type: Cybernetics
+    disableChance: 1
+  - type: KnowledgeGrantOnWear
+    skills:
+      MagicalLiteracyKnowledge: 100

@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: latheRecipe
+  id: TeleporterChipBlank
+  materials: !Clear
+    Steel: 50
+    Plastic: 50
+    Silver: 25
+
+- type: latheRecipe
+  id: CableDetStack1
+  materials:
+    Plastic: 25
+    Plasma: 25
+    Gold: !Remove

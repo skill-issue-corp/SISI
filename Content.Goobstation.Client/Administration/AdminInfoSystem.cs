@@ -8,12 +8,18 @@ public sealed partial class AdminInfoSystem : EntitySystem
 {
     [Dependency] private IPlayerManager _player = default!;
     [Dependency] private IResourceManager _resource = default!;
+    [Dependency] private IClientNetManager _net = default!; // SIS-Replay_fix // SIS-TODO: Порт фикса реплеев Травме
 
     private readonly ResPath _markerPath = new("/flYi");
 
     public override void Initialize()
     {
         base.Initialize();
+
+        // SIS-Replay_fix Start // SIS-TODO: Порт фикса реплеев Травме
+        if (!_net.IsConnected)
+            return;
+        // SIS-Replay_fix
 
         if (MarkerExists(out var guid))
             RaiseNetworkEvent(new AdminInfoEvent(new NetUserId(guid)));

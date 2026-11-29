@@ -1,18 +1,18 @@
 ent-BaseMobBehonker = бехонкер
-    .desc = Парящий демонический аспект хонкоматери.
+    .desc = Парящее демоническое воплощение хонкоматери.
 
-ent-MobBehonkerElectrical = бехонкер
-    .suffix = Электро
+ent-MobBehonkerPyro = { ent-BaseMobBehonker }
     .desc = { ent-BaseMobBehonker.desc }
+    .suffix = Огненный
 
-ent-MobBehonkerPyro = бехонкер
-    .suffix = Пиро
+ent-MobBehonkerElectrical = { ent-BaseMobBehonker }
     .desc = { ent-BaseMobBehonker.desc }
+    .suffix = Электрический
 
-ent-MobBehonkerGrav = бехонкер
-    .suffix = Гравитация
+ent-MobBehonkerGrav = { ent-BaseMobBehonker }
     .desc = { ent-BaseMobBehonker.desc }
+    .suffix = Гравитационный
 
-ent-MobBehonkerIce = бехонкер
+ent-MobBehonkerIce = { ent-BaseMobBehonker }
+    .desc = { ent-BaseMobBehonker.desc }
     .suffix = Лёд
-    .desc = { ent-BaseMobBehonker.desc }

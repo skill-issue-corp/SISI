@@ -1,6 +1,6 @@
-ent-ArmBladeChangeling = { ent-ArmBlade }
-    .suffix = Неснимаемый
-    .desc = { ent-ArmBlade.desc }
+ent-ArmBladeChangeling = { ent-Armblade }
+    .desc = { ent-Armblade.desc }
+    .suffix = Несъёмный
 
 ent-FakeArmBladeChangeling = { ent-ArmBladeChangeling }
     .desc = { ent-ArmBladeChangeling.desc }

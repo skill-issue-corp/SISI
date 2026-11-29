@@ -1,75 +1,69 @@
-ent-SpawnMobBrullbar = спавнер бабайка
+ent-SpawnMobBrullbar = Точка Спавна Бруллбара
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobBrullbarKing = спавнер короля бабаек
+
+ent-SpawnMobBrullbarKing = Точка Спавна Короля Бруллбаров
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobBearGoon = спавнер медведя
+
+ent-SpawnMobBearGoon = Точка Спавна Медведя
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobWhiteWolf = спавнер белого волка
+
+ent-SpawnMobWhiteWolf = Точка Спавна Белого Волка
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobLivingCurse = спавнер живой плоти
+
+ent-SpawnMobLivingCurse = Точка Спавна Живого Проклятия
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobFermidSmall = спавнер фермид маленький
+
+ent-SpawnMobFermidLarge = Точка Спавна Большого Фермида
+    .desc = { "" }
+
+ent-SpawnMobFermidSmall = Точка Спавна Малого Фермида
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobFermidLarge = спавнер фермид большой
+
+ent-SpawnMobFermidWarrior = Точка Спавна Фермида-Воина
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobFermidWarrior = спавнер фермид воин
+
+ent-SpawnMobFermidQueen = Точка Спавна Королевы Фермидов
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobFermidQueen = спавнер фермид королева
+
+ent-SpawnMobSpookyGhost1 = Точка Спавна Жуткого Призрака
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobSpookyGhost1 = спавнер ???
+
+ent-SpawnBaseMobGlutton = Точка Спавна Обжоры
     .desc = { ent-MarkerBase.desc }
-ent-SpawnBaseMobGlutton = спавнер обжора
+
+ent-SpawnMobNanites = Точка Спавна Роя Нанитов
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobNanites = спавнер рой нанитов
+
+ent-SpawnGunBot = Точка Спавна Ганбота
     .desc = { ent-MarkerBase.desc }
-ent-SpawnGunBot = спавнер пушкобот
+
+ent-SpawnNukeBot = Точка Спавна ЯдерБота
     .desc = { ent-MarkerBase.desc }
-ent-SpawnNukeBot = спавнер пушкобот синдиката
+
+ent-SpawnMobAbyssCrawler = Точка Спавна Ползуна из бездны
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobFlockDrone = спавнер стаедрон
+
+ent-SpawnCMMobXenoDrone = Точка Спавна Древнего Дрона для утилизаторов
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobFlockBit = спавнер стаебит
+
+ent-SpawnCMMobXenoBurrower = Точка Спавна Древнего Землероя для утилизаторов
     .desc = { ent-MarkerBase.desc }
-ent-SpawnMobAbyssCrawler = спавнер пучинный ползун
+
+ent-SpawnCMMobXenoWarrior = Точка Спавна Древнего Воина для утилизаторов
     .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoDrone = спавнер древний Дрон
+
+ent-SpawnCMMobXenoCrusher = Точка Спавна Древнего Крушителя для утилизаторов
     .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoBurrower = спавнер древний Бурильщик
+
+ent-SpawnCMMobXenoRavager = Точка Спавна Древнего Опустошителя для утилизаторов
     .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoWarrior = спавнер древний Воитель
+
+ent-SpawnCMMobXenoKing = Точка Спавна Древнего Короля для утилизаторов
     .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoCrusher = спавнер древний Дробитель
+
+ent-SpawnCMMobXenoQueen = Точка Спавна Древней Королевы для утилизаторов
     .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoRavager = спавнер древний Разрушитель
+
+ent-SpawnCMMobXenoRogueKing = Точка Спавна Древнего Короля-Изгоя для утилизаторов
     .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoKing = спавнер древний Король
-    .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoQueen = спавнер древняя Королева
-    .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoRogueKing = спавнер древний Король-отступник
     .suffix = НЕ МАППИТЬ
-    .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoDroneSentient = { ent-SpawnCMMobXenoDrone }
-    .suffix = Роль призрака
-    .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoBurrowerSentient = { ent-SpawnCMMobXenoBurrower }
-    .suffix = Роль призрака
-    .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoWarriorSentient = { ent-SpawnCMMobXenoWarrior }
-    .suffix = Роль призрака
-    .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoCrusherSentient = { ent-SpawnCMMobXenoCrusher }
-    .suffix = Роль призрака
-    .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoRavagerSentient = { ent-SpawnCMMobXenoRavager }
-    .suffix = Роль призрака
-    .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoKingSentient = { ent-SpawnCMMobXenoKing }
-    .suffix = Роль призрака
-    .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoQueenSentient = { ent-SpawnCMMobXenoQueen }
-    .suffix = Роль призрака
-    .desc = { ent-MarkerBase.desc }
-ent-SpawnCMMobXenoRogueKingSentient = { ent-SpawnCMMobXenoRogueKing }
-    .suffix = НЕ МАППИТЬ, Роль призрака
-    .desc = { ent-MarkerBase.desc }

@@ -1,9 +1,11 @@
-ent-AccessBreakerUnlimited = разрушитель аутентификации
-    .desc = Новейшее устройство синдиката, специализированное для разблокировки и стирания доступа с электронных замков.
+ent-AccessBreakerUnlimited = взломщик доступа
+    .desc = Взломанный конфигуратор доступа, предназначенный для отпирания цифровых замков и стирания их настроек доступа.
     .suffix = Неограниченный
+
 ent-AccessBreaker = { ent-AccessBreakerUnlimited }
-    .suffix = Ограниченный
     .desc = { ent-AccessBreakerUnlimited.desc }
-ent-DoorJack = door jack
-    .desc = An ancient device used for hacking doors, its far too old and damaged to last more than a few uses.
-    .suffix = Limited
+    .suffix = Ограниченный
+
+ent-XenoborgAccessBreaker = взломщик доступа ксеноборгов
+    .desc = Устройство для стирания настроек доступа, разработанное ксеноборгами для взлома цифровых замков.
+    .suffix = Ограниченный

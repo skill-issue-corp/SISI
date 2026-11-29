@@ -7,7 +7,6 @@ using Content.Server.Audio;
 using Content.Server.Chat.Systems;
 using Content.Server.Pinpointer;
 using Content.Server.Polymorph.Systems;
-using Content.Server.Station.Systems;
 using Content.Server.Storage.EntitySystems;
 using Content.Shared.Actions;
 using Content.Shared.AlertLevel;
@@ -19,6 +18,7 @@ using Content.Shared.Light.Components;
 using Content.Shared.Light.EntitySystems;
 using Content.Shared.Overlays;
 using Content.Shared.Popups;
+using Content.Shared.Station.Systems;
 using Content.Shared.StatusEffectNew;
 using Content.Shared.Verbs;
 using Robust.Shared.Audio;
@@ -173,7 +173,7 @@ public sealed partial class ShadowlingAscensionEggSystem : EntitySystem
             "shadowling-ascension-message",
             ("location", FormattedMessage.RemoveMarkupPermissive(_navMap.GetNearestBeaconString(position))));
 
-        _chatSystem.DispatchStationAnnouncement(eggUid, message, "Central Command", false, null, Color.Red);
+        _chatSystem.DispatchStationAnnouncement(eggUid, message, "Центральное Командование", false, null, Color.Red); // SIS-TODO: Анхаркод локали
 
         if (_station.GetStationInMap(Transform(uid).MapID) is { } station)
             _alertLevel.SetLevel(station, DeltaSling, force: true);
@@ -237,7 +237,6 @@ public sealed partial class ShadowlingAscensionEggSystem : EntitySystem
             if (HasComp<LesserShadowlingComponent>(thrall))
             {
                 EntityManager.AddComponents(thrall, nightmareComps);
-                RemComp<ShadowlingShadowWalkComponent>(thrall);
                 continue; // Don't polymorph the lesser again
             }
 

@@ -1,100 +1,132 @@
 ent-RMCStairs = лестница
     .desc = Величайшее изобретение со времён реактивных гранат.
+
 ent-RMCStairsCorner = { ent-RMCStairs }
     .desc = { ent-RMCStairs.desc }
-    .suffix = Угловая
+    .suffix = Угол
+
 ent-RMCStairsLeft = { ent-RMCStairs }
     .desc = { ent-RMCStairs.desc }
-    .suffix = Левая
+    .suffix = Левый
+
 ent-RMCStairsRight = { ent-RMCStairs }
     .desc = { ent-RMCStairs.desc }
-    .suffix = Правая
+    .suffix = Правый
+
 ent-RMCStairsSolo = { ent-RMCStairs }
     .desc = { ent-RMCStairs.desc }
-    .suffix = Одиночная
+    .suffix = Соло
+
 ent-RMCStairsKutjevo = { ent-RMCStairs }
     .desc = { ent-RMCStairs.desc }
-ent-RMCStairsKutjevoCorner = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Угловая
-ent-RMCStairsKutjevoLeft = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Левая
-ent-RMCStairsKutjevoRight = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Правая
-ent-RMCStairsKutjevoSolo = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Одиночная
+
+ent-RMCStairsKutjevoCorner = { ent-RMCStairsCorner }
+    .desc = { ent-RMCStairsCorner.desc }
+    .suffix = Угол
+
+ent-RMCStairsKutjevoLeft = { ent-RMCStairsLeft }
+    .desc = { ent-RMCStairsLeft.desc }
+    .suffix = Левый
+
+ent-RMCStairsKutjevoRight = { ent-RMCStairsRight }
+    .desc = { ent-RMCStairsRight.desc }
+    .suffix = Правый
+
+ent-RMCStairsKutjevoSolo = { ent-RMCStairsSolo }
+    .desc = { ent-RMCStairsSolo.desc }
+    .suffix = Соло
+
 ent-RMCStairsIce = { ent-RMCStairs }
     .desc = { ent-RMCStairs.desc }
-ent-RMCStairsIceCorner = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Угловая
-ent-RMCStairsIceLeft = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Левая
-ent-RMCStairsIceRight = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Правая
-ent-RMCStairsIceSolo = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Одиночная
+
+ent-RMCStairsIceCorner = { ent-RMCStairsCorner }
+    .desc = { ent-RMCStairsCorner.desc }
+    .suffix = Угол
+
+ent-RMCStairsIceLeft = { ent-RMCStairsLeft }
+    .desc = { ent-RMCStairsLeft.desc }
+    .suffix = Левый
+
+ent-RMCStairsIceRight = { ent-RMCStairsRight }
+    .desc = { ent-RMCStairsRight.desc }
+    .suffix = Правый
+
+ent-RMCStairsIceSolo = { ent-RMCStairsSolo }
+    .desc = { ent-RMCStairsSolo.desc }
+    .suffix = Соло
+
 ent-RMCStairsDark = { ent-RMCStairs }
     .desc = { ent-RMCStairs.desc }
-ent-RMCStairsDarkCorner = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Угловая
-ent-RMCStairsDarkLeft = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Левая
-ent-RMCStairsDarkRight = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Правая
-ent-RMCStairsDarkSolo = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Одиночная
+
+ent-RMCStairsDarkCorner = { ent-RMCStairsCorner }
+    .desc = { ent-RMCStairsCorner.desc }
+    .suffix = Угол
+
+ent-RMCStairsDarkLeft = { ent-RMCStairsLeft }
+    .desc = { ent-RMCStairsLeft.desc }
+    .suffix = Левый
+
+ent-RMCStairsDarkRight = { ent-RMCStairsRight }
+    .desc = { ent-RMCStairsRight.desc }
+    .suffix = Правый
+
+ent-RMCStairsDarkSolo = { ent-RMCStairsSolo }
+    .desc = { ent-RMCStairsSolo.desc }
+    .suffix = Соло
+
 ent-RMCStairsRed = { ent-RMCStairs }
     .desc = { ent-RMCStairs.desc }
-ent-RMCStairsRedCorner = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Угловая
-ent-RMCStairsRedLeft = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Левая
-ent-RMCStairsRedRight = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Правая
-ent-RMCStairsRedSolo = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Одиночная
+
+ent-RMCStairsRedCorner = { ent-RMCStairsCorner }
+    .desc = { ent-RMCStairsCorner.desc }
+    .suffix = Угол
+
+ent-RMCStairsRedLeft = { ent-RMCStairsLeft }
+    .desc = { ent-RMCStairsLeft.desc }
+    .suffix = Левый
+
+ent-RMCStairsRedRight = { ent-RMCStairsRight }
+    .desc = { ent-RMCStairsRight.desc }
+    .suffix = Правый
+
+ent-RMCStairsRedSolo = { ent-RMCStairsSolo }
+    .desc = { ent-RMCStairsSolo.desc }
+    .suffix = Соло
+
 ent-RMCStairsWhite = { ent-RMCStairs }
     .desc = { ent-RMCStairs.desc }
-ent-RMCStairsWhiteCorner = { ent-RMCStairs }
+
+ent-RMCStairsWhiteCorner = { ent-RMCStairsCorner }
+    .desc = { ent-RMCStairsCorner.desc }
+    .suffix = Угол
+
+ent-RMCStairsWhiteLeft = { ent-RMCStairsLeft }
+    .desc = { ent-RMCStairsLeft.desc }
+    .suffix = Левый
+
+ent-RMCStairsWhiteRight = { ent-RMCStairsRight }
+    .desc = { ent-RMCStairsRight.desc }
+    .suffix = Правый
+
+ent-RMCStairsWhiteSolo = { ent-RMCStairsSolo }
+    .desc = { ent-RMCStairsSolo.desc }
+    .suffix = Соло
+
+ent-RMCStairsWood = { ent-RMCStairs }
     .desc = { ent-RMCStairs.desc }
-    .suffix = Угловая
-ent-RMCStairsWhiteLeft = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Левая
-ent-RMCStairsWhiteRight = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Правая
-ent-RMCStairsWhiteSolo = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-    .suffix = Одиночная
-ent-RMCStairsWoodBase = { ent-RMCStairs }
-    .desc = { ent-RMCStairs.desc }
-ent-RMCStairsWood = { ent-RMCStairsWoodBase }
-    .desc = { ent-RMCStairsWoodBase.desc }
-ent-RMCStairsWoodCorner = { ent-RMCStairsWoodBase }
-    .desc = { ent-RMCStairsWoodBase.desc }
-    .suffix = Угловая
-ent-RMCStairsWoodLeft = { ent-RMCStairsWoodBase }
-    .desc = { ent-RMCStairsWoodBase.desc }
-    .suffix = Левая
-ent-RMCStairsWoodRight = { ent-RMCStairsWoodBase }
-    .desc = { ent-RMCStairsWoodBase.desc }
-    .suffix = Правая
-ent-RMCStairsWoodSolo = { ent-RMCStairsWoodBase }
-    .desc = { ent-RMCStairsWoodBase.desc }
-    .suffix = Одиночная
+
+ent-RMCStairsWoodCorner = { ent-RMCStairsCorner }
+    .desc = { ent-RMCStairsCorner.desc }
+    .suffix = Угол
+
+ent-RMCStairsWoodLeft = { ent-RMCStairsLeft }
+    .desc = { ent-RMCStairsLeft.desc }
+    .suffix = Левый
+
+ent-RMCStairsWoodRight = { ent-RMCStairsRight }
+    .desc = { ent-RMCStairsRight.desc }
+    .suffix = Правый
+
+ent-RMCStairsWoodSolo = { ent-RMCStairsSolo }
+    .desc = { ent-RMCStairsSolo.desc }
+    .suffix = Соло

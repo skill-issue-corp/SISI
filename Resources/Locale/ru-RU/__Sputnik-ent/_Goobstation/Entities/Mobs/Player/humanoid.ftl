@@ -1,97 +1,87 @@
-ent-LostFrontierSalvagerSpawner = спавнер потерявшийся утилизатор Фронтира
-    .desc = { ent-MarkerBase.desc }
-ent-RandomHumanoidLostFrontierSalvager = роль призрака потерявшийся утилизатор Фронтира
-    .desc = { "" }
-ent-MobHumanRandom = Урист МакЧеловек
-    .suffix = Случайная внешность
+ent-MobHumanRandom = { ent-MobHuman }
     .desc = { ent-MobHuman.desc }
-ent-MobDionaRandom = Урист МакРастение
-    .suffix = Случайная внешность
+    .suffix = Случайная Внешность
+
+ent-MobDionaRandom = { ent-MobDiona }
     .desc = { ent-MobDiona.desc }
-ent-MobFelinidRandom = Урист МакФелинид
-    .suffix = Случайная внешность
-    .desc = { ent-MobFelinid.desc }
-ent-MobTajaranRandom = Урист МакТажаран
-    .suffix = Случайная внешность
-    .desc = { ent-MobTajaran.desc }
-ent-MobGingerbreadRandom = Урист МакПеченька
-    .suffix = Случайная внешность
+    .suffix = Случайная Внешность
+
+ent-MobGingerbreadRandom = { ent-MobGingerbread }
     .desc = { ent-MobGingerbread.desc }
-ent-MobMothRandom = Урист МакПушистик
-    .suffix = Случайная внешность
+    .suffix = Случайная Внешность
+
+ent-MobMothRandom = { ent-MobMoth }
     .desc = { ent-MobMoth.desc }
-ent-MobDwarfRandom = Урист МакКарлик
-    .suffix = Случайная внешность
+    .suffix = Случайная Внешность
+
+ent-MobDwarfRandom = { ent-MobDwarf }
     .desc = { ent-MobDwarf.desc }
-ent-MobHarpyRandom = Урист МакГарпия
-    .suffix = Случайная внешность
-    .desc = { ent-MobHarpy.desc }
-ent-MobRodentiaRandom = Урист МакКрыса
-    .suffix = Случайная внешность
-    .desc = { ent-MobRodentia.desc }
-ent-MobReptilianRandom = Урист МакЧешуйчатый
-    .suffix = Случайная внешность
+    .suffix = Случайная Внешность
+
+ent-MobReptilianRandom = { ent-MobReptilian }
     .desc = { ent-MobReptilian.desc }
-ent-MobVulpkaninRandom = Урист МакВульп
-    .suffix = Случайная внешность
-    .desc = { ent-MobVulpkanin.desc }
-ent-MobSlimePersonRandom = Урист МакСлизень
-    .suffix = Случайная внешность
+    .suffix = Случайная Внешность
+
+ent-MobSlimePersonRandom = { ent-MobSlimePerson }
     .desc = { ent-MobSlimePerson.desc }
-ent-MobYowieRandom = Урист МакЙоу
-    .suffix = Случайная внешность
-    .desc = { ent-MobYowie.desc }
-ent-MobVoxRandom = Урристити МакВокс
-    .suffix = Случайная внешность
+    .suffix = Случайная Внешность
+
+ent-MobVoxRandom = { ent-MobVox }
     .desc = { ent-MobVox.desc }
-ent-MobShadowkinRandom = Урист МакТенекин
-    .suffix = Случайная внешность
-    .desc = { ent-MobShadowkin.desc }
-ent-MobChitinidRandom = Урист МакЖук
-    .suffix = Случайная внешность
-    .desc = { ent-MobChitinid.desc }
-ent-MobFeroxiRandom = Урист МакФин
-    .suffix = Случайная внешность
-    .desc = { ent-MobFeroxi.desc }
-ent-RandomHumanoidSpawnerDeathSquadNoReq = Эскадрон Смерти
-    .suffix = Роль ОБР, Эскадрон Смерти, Нет требований
+    .suffix = Случайная Внешность
+
+ent-RandomHumanoidSpawnerDeathSquadNoReq = Прислужник Эскадрона Смерти
     .desc = { ent-RandomHumanoidSpawnerDeathSquad.desc }
-ent-RandomHumanoidSpawnerERTLeaderNoReq = Лидер ОБР
-    .suffix = Роль ОБР, Базовый, Нет требований
+    .suffix = РольОБР, Эскадрон Смерти, Без Требований
+
+ent-RandomHumanoidSpawnerERTLeaderNoReq = Заместитель Командира ОБР
     .desc = { ent-RandomHumanoidSpawnerERTLeader.desc }
-ent-RandomHumanoidSpawnerERTLeaderEVANoReq = Лидер ОБР
-    .suffix = Роль ОБР, Бронескафандр, Нет требований
+    .suffix = РольОБР, Базовый, Без Требований
+
+ent-RandomHumanoidSpawnerERTLeaderEVANoReq = Заместитель Командира ОБР
     .desc = { ent-RandomHumanoidSpawnerERTLeaderNoReq.desc }
-ent-RandomHumanoidSpawnerERTChaplainNoReq = ОБР священник
-    .suffix = Роль ОБР, Базовый, Нет требований
+    .suffix = РольОБР, Бронированный EVA, Без Требований
+
+ent-RandomHumanoidSpawnerERTChaplainNoReq = Дьякон ОБР
     .desc = { ent-RandomHumanoidSpawnerERTLeader.desc }
-ent-RandomHumanoidSpawnerERTChaplainEVANoReq = ОБР священник
-    .suffix = Роль ОБР, Бронескафандр
+    .suffix = РольОБР, Базовый, Без Требований
+
+ent-RandomHumanoidSpawnerERTChaplainEVANoReq = Дьякон ОБР
     .desc = { ent-RandomHumanoidSpawnerERTChaplainNoReq.desc }
-ent-RandomHumanoidSpawnerERTJanitorNoReq = ОБР уборщик
-    .suffix = Роль ОБР, Базовый, Нет требований
+    .suffix = РольОБР, Экокостюм EVA
+
+ent-RandomHumanoidSpawnerERTJanitorNoReq = Уборщик-Стажёр ОБР
     .desc = { ent-RandomHumanoidSpawnerERTLeaderNoReq.desc }
-ent-RandomHumanoidSpawnerERTJanitorEVANoReq = ОБР уборщик
-    .suffix = Роль ОБР, Бронескафандр, Нет требований
+    .suffix = РольОБР, Базовый, Без Требований
+
+ent-RandomHumanoidSpawnerERTJanitorEVANoReq = Уборщик-Стажёр ОБР
     .desc = { ent-RandomHumanoidSpawnerERTJanitorNoReq.desc }
-ent-RandomHumanoidSpawnerERTEngineerNoReq = ОБР инженер
-    .suffix = Роль ОБР, Базовый, Нет требований
+    .suffix = РольОБР, Экокостюм EVA, Без Требований
+
+ent-RandomHumanoidSpawnerERTEngineerNoReq = Инженер-Стажёр ОБР
     .desc = { ent-RandomHumanoidSpawnerERTLeaderNoReq.desc }
-ent-RandomHumanoidSpawnerERTEngineerEVANoReq = ОБР инженер
-    .suffix = Роль ОБР, Бронескафандр, Нет требований
+    .suffix = РольОБР, Базовый, Без Требований
+
+ent-RandomHumanoidSpawnerERTEngineerEVANoReq = Инженер-Стажёр ОБР
     .desc = { ent-RandomHumanoidSpawnerERTEngineerNoReq.desc }
-ent-RandomHumanoidSpawnerERTSecurityNoReq = ОБР офицер безопасности
-    .suffix = Роль ОБР, Базовый, Нет требований
+    .suffix = РольОБР, Экокостюм EVA, Без Требований
+
+ent-RandomHumanoidSpawnerERTSecurityNoReq = Кадет СБ ОБР
     .desc = { ent-RandomHumanoidSpawnerERTLeaderNoReq.desc }
-ent-RandomHumanoidSpawnerERTSecurityEVANoReq = ОБР офицер безопасности
-    .suffix = Роль ОБР, Бронескафандр, Нет требований
+    .suffix = РольОБР, Базовый, Без Требований
+
+ent-RandomHumanoidSpawnerERTSecurityEVANoReq = Кадет СБ ОБР
     .desc = { ent-RandomHumanoidSpawnerERTSecurity.desc }
-ent-RandomHumanoidSpawnerERTMedicalNoReq = ОБР медик
-    .suffix = Роль ОБР, Базовый, Нет требований
+    .suffix = РольОБР, Бронированный EVA, Без Требований
+
+ent-RandomHumanoidSpawnerERTMedicalNoReq = Медик-Стажёр ОБР
     .desc = { ent-RandomHumanoidSpawnerERTLeaderNoReq.desc }
-ent-RandomHumanoidSpawnerERTMedicalEVANoReq = ОБР медик
-    .suffix = Роль ОБР, Бронескафандр, Нет требований
+    .suffix = РольОБР, Базовый, Без Требований
+
+ent-RandomHumanoidSpawnerERTMedicalEVANoReq = Медик-Стажёр ОБР
     .desc = { ent-RandomHumanoidSpawnerERTMedical.desc }
-ent-RandomHumanoidSpawnerCBURNUnitNoReq = Агент РХБЗЗ
-    .suffix = Роль ОБР, Нет требований
+    .suffix = РольОБР, Бронированный EVA, Без Требований
+
+ent-RandomHumanoidSpawnerCBURNUnitNoReq = Кадет РХБЗЗ
     .desc = { "" }
+    .suffix = РольОБР, Без Требований

@@ -5,18 +5,29 @@
   parent: BaseItem
   id: BaseReactorPart
   components:
-  - type: ReactorPart
   - type: Sprite
     sprite: _FarHorizons/Structures/Power/Generation/FissionGenerator/reactor_parts.rsi
     layers:
     - state: default_rod
-      map: ["enum.NuclearPropertiesVisuals.Layer"]
+      map: ["enum.NuclearPropertiesVisuals.Layer",]
+      shader: Emissive
   - type: Item
     size: Huge
   - type: MultiHandedItem
-  - type: Tag
-    tags:
-    - ReactorPart
+  - type: ReactorPart
+  - type: AtmosExposed # removed while in a reactor
+  - type: Temperature
+    heatCapacity: 15000
+  - type: InternalTemperature
+    conductance: 1000
+  # glows when hot so you can tell if it will evaporate you
+  - type: Appearance
+  - type: BlackBody
+  - type: PointLight
+    netsync: false # light is done clientside
+    enabled: false
+    castShadows: false
+    falloff: 4
   - type: GuideHelp
     guides:
     - NuclearReactor
@@ -63,6 +74,8 @@
   - type: SentienceTarget
     flavorKind: station-event-random-sentience-flavor-inanimate
     weight: 0.2
+  - type: StaticPrice
+    price: 750
 
 - type: entity
   parent: [ BaseReactorFuelRod, BaseNuclearPropertiesCerenkite ]
@@ -142,6 +155,8 @@
   - type: PhysicalComposition
     materialComposition:
       Steel: 250
+  - type: StaticPrice
+    price: 400
 
 - type: entity
   parent: [ BaseReactorReflector, BaseNuclearPropertiesBohrum ]
@@ -187,6 +202,8 @@
     materialComposition:
       Steel: 250
       Gold: 500
+  - type: StaticPrice
+    price: 600
 
 - type: entity
   parent: [ BaseReactorReflector, BaseNuclearPropertiesSilver ]
@@ -202,6 +219,8 @@
     materialComposition:
       Steel: 250
       Gold: 500
+  - type: StaticPrice
+    price: 750
 
 - type: entity
   parent: [ BaseReactorReflector, BaseNuclearPropertiesGraphite ]
@@ -239,6 +258,8 @@
   - type: PhysicalComposition
     materialComposition:
       Steel: 250
+  - type: StaticPrice
+    price: 200
 
 - type: entity
   parent: [ BaseReactorGasChannel, BaseNuclearPropertiesSteel ]
@@ -264,6 +285,8 @@
     materialComposition:
       Steel: 250
       Gold: 250
+  - type: StaticPrice
+    price: 500
 
 - type: entity
   parent: [ BaseReactorGasChannel, BaseNuclearPropertiesSilver ]
@@ -348,6 +371,8 @@
     materialComposition:
       Steel: 250
       Diamond: 250
+  - type: StaticPrice
+    price: 8000
 
 # Heat Exchanger Rods
 - type: entity
@@ -367,6 +392,8 @@
   - type: PhysicalComposition
     materialComposition:
       Steel: 250
+  - type: StaticPrice
+    price: 100
 
 - type: entity
   parent: [ BaseReactorHeatExchanger, BaseNuclearPropertiesSteel ]
@@ -392,6 +419,8 @@
     materialComposition:
       Steel: 250
       Gold: 275
+  - type: StaticPrice
+    price: 500
 
 - type: entity
   parent: [ BaseReactorHeatExchanger, BaseNuclearPropertiesSilver ]
@@ -405,6 +434,8 @@
     materialComposition:
       Steel: 250
       Silver: 275
+  - type: StaticPrice
+    price: 300
 
 - type: entity
   parent: [ BaseReactorHeatExchanger, BaseNuclearPropertiesBrass ]
@@ -432,6 +463,8 @@
     materialComposition:
       Steel: 250
       Plasteel: 275
+  - type: StaticPrice
+    price: 150
 
 - type: entity
   parent: [ BaseReactorHeatExchanger, BaseNuclearPropertiesGlass ]
@@ -459,6 +492,8 @@
     materialComposition:
       Steel: 250
       PlasmaGlass: 275
+  - type: StaticPrice
+    price: 300
 
 - type: entity
   parent: [ BaseReactorHeatExchanger, BaseNuclearPropertiesDiamond ]
@@ -472,6 +507,8 @@
     materialComposition:
       Steel: 250
       Diamond: 275
+  - type: StaticPrice
+    price: 8000
 
 # Parts to chose from for a random prefab
 - type: weightedRandom

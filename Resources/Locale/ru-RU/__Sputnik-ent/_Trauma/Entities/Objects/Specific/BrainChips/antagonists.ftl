@@ -1,23 +1,26 @@
-ent-SkillChipNukie = MRAM-чип (горлекс)
-    .desc = { ent-BaseSkillChipAPTR.desc }
+ent-SkillChipNukie = IVYL-Чип (Горлекс)
+    .desc = Высокотехнологичный чип навыка, которым пользуются Ядерные оперативники.
 
-ent-SkillChipSyndieSoldierTeamLeader = MRAM-чип (лидер Синдиката)
+ent-SkillChipSyndieSoldierTeamLeader = Чип MRAM (лидер синдиката)
     .desc = { ent-SkillChipNukie.desc }
 
-ent-SkillChipSyndieSoldier = MRAM-чип (солдат Синдиката)
+ent-SkillChipSyndieSoldier = Чип MRAM (солдат синдиката)
     .desc = { ent-SkillChipNukie.desc }
 
-ent-SkillChipSyndieVisitor = MRAM-чип (гость Синдиката)
+ent-SkillChipSyndieVisitor = Чип MRAM (гость синдиката)
     .desc = { ent-BaseSkillChipAPTR.desc }
 
-ent-SkillChipPirateCaptainScooner = MRAM-чип (капитан пиратской шхуны)
+ent-SkillChipPirateCaptainScooner = Чип MRAM (капитан пиратов)
     .desc = { ent-BaseSkillChipAPTR.desc }
 
-ent-SkillChipPirateScooner = MRAM-чип (пират)
+ent-SkillChipPirateScooner = Чип MRAM (пират)
     .desc = { ent-BaseSkillChipAPTR.desc }
 
-ent-SkillChipBlackmarketeer = MRAM-чип (чёрный торговец)
+ent-SkillChipBlackmarketeer = Чип MRAM (торговец с чёрного рынка)
     .desc = { ent-BaseSkillChipAPTR.desc }
 
-ent-SkillChipCossack = MRAM-чип (казак)
+ent-SkillChipCossack = Чип MRAM (казак)
     .desc = { ent-BaseSkillChipAPTR.desc }
+
+ent-SkillChipMagicalKnowledge = IVYL-Чип (Магические Знания)
+    .desc = { ent-BaseSkillChipIVYL.desc }

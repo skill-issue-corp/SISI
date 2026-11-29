@@ -1,4 +1,8 @@
 ent-Screen = экран
     .desc = Отображает текст или время.
-ent-ArrivalsShuttleTimer = экран прибытия
+
+ent-ScreenDummy = { ent-Screen }
     .desc = { ent-Screen.desc }
+
+ent-ArrivalsShuttleTimer = экран прибытия
+    .desc = Показывает расчётное время прибытия шаттла.

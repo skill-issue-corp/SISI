@@ -1,23 +1,31 @@
 ent-CollideFloorTrap = { "" }
     .desc = { "" }
-ent-CollideFloorTrapSpawn = спавнер напольная ловушка
+
+ent-CollideFloorTrapSpawn = ловушка на полу с призывом
     .desc = { ent-CollideFloorTrap.desc }
-ent-FloorTrapExplosion = напольная ловушка взрывная
+
+ent-FloorTrapExplosion = взрывная ловушка на полу
     .desc = { ent-CollideFloorTrap.desc }
-ent-FloorTrapEMP = напольная ловушка ЭМИ
+
+ent-FloorTrapEMP = ЭМИ-ловушка на полу
     .desc = { ent-CollideFloorTrap.desc }
+
 ent-SpawnFloorTrapCarp = { ent-CollideFloorTrapSpawn }
+    .desc = { ent-CollideFloorTrapSpawn.desc }
     .suffix = Карп
-    .desc = { ent-CollideFloorTrapSpawn.desc }
+
 ent-SpawnFloorTrapBear = { ent-CollideFloorTrapSpawn }
+    .desc = { ent-CollideFloorTrapSpawn.desc }
     .suffix = Медведь
-    .desc = { ent-CollideFloorTrapSpawn.desc }
+
 ent-SpawnFloorTrapKangaroo = { ent-CollideFloorTrapSpawn }
+    .desc = { ent-CollideFloorTrapSpawn.desc }
     .suffix = Кенгуру
-    .desc = { ent-CollideFloorTrapSpawn.desc }
+
 ent-SpawnFloorTrapXenoDrone = { ent-CollideFloorTrapSpawn }
+    .desc = { ent-CollideFloorTrapSpawn.desc }
     .suffix = Ксено. Дрон
-    .desc = { ent-CollideFloorTrapSpawn.desc }
+
 ent-SpawnFloorTrapXenoBurrower = { ent-CollideFloorTrapSpawn }
-    .suffix = Ксено. Бурильщик
     .desc = { ent-CollideFloorTrapSpawn.desc }
+    .suffix = Ксено. Землекоп

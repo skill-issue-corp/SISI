@@ -1,13 +1,13 @@
 using Content.Inky.Common.CCVar;
+using Content.Goobstation.Common.Body.Components;
+using Content.Medical.Common.Body;
 using Content.Inky.Common.Medical;
 using Content.Shared._Shitcod;
 using Content.Shared.Alert;
 using Content.Shared.Atmos;
-using Content.Shared.Atmos.EntitySystems;
 using Content.Shared.Body.Components;
 using Content.Shared.Body.Events;
 using Content.Shared.Chemistry.Reagent;
-using Content.Shared.EntityConditions;
 using Content.Shared.EntityEffects.Effects.Body;
 using Content.Shared.Metabolism;
 using Content.Shared.Rejuvenate;
@@ -35,6 +35,7 @@ public sealed partial class BrainSystem
         SubscribeLocalEvent<BodyComponent, SaturateBrainEvent>(_body.RelayEvent);
         SubscribeLocalEvent<BrainComponent, BodyRelayedEvent<SaturateBrainEvent>>(OnSaturateBrain);
         SubscribeLocalEvent<BrainComponent, RejuvenateEvent>(OnRejuv);
+        SubscribeLocalEvent<BrainComponent, SetBrainAirConsumptionEvent>(OnSetAirConsumption);
     }
 
     private void OnRejuv(Entity<BrainComponent> ent, ref RejuvenateEvent ev)
@@ -57,6 +58,10 @@ public sealed partial class BrainSystem
         var eqe = EntityQueryEnumerator<BrainComponent>();
         while (eqe.MoveNext(out var uid, out var brain))
         {
+            var target = _organQ.TryComp(uid, out var organ) ? organ.Body ?? uid : uid;
+            if (HasComp<BreathingImmunityComponent>(target) || HasComp<SpecialBreathingImmunityComponent>(target))
+                continue;
+
             SetAirSaturation(uid, brain, brain.AirSaturation - brain.AirConsumption);
         }
     }
@@ -138,6 +143,12 @@ public sealed partial class BrainSystem
 
         var ev = new BrainOxygenLevelChangedEvent(uid, brain, oldLvl, newLvl);
         RaiseLocalEvent(uid, ref ev);
+    }
+
+    private void OnSetAirConsumption(Entity<BrainComponent> brain, ref SetBrainAirConsumptionEvent args)
+    {
+        brain.Comp.AirConsumption = args.AirConsumption;
+        Dirty(brain);
     }
 
     # region statuses

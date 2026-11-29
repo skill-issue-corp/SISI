@@ -2675,9 +2675,6 @@ entities:
     - type: Physics
       canCollide: False
     - type: AttachedClothing
-    - type: ContainerContainer
-      containers:
-        replaced-clothing: !type:ContainerSlot {}
   - uid: 487
     components:
     - type: Transform
@@ -6250,13 +6247,11 @@ entities:
   - uid: 445
     components:
     - type: Transform
-      rot: -1.5707963267948966 rad
       pos: 12.5,-2.5
       parent: 1
   - uid: 810
     components:
     - type: Transform
-      rot: -1.5707963267948966 rad
       pos: 3.5,-2.5
       parent: 1
 - proto: Screwdriver

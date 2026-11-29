@@ -1,13 +1,13 @@
 <Document>
 
-# Твёрдые вещества
+# Твёрдые Вещества
 
 Рецепты здесь - это твёрдые предметы, создаваемые с помощью химии.
 
 ## Крем Алоэ
   <Box>
-    <GuideEntityEmbed Entity="FoodAloe" Caption="Сырое алоэ"/>
-    <GuideEntityEmbed Entity="AloeCream" Caption="Крем алоэ"/>
+    <GuideEntityEmbed Entity="FoodAloe" Caption="Сырое Алоэ"/>
+    <GuideEntityEmbed Entity="AloeCream" Caption="Крем Алоэ"/>
   </Box>
 
 Крем алоэ можно создать, поместив сырое алоэ в микроволновку на 10 секунд.
@@ -48,23 +48,28 @@
     <GuideEntityEmbed Entity="MaterialGunpowder" Caption="Порох"/>
   </Box>
 
-Порох можно создать, смешав следующие ингредиенты:
-- 6 Калия
-- 2 Серы
-- 2 Угля
+Для изготовления пороха смешайте следующие ингредиенты:
+- 6 калия
+- 2 серы
+- 2 угля
+- Нагрейте раствор до 374 К
 
 ## Пластик
   <Box>
-    <GuideEntityEmbed Entity="SheetPlastic" Caption="Листы пластика"/>
+    <GuideEntityEmbed Entity="SheetPlastic" Caption="Листы Пластика"/>
   </Box>
 
-10 единиц Пластика можно создать, смешав следующие ингредиенты:
-- 10 Нефти
-- 6 Пепла
-- 4 Серной кислоты
-- Нагрев раствора до 374 градусов
+Пластик изготовляют в два этапа через этилен.
 
-## Регенеративная сетка
+Сначала получите этилен из следующих ингредиентов:
+- 10 нефти
+- 6 пепла
+- 4 серной кислоты
+- Нагрейте раствор до 374 К
+
+Смешайте этилен с кислородом и нагрейте до 453 К. За один цикл получится 5 листов пластика.
+
+## Регенеративная Сетка
   <Box>
     <GuideEntityEmbed Entity="RegenerativeMesh" Caption="Сетка"/>
   </Box>
@@ -72,7 +77,7 @@
 Сетки можно создать, поместив следующие ингредиенты в микроволновку на 10 секунд:
 
   <Box>
-    <GuideEntityEmbed Entity="FoodAloe" Caption="Сырое алоэ"/>
+    <GuideEntityEmbed Entity="FoodAloe" Caption="Сырое Алоэ"/>
     <GuideEntityEmbed Entity="Ointment" Caption="Мазь"/>
     <GuideEntityEmbed Entity="MaterialCloth" Caption="Ткань"/>
   </Box>
@@ -117,9 +122,9 @@
 - 20 единиц Транексамовой кислоты
 - 20 единиц Криптобиолина
 
-  ## Синтетическое мясо
+  ## Синтетическое Мясо
     <Box>
-      <GuideEntityEmbed Entity="FoodSynthMeat" Caption="Синтетическое мясо"/>
+      <GuideEntityEmbed Entity="FoodSynthMeat" Caption="Синтетическое Мясо"/>
     </Box>
 
 Синтетическое мясо можно создать, смешав следующие ингредиенты

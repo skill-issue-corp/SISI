@@ -1,19 +1,13 @@
-ent-TriclorSlowdownStatusEffect = замедление от триклора
-    .desc = { ent-StatusEffectSlowdown.desc }
-
 ent-SarinSlowdownStatusEffect = замедление от зарина
     .desc = { ent-StatusEffectSlowdown.desc }
 
 ent-MicroplasticsStatusEffect = накопление микропластика
     .desc = { ent-StatusEffectSlowdown.desc }
 
-ent-OleoresinSlowdownStatusEffect = замедление от олеорезина
+ent-OleoresinSlowdownStatusEffect = замедление от масляной смолы
     .desc = { ent-StatusEffectSlowdown.desc }
 
 ent-FentanylSlowdownStatusEffect = замедление от фентанила
-    .desc = { ent-StatusEffectSlowdown.desc }
-
-ent-AmnestizineSlowdownStatusEffect = замедление от амнестизина
     .desc = { ent-StatusEffectSlowdown.desc }
 
 ent-AranespStatusEffect = ускорение от аранеспа
@@ -28,10 +22,10 @@ ent-TirimolSlowdownStatusEffect = замедление от тиримола
 ent-AtropineSlowdownStatusEffect = замедление от атропина
     .desc = { ent-StatusEffectSlowdown.desc }
 
-ent-EpinephrineStatusEffect = прилив от эпинефрина
+ent-EpinephrineStatusEffect = прилив сил от эпинефрина
     .desc = { ent-StatusEffectSpeed.desc }
 
-ent-CaffeineRushStatusEffect = кофеиновый прилив
+ent-CaffeineRushStatusEffect = прилив сил от кофеина
     .desc = { ent-StatusEffectSpeed.desc }
 
 ent-CaffeineSlowdownStatusEffect = замедление от кофеина

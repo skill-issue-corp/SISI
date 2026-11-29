@@ -1,9 +1,11 @@
-ent-MobDebugCounter = отладочный счётчик
+ent-MobDebugCounter = debug-счётчик
     .desc = Он умеет считать
     .suffix = ИИ, DEBUG
-ent-MobDebugRandomCounter = отладочный случайный счётчик
+
+ent-MobDebugRandomCounter = случайный debug-счётчик
     .desc = Он умеет рандомить
     .suffix = ИИ, DEBUG
-ent-MobDebugRandomLess = отладочное случайное уменьшение
-    .desc = Он умеет уменьшать
+
+ent-MobDebugRandomLess = случайный debug-уменьшитель
+    .desc = Он умеет меньшить
     .suffix = ИИ, DEBUG

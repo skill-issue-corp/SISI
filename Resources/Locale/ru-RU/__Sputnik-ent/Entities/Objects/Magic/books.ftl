@@ -1,25 +1,35 @@
 ent-BaseSpellbook = книга заклинаний
     .desc = { ent-BaseItem.desc }
-ent-WizardsGrimoire = гримуар мага
-    .suffix = Маг
-    .desc = { ent-BaseItem.desc }
-ent-WizardsGrimoireGhost = призрачный гримуар мага
-    .desc = Модифицированный гримуар мага, которым может пользоваться более одного человека, и в котором больше визкоинов, но нельзя покупать некоторые заклинания.
-    .suffix = Маг
-ent-WizardsGrimoireNoRefund = гримуар мага
-    .suffix = Маг, Без возврата средств
+
+ent-WizardsGrimoire = гримуар волшебника
+    .desc = Тяжёлый том со сложными тайными формулами для подготовки заклинаний и призыва сверхъестественного снаряжения. На сбор этих мистических тайн ушли десятилетия исследований; теперь ступайте и испортите кому-нибудь день.
+    .suffix = Волшебник
+
+ent-WizardsGrimoireNoRefund = { ent-WizardsGrimoire }
     .desc = { ent-WizardsGrimoire.desc }
-ent-SpawnSpellbook = книга заклинания призыв
+    .suffix = Маг, без возврата
+
+ent-WizardsGrimoireDebug = { ent-WizardsGrimoire }
+    .desc = Тяжёлый том со сложными тайными формулами для подготовки заклинаний и призыва сверхъестественного снаряжения. Кто-то написал на обороте обложки «ТОЛЬКО ДЛЯ ЭКСПЕРИМЕНТАЛЬНОГО ИСПОЛЬЗОВАНИЯ».
+    .suffix = Маг, DEBUG
+
+ent-SpawnSpellbook = книга заклинания призыва
     .desc = { ent-BaseSpellbook.desc }
-ent-ForceWallSpellbook = книга заклинания силовой барьер
+
+ent-ForceWallSpellbook = книга заклинания силовой стены
     .desc = { ent-BaseSpellbook.desc }
-ent-BlinkBook = книга заклинания прыжок
+
+ent-BlinkBook = книга заклинания скачка
     .desc = { ent-BaseSpellbook.desc }
-ent-SmiteBook = книга заклинания кара
+
+ent-SmiteBook = книга заклинания кары
     .desc = { ent-BaseSpellbook.desc }
-ent-KnockSpellbook = книга заклинания стук
+
+ent-KnockSpellbook = книга заклинания отмыкания
     .desc = { ent-BaseSpellbook.desc }
-ent-FireballSpellbook = книга заклинания огненный шар
+
+ent-FireballSpellbook = книга заклинания огненного шара
     .desc = { ent-BaseSpellbook.desc }
-ent-ScrollRunes = свиток рун
+
+ent-ScrollRunes = свиток ловушек
     .desc = { ent-BaseSpellbook.desc }

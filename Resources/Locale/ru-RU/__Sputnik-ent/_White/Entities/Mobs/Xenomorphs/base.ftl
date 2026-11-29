@@ -5,11 +5,8 @@ ent-BaseMobXenomorphAdult = { ent-BaseMobXenomorph }
     .desc = { ent-BaseMobXenomorph.desc }
 
 ent-BaseMobXenomorphDungeon = { "" }
+    .desc = { "" }
     .suffix = Подземелье
-    .desc = { "" }
-
-ent-BaseXenoTailed = { "" }
-    .desc = { "" }
 
 ent-BaseXenomorphGhostRole = { "" }
     .desc = { "" }

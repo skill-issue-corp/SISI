@@ -1,12 +1,10 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-using Content.Server.Actions;
-using Content.Server.Antag;
 using Content.Server.GameTicking.Events;
-using Content.Server.Popups;
 using Content.Trauma.Shared.CosmicCult;
 using Content.Trauma.Shared.CosmicCult.Components;
 using Content.Trauma.Shared.Temperature;
+using Content.Shared.Antag;
 using Content.Shared.Eye;
 using Content.Shared.Hands;
 using Content.Shared.Humanoid;
@@ -74,7 +72,7 @@ public sealed partial class CosmicCultSystem : SharedCosmicCultSystem
             return;
 
         _cultRule.UpdateCultData((args.Actor, cultComp));
-        _antag.SendBriefing(ent, "You attune your influence and the cult grows more powerful!", Color.FromHex("#4cabb3"), _levelupSound);
+        _antag.SendBriefing(ent, "Вы настраиваете своё влияние, и культ становится сильнее!", Color.FromHex("#4cabb3"), _levelupSound); // SIS-TODO: Анхаркод локали
     }
 
     #region Init Cult

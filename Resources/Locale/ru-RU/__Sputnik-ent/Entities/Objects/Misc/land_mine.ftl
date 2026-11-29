@@ -1,17 +1,23 @@
 ent-BaseLandMine = { "" }
     .desc = { "" }
-ent-LandMineKickUnarmed = кикающая мина
+
+ent-LandMineKickUnarmed = кик-мина
     .desc = { ent-BaseLandMine.desc }
-ent-LandMineKick = кикающая мина
-    .desc = { ent-BaseLandMine.desc }
-    .suffix = Активирован
+
+ent-LandMineKick = { ent-LandMineKickUnarmed }
+    .desc = { ent-LandMineKickUnarmed.desc }
+    .suffix = взведена
+
 ent-LandMineModularUnarmed = модульная мина
-    .desc = Этот плохиш может скрывать в себе множество опасностей. Или велосипедный клаксон.
-ent-LandMineModular = модульная мина
-    .desc = Этот плохиш может скрывать в себе множество опасностей. Или велосипедный клаксон.
-    .suffix = Активирован
+    .desc = Внутри этой штуковины может скрываться сколько угодно опасностей. Или велосипедный клаксон.
+
+ent-LandMineModular = { ent-LandMineModularUnarmed }
+    .desc = { ent-LandMineModularUnarmed.desc }
+    .suffix = взведена
+
 ent-LandMineExplosiveUnarmed = взрывная мина
     .desc = { ent-BaseLandMine.desc }
-ent-LandMineExplosive = взрывная мина
-    .desc = { ent-BaseLandMine.desc }
-    .suffix = Активирован
+
+ent-LandMineExplosive = { ent-LandMineExplosiveUnarmed }
+    .desc = { ent-LandMineExplosiveUnarmed.desc }
+    .suffix = взведена

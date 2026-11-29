@@ -1,2 +1,2 @@
-ent-VendingMachineSyndieContraband = КонтраВенд
-    .desc = В розыске во многих секторах!
+ent-VendingMachineSyndieContraband = КонтраМат
+    .desc = Разыскивается в нескольких секторах!

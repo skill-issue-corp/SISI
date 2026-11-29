@@ -30,7 +30,7 @@ public sealed partial class CriminalRecordsConsoleSystem : SharedCriminalRecords
     [Dependency] private PopupSystem _popup = default!;
     [Dependency] private RadioSystem _radio = default!;
     [Dependency] private StationRecordsSystem _records = default!;
-    [Dependency] private StationSystem _station = default!;
+    [Dependency] private ServerStationSystem _station = default!;
     [Dependency] private UserInterfaceSystem _ui = default!;
     [Dependency] private IdentitySystem _identity = default!;
 
@@ -124,7 +124,7 @@ public sealed partial class CriminalRecordsConsoleSystem : SharedCriminalRecords
 
         // will probably never fail given the checks above
         var name = _records.RecordName(key.Value);
-        var jobName = "Unknown";
+        var jobName = "Неизвестно"; // SIS-TODO: Анхаркод локали
 
         _records.TryGetRecord<GeneralStationRecord>(key.Value, out var entry);
         if (entry != null)

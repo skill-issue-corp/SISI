@@ -2,13 +2,13 @@
 
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
-using Content.Trauma.Server.CosmicCult.Abilities;
 using Content.Server.Administration;
-using Content.Server.Antag;
-using Content.Trauma.Shared.CosmicCult.Components;
+using Content.Shared.Antag;
 using Content.Shared.Administration;
 using Content.Shared.Mind;
 using Content.Shared.Silicons.Borgs.Components;
+using Content.Trauma.Server.CosmicCult.Abilities;
+using Content.Trauma.Shared.CosmicCult.Components;
 using Robust.Shared.Console;
 using Robust.Shared.Containers;
 using Robust.Shared.Player;
@@ -64,7 +64,7 @@ public sealed partial class CultifyBorgCommand : LocalizedEntityCommands
 
         var mins = chantryComponent.EventTime.Minutes;
         var secs = chantryComponent.EventTime.Seconds;
-        _antag.SendBriefing(victim.Value, Loc.GetString("cosmiccult-silicon-chantry-briefing", ("minutesandseconds", $"{mins} minutes and {secs} seconds")), Color.FromHex("#4cabb3"), null);
+        _antag.SendBriefing(victim.Value, Loc.GetString("cosmiccult-silicon-chantry-briefing", ("minutesandseconds", $"{mins} мин {secs} с")), Color.FromHex("#4cabb3"), null); // SIS-TODO: Анхаркод локали
     }
 
     private bool TryGetVictimFromUidOrUsername(

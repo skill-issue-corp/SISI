@@ -1,21 +1,27 @@
 ent-DoorElectronicsWizard = { ent-DoorElectronics }
-    .suffix = Маг, Закрыт
     .desc = { ent-DoorElectronics.desc }
+    .suffix = Волшебник, Закрыт
+
 ent-AirlockUranium = { ent-Airlock }
-    .suffix = Урановый
     .desc = { ent-Airlock.desc }
+    .suffix = Уран
+
 ent-AirlockUraniumGlass = { ent-AirlockGlass }
-    .suffix = Урановый, Стеклянный
     .desc = { ent-AirlockGlass.desc }
-ent-AirlockUraniumWizardLocked = { ent-AirlockUranium }
-    .suffix = Маг, Закрыт
-    .desc = { ent-AirlockUranium.desc }
-ent-AirlockUraniumGlassWizardLocked = { ent-AirlockUraniumGlass }
-    .suffix = Маг, Закрыт
-    .desc = { ent-AirlockUraniumGlass.desc }
-ent-AirlockUraniumAssembly = конструкция воздушного шлюза
-    .suffix = Урановый
-    .desc = { ent-AirlockAssembly.desc }
-ent-AirlockUraniumAssemblyGlass = { ent-AirlockUraniumAssembly }
     .suffix = Урановый, Стеклянный
+
+ent-AirlockUraniumWizardLocked = { ent-AirlockUranium }
+    .desc = { ent-AirlockUranium.desc }
+    .suffix = Волшебник, Закрыт
+
+ent-AirlockUraniumGlassWizardLocked = { ent-AirlockUraniumGlass }
+    .desc = { ent-AirlockUraniumGlass.desc }
+    .suffix = Волшебник, Закрыт
+
+ent-AirlockUraniumAssembly = каркас шлюза
+    .desc = { ent-AirlockAssembly.desc }
+    .suffix = Уран
+
+ent-AirlockUraniumAssemblyGlass = { ent-AirlockUraniumAssembly }
     .desc = { ent-AirlockUraniumAssembly.desc }
+    .suffix = Урановый, Стеклянный

@@ -1,6 +1,6 @@
-ent-RevShieldRipper = разрыватель щита
-    .desc = Устройство, которое быстро и болезненно вырывает щит разума из человека, может быть использовано только один раз.
+ent-RevShieldRipper = разрушитель щита
+    .desc = Быстро и болезненно вырывает щит разума. Одноразовое устройство.
 
-ent-FakeMindShieldImplanterRev = имплантер фальшивого щита разума
+ent-FakeMindShieldImplanterRev = имплантер поддельного щита разума
     .desc = { ent-BaseImplantOnlyImplanter.desc }
-    .suffix = Фальшивый щит разума
+    .suffix = Поддельный Щит Разума

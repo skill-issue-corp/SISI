@@ -18,7 +18,7 @@ public sealed partial class ChemSpikeMutationSystem : EntitySystem
     [Dependency] private INetManager _net = default!;
     [Dependency] private MutationSystem _mutation = default!;
     [Dependency] private SharedActionsSystem _actions = default!;
-    [Dependency] private SharedBloodstreamSystem _blood = default!;
+    [Dependency] private BloodstreamSystem _blood = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
     [Dependency] private SharedProjectileSystem _projectile = default!;
 
@@ -37,7 +37,7 @@ public sealed partial class ChemSpikeMutationSystem : EntitySystem
 
     private void OnShutdown(Entity<ChemSpikeMutationComponent> ent, ref ComponentShutdown args)
     {
-        PredictedQueueDel(ent.Comp.ActionEntity);
+        QueueDel(ent.Comp.ActionEntity);
     }
 
     private void OnTransfer(Entity<ChemTransferActionComponent> ent, ref ChemTransferActionEvent args)

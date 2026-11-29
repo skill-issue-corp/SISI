@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  parent:
+  - !Index:1 BasePistolWhip
+  id: WeaponPistolFlintlock
+
+- type: entity
+  id: WeaponSniperHristov
+  components:
+  - type: MeleeWeapon
+    wideAnimationRotation: 45

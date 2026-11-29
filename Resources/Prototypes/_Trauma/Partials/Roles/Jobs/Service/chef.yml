@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: job
+  id: Chef
+  guides:
+  - FoodRecipes
+  - CQC
+  special:
+  - !type:OrganChipsSpecial
+    chips:
+    - SkillChipEducation
+    - SkillChipShortBlade
+  # inky
+  - !type:GiveKnowledgeSpecial
+    skills:
+      MartialArtCQCChef: 65
+  # /inky
+
+- type: startingGear
+  id: ChefGear
+  storage:
+    back:
+    - IngredientsBeacon

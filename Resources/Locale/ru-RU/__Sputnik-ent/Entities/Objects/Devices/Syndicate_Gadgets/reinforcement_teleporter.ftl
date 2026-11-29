@@ -1,23 +1,23 @@
-ent-ReinforcementRadio = рация синдиката для подкрепления
-    .desc = Вызовите агента синдиката сомнительного качества, мгновенно! Предоставляется только базовое снаряжение.
+ent-ReinforcementRadio = радио подкрепления синдиката
+    .desc = Мгновенно вызовите агента синдиката сомнительного качества! В комплекте только базовое снаряжение.
 
-ent-ReinforcementRadioSyndicate = рация синдиката для подкрепления
-    .desc = Вызовите агента синдиката сомнительного качества, мгновенно!
+ent-ReinforcementRadioSyndicate = радио подкрепления синдиката
+    .desc = Мгновенно вызовите агента синдиката сомнительного качества!
 
-ent-ReinforcementRadioSyndicateNukeops = рация ядерного оперативника
-    .desc = Вызовите ядерного оперативника сомнительного качества, мгновенно! Предоставляется базовое снаряжение нюкеропа.
-    .suffix = Нюкеры
+ent-ReinforcementRadioSyndicateNukeops = радио вызова ядерного оперативника
+    .desc = Мгновенно вызовите ядерного оперативника сомнительного качества! В комплекте базовое снаряжение ядерного оперативника.
+    .suffix = Ядерные Оперативники
 
-ent-ReinforcementRadioSyndicateAncestor = рация синдиката для вызова генетического предка
-    .desc = Вызывает специально обученного предка на ваш выбор, чтобы помочь вам.
+ent-ReinforcementRadioSyndicateAncestor = радио подкрепления генетических предков синдиката
+    .desc = Вызывает вам на помощь специально обученного предка на ваш выбор.
 
 ent-ReinforcementRadioSyndicateAncestorNukeops = { ent-ReinforcementRadioSyndicateAncestor }
     .desc = { ent-ReinforcementRadioSyndicateAncestor.desc }
-    .suffix = Нюкеры
+    .suffix = Ядерные Оперативники
 
-ent-ReinforcementRadioSyndicateSyndiCat = рация синдиката для вызова кота
-    .desc = Вызывает преданно обученного кота с микробомбой, чтобы помочь вам.
+ent-ReinforcementRadioSyndicateSyndiCat = радио подкрепления синдикотов
+    .desc = Вызывает вам на помощь преданного обученного кота с микробомбой.
 
-ent-ReinforcementRadioSyndicateCyborgAssault = рация синдиката для вызова штурмового киборга
-    .desc = Вызовите хорошо вооружённого штурмового киборга, мгновенно!
-    .suffix = Нюкеры
+ent-ReinforcementRadioSyndicateCyborgAssault = радио подкрепления штурмовых киборгов синдиката
+    .desc = Мгновенно вызовите хорошо вооружённого штурмового киборга!
+    .suffix = Ядерные Оперативники

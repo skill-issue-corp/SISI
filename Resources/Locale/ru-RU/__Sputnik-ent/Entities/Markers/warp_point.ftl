@@ -1,8 +1,8 @@
-ent-WarpPoint = точка телепортации
+ent-WarpPoint = точка телепорта
     .desc = { ent-MarkerBase.desc }
 
-ent-WarpPointBeacon = точка телепортации (маяк)
+ent-WarpPointBeacon = точка телепорта (маяк)
     .desc = { ent-WarpPoint.desc }
 
-ent-GhostWarpPoint = точка телепортации только для призраков
+ent-GhostWarpPoint = точка телепорта только для призраков
     .desc = { ent-MarkerBase.desc }

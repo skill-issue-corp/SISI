@@ -1,4 +1,4 @@
-admin-event-log-title = Журнал событий
+admin-event-log-title = Логи событий
 admin-event-round = Раунд{" "}
 admin-event-round-reset = Сбросить
 admin-event-round-reset-with-id = Сбросить (#{$id})

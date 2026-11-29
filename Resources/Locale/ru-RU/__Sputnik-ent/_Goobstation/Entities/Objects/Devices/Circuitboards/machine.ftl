@@ -1,33 +1,17 @@
-ent-MaterialSiloCircuitboard = сило (машинная плата)
-    .desc = Печатная плата сило.
-    .suffix = { ent-BaseMachineCircuitboard.suffix }
-ent-RoboticArmCircuitboard = робо-рука (машинная плата)
-    .desc = Печатная плата робо-руки.
-    .suffix = { ent-BaseMachineCircuitboard.suffix }
-ent-ConstructorCircuitboard = конструктор (машинная плата)
-    .desc = Печатная плата конструктора.
-    .suffix = { ent-BaseMachineCircuitboard.suffix }
-ent-StorageBinCircuitboard = контейнер для хранения (машинная плата)
-    .desc = Печатная плата контейнера для хранения.
-    .suffix = { ent-BaseMachineCircuitboard.suffix }
-ent-VinylPlayerCircuitboard = виниловый проигрыватель (машинная плата)
+ent-VinylPlayerCircuitboard = плата винилового проигрывателя
     .desc = Печатная плата винилового проигрывателя.
-    .suffix = { ent-BaseMachineCircuitboard.suffix }
-ent-TapeDeckCircuitboard = магнитофон (машинная плата)
-    .desc = Печатная плата магнитофона.
-    .suffix = { ent-BaseMachineCircuitboard.suffix }
-ent-StationRadioServerCircuitboard = радиосервер (машинная плата)
-    .desc = Печатная плата радиосервера.
-    .suffix = { ent-BaseMachineCircuitboard.suffix }
-ent-StationRadioRigCircuitboard = радиоустановка (машинная плата)
-    .desc = Печатная плата радиоустановки.
-    .suffix = { ent-BaseMachineCircuitboard.suffix }
-ent-StationRadioCircuitboard = станционное радио (машинная плата)
-    .desc = Печатная плата станционного радио.
-    .suffix = { ent-BaseMachineCircuitboard.suffix }
-ent-VirologyServerMachineCircuitboard = сервер вирусологии (машинная плата)
+
+ent-TapeDeckCircuitboard = плата кассетной деки
+    .desc = Печатная плата кассетной деки.
+
+ent-StationRadioServerCircuitboard = плата сервера станционного радио
+    .desc = Печатная плата сервера станционного радио.
+
+ent-StationRadioRigCircuitboard = плата оборудования станционного радио
+    .desc = Печатная плата оборудования станционного радио.
+
+ent-StationRadioCircuitboard = плата станционного радио
+    .desc = Печатная плата приёмника станционного радио.
+
+ent-VirologyServerMachineCircuitboard = плата сервера вирусологии
     .desc = Печатная плата сервера вирусологии.
-    .suffix = { ent-BaseMachineCircuitboard.suffix }
-ent-InteractorCircuitboard = исполнитель (машинная плата)
-    .desc = Печатная плата исполнителя.
-    .suffix = { ent-BaseMachineCircuitboard.suffix }

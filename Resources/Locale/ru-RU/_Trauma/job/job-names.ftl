@@ -1,5 +1,5 @@
-job-name-d-class = Заключённый
-
-job-name-spacepol = Офицер СпейсПола
+job-name-spacepol = Офицер КосмоПола
 
 job-name-rancher = Животновод
+
+job-name-d-class = Класс D

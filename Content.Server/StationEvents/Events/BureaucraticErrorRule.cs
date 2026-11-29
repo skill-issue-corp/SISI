@@ -4,33 +4,38 @@ using Content.Server.Chat.Managers;
 using Content.Shared.Database;
 // </Trauma>
 using System.Linq;
-using Content.Server.Station.Components;
 using Content.Server.Station.Systems;
 using Content.Server.StationEvents.Components;
 using Content.Shared.GameTicking.Components;
-using Content.Shared.Roles;
+using Content.Shared.Station.Components;
 using JetBrains.Annotations;
 using Robust.Shared.Random;
 
 namespace Content.Server.StationEvents.Events;
 
+/// <summary>
+/// Handler for events that alter job slots for a station.
+/// </summary>
+/// <seealso cref="BureaucraticErrorRuleComponent"/>
 [UsedImplicitly]
 public sealed partial class BureaucraticErrorRule : StationEventSystem<BureaucraticErrorRuleComponent>
 {
-    [Dependency] private StationJobsSystem _stationJobs = default!;
-    [Dependency] private IAdminLogManager _adminLog = default!; // Goob
-    [Dependency] private IChatManager _chat = default!; // Goob
+    // <Trauma>
+    [Dependency] private IAdminLogManager _adminLog = default!;
+    [Dependency] private IChatManager _chat = default!;
+    // </Trauma>
+    [Dependency] private ServerStationJobsSystem _stationJobs = default!;
 
-    protected override void Started(EntityUid uid, BureaucraticErrorRuleComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
+    protected override void Started(Entity<BureaucraticErrorRuleComponent, GameRuleComponent> ent, ref GameRuleStartedEvent args)
     {
-        base.Started(uid, component, gameRule, args);
+        base.Started(ent, ref args);
 
-        if (!TryGetRandomStation(out var chosenStation, HasComp<StationJobsComponent>))
+        if (!Station.TryGetRandomStation<StationEventEligibleComponent>(out var chosenStation, HasComp<StationJobsComponent>))
             return;
 
         var jobList = _stationJobs.GetJobs(chosenStation.Value).Keys.ToList();
 
-        foreach(var job in component.IgnoredJobs)
+        foreach (var job in ent.Comp1.IgnoredJobs)
             jobList.Remove(job);
 
         if (jobList.Count == 0)
@@ -49,7 +54,7 @@ public sealed partial class BureaucraticErrorRule : StationEventSystem<Bureaucra
             // Pick a job to make unlimited
             var chosenJob = RobustRandom.PickAndTake(jobList);
             _stationJobs.MakeJobUnlimited(chosenStation.Value, chosenJob);
-            _chat.SendAdminAlert($"Bureaucratic Error: Made {chosenJob} unlimited");
+            _chat.SendAdminAlert($"Бюрократическая ошибка: снято ограничение на число мест ({chosenJob})"); // SIS-TODO: Анхаркод локали
             _adminLog.Add(LogType.AdminMessage, LogImpact.Low, $"Bureaucratic Error: Made {chosenJob} unlimited");
 
             // Only modify up to 40% of jobs, ensuring 60% remain unchanged
@@ -68,7 +73,7 @@ public sealed partial class BureaucraticErrorRule : StationEventSystem<Bureaucra
                 var adjustment = RobustRandom.Next(-1, 2); // -1, 0, or +1
                 var newSlots = Math.Max(1, currentSlots.Value + adjustment);
                 _stationJobs.TrySetJobSlot(chosenStation.Value, job, newSlots);
-                _chat.SendAdminAlert($"Bureaucratic Error: Changed {job} slots from {currentSlots} to {newSlots}");
+                _chat.SendAdminAlert($"Бюрократическая ошибка: число мест для должности {job} изменилось с {currentSlots} на {newSlots}"); // SIS-TODO: Анхаркод локали
                 _adminLog.Add(LogType.AdminMessage, LogImpact.Low, $"Bureaucratic Error: Changed {job} slots from {currentSlots} to {newSlots}");
             }
         }
@@ -88,7 +93,7 @@ public sealed partial class BureaucraticErrorRule : StationEventSystem<Bureaucra
                     var adjustment = RobustRandom.Next(-1, 2); // -1, 0, or +1
                     var newSlots = Math.Max(1, currentSlots.Value + adjustment);
                     _stationJobs.TrySetJobSlot(chosenStation.Value, chosenJob, newSlots);
-                    _chat.SendAdminAlert($"Bureaucratic Error: Changed {chosenJob} slots from {currentSlots} to {newSlots}");
+                    _chat.SendAdminAlert($"Бюрократическая ошибка: число мест для должности {chosenJob} изменилось с {currentSlots} на {newSlots}"); // SIS-TODO: Анхаркод локали
                     _adminLog.Add(LogType.AdminMessage, LogImpact.Low, $"Bureaucratic Error: Changed {chosenJob} slots from {currentSlots} to {newSlots}");
                 }
             }

@@ -1,8 +1,11 @@
 ent-MobWraith = Фантом
-    .desc = ОЧЕНЬ страшный призрак.
-ent-MobWraithPlague = Чумная крыса
+    .desc = ОЧЕНЬ жуткий призрачек.
+
+ent-MobWraithPlague = Чумоносец
     .desc = { ent-MobWraith.desc }
-ent-MobWraithHarbinger = Глашатай Пустоты
+
+ent-MobWraithHarbinger = Предвестник Пустоты
     .desc = { ent-MobWraith.desc }
-ent-MobWraithTrickster = Обманщик
+
+ent-MobWraithTrickster = Трикстер
     .desc = { ent-MobWraith.desc }

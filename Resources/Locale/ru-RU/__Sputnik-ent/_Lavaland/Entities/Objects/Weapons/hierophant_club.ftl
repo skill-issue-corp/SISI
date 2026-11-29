@@ -1,4 +1,5 @@
-ent-LavalandHierophantClub = посох Иерофанта
-    .desc = Стал предметом, прикол.
-ent-LavalandHierophantMarker = странный маркер
-    .desc = Что это такое?
+ent-LavalandHierophantClub = палица иерофанта
+    .desc = Теперь ты предмет, лол
+
+ent-LavalandHierophantMarker = загадочная метка
+    .desc = Что это вообще такое?

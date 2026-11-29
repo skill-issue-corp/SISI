@@ -1,16 +1,26 @@
-ent-Soap = мыло
-    .desc = Дешёвый брусок мыла. Не пахнет.
-ent-SoapNT = мыло
-    .desc = Брусок мыла бренда NanoTrasen. Пахнет плазмой.
-ent-SoapDeluxe = мыло
-    .desc = Брусок мыла престижного бренда Waffle Co. Пахнет земляникой.
-ent-SoapSyndie = мыло
-    .desc = Не вызывающий доверия кусок мыла. Пахнет страхом.
+ent-BaseSoap = мыло
+    .desc = { ent-SolutionSoapBase.desc }
+
+ent-SolutionSoapBase = { ent-SolutionFood }
+    .desc = { ent-SolutionFood.desc }
+
+ent-Soap = { ent-BaseSoap }
+    .desc = Дешёвый кусок мыла. Без запаха.
+
+ent-SoapNT = { ent-Soap }
+    .desc = Кусок мыла от NanoTrasen. Пахнет плазмой.
+
+ent-SoapDeluxe = { ent-Soap }
+    .desc = Элитное мыло марки «Ваффл Ко.». Пахнет клубникой.
+
+ent-SoapSyndie = { ent-Soap }
+    .desc = Подозрительный кусок мыла. Пахнет страхом.
+
 ent-SoapletSyndie = обмылок
-    .desc = Маленький кусочек мыла Синдиката.
-ent-SoapHomemade = мыло
-    .desc = Самодельный брусок мыла. Пахнет... уф....
-ent-SoapOmega = омега мыло
-    .desc = Самое совершенное мыло, известное человечеству. Пахнет блюспейсом.
-ent-SoapBorg = мыло
-    .desc = Брусок мыла бренда NanoTrasen. Пахнет плазмой и машинами.
+    .desc = Крошечный кусочек мыла синдиката.
+
+ent-SoapHomemade = { ent-Soap }
+    .desc = Кусок самодельного мыла. Пахнет... ну....
+
+ent-SoapOmega = омега-мыло
+    .desc = Самое передовое мыло из известных человечеству. Пахнет блюспейсом.

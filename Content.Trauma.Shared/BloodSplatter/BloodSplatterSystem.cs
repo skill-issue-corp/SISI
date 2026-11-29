@@ -19,7 +19,7 @@ public sealed partial class BloodSplatterSystem : EntitySystem
 {
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private IGameTiming _timing = default!;
-    [Dependency] private SharedBloodstreamSystem _bloodstream = default!;
+    [Dependency] private BloodstreamSystem _bloodstream = default!;
 
     // private static readonly ProtoId<DamageTypePrototype> BallisticProto = "Ballistic";// inky edit kill second amendment
     private static readonly ProtoId<DamageTypePrototype> SlashProto = "Slash";
@@ -41,7 +41,7 @@ public sealed partial class BloodSplatterSystem : EntitySystem
         SpawnDecal(ent, ent.Comp.Color, ent.Comp.Decal);
 
         if (ent.Comp.DeleteEntity)
-            PredictedQueueDel(ent);
+            QueueDel(ent);
     }
 
     private void OnBrainGib(Entity<BrainSplattererComponent> ent, ref BeingGibbedEvent args)

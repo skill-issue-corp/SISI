@@ -1,13 +1,15 @@
-using Content.Server.Administration.Systems;
+using Content.Server.Administration.Managers;
+using Content.Shared.Verbs;
 
 namespace Content.Inky.Server.Administration.Systems;
 
 public sealed partial class InkyAdminVerbSystem : EntitySystem
 {
-    public override void Initialize()
-    {
-        base.Initialize();
+    [Dependency] private IAdminManager _adminManager = default!;
 
-        SubscribeLocalEvent<GetAntagVerbsEvent>(OnGetAntagVerbs);
+    [SubscribeLocalEvent]
+    private void GetVerbs(GetVerbsEvent<Verb> ev)
+    {
+        AddAdminVerbs(ev);
     }
 }

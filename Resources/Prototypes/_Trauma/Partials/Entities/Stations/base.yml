@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  abstract: true
+  id: BaseStationCargo
+  components:
+  - type: StationBankAccount
+    primaryCut: 0.9
+  - type: StationCargoBountyDatabase
+    maxBounties: 8
+  - type: StationXenobiologyBountyDatabase
+
+- type: entity
+  id: BaseStationShuttles
+  components:
+  - type: GridSpawn
+    groups:
+      oldstation: !type:GridSpawnGroup
+        minimumDistance: 1900
+        maximumDistance: 2400
+        stationGrid: false
+        nameGrid: true
+        paths:
+        - /Maps/_Funkystation/Ruins/oldstation.yml

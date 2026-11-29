@@ -16,7 +16,7 @@ public partial class SharedDiseaseSystem
         if (!Resolve(source, ref source.Comp))
             return null;
 
-        var ent = EntityManager.PredictedSpawn(BaseDisease);
+        var ent = PredictedSpawn(BaseDisease);
         var ev = new DiseaseCloneEvent((ent, Comp<DiseaseComponent>(ent)));
         RaiseLocalEvent(source, ref ev);
         return ent;
@@ -35,11 +35,11 @@ public partial class SharedDiseaseSystem
     /// </summary>
     public EntityUid? DoInfectionAttempt(EntityUid target, EntProtoId proto, float power, float chance, ProtoId<DiseaseSpreadPrototype> spreadType)
     {
-        var ent = EntityManager.PredictedSpawn(proto);
+        var ent = PredictedSpawn(proto);
         if (DoInfectionAttempt(target, ent, power, chance, spreadType, false))
             return ent;
 
-        PredictedDel(ent);
+        Del(ent);
         return null;
     }
 
@@ -89,7 +89,7 @@ public partial class SharedDiseaseSystem
 
         bool success = TryInfect(target, infectDisease);
         if (!success && newDisease != null)
-            PredictedDel(newDisease);
+            Del(newDisease);
 
         return success;
     }

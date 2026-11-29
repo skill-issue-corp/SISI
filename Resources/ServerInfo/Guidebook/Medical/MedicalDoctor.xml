@@ -18,13 +18,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 Использование медицинского анализатора зачастую эффективнее осмотра, так как некоторые вещи (например, яд или радиация) не проявляются при осмотре. Однако у использования анализатора есть свои недостатки: он издаёт шум и расходует заряд батареи.
 <Box>
-<GuideEntityEmbed Entity="SignExamroom" Caption="examine patient"/>
+<GuideEntityEmbed Entity="SignExamroom" Caption="осмотр пациента"/>
 <GuideEntityEmbed Entity="MedicalPDA"/>
-<GuideEntityEmbed Entity="MedicalInternPDA" Caption="intern PDA"/>
+<GuideEntityEmbed Entity="MedicalInternPDA" Caption="КПК интерна"/>
 <GuideEntityEmbed Entity="HandheldHealthAnalyzer"/>
 </Box>
 
-## Медикаменты и варианты лечения
+## Медикаменты и Варианты Лечения
 Прежде чем идти дальше, стоит разобраться с типами урона и тем, что их лечит. На вики есть более подробная информация, но вот часто используемые варианты.
 
 Важное замечание: у большинства медикаментов есть уровень передозировки, который навредит вашему пациенту. Химикаты также требуют времени на метаболизм в форме таблеток; если вы хотите, чтобы средство подействовало быстро, используйте шприц.
@@ -35,16 +35,16 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 - Токсины (радиация): Хиронамин или Аритразин
 - Удушье: Дексалин или Инапровалин
 - Кровопотеря: Дексалин (осмотрите пациента, если он бледен, ему всё ещё нужна кровь или железо)
-- Кровотечение: Транексамовая кислота и бинты (кровотечение также можно прижечь ожоговым уроном)
+- Кровотечение: Транексамовая кислота и марлевые бинты (кровотечение также можно прижечь ожоговым уроном)
 
 Многие станции оснащены наборами в хранилищах, и у всех медиков есть некоторое снаряжение в стартовом поясе.
 
 <Box>
 <GuideEntityEmbed Entity="MedkitFilled"/>
-<GuideEntityEmbed Entity="MedkitBruteFilled" Caption="brute kit"/>
-<GuideEntityEmbed Entity="MedkitRadiationFilled" Caption="radiation kit"/>
-<GuideEntityEmbed Entity="MedkitBurnFilled" Caption="burn kit"/>
-<GuideEntityEmbed Entity="MedkitToxinFilled" Caption="toxin kit"/>
+<GuideEntityEmbed Entity="MedkitBruteFilled" Caption="аптечка от механических травм"/>
+<GuideEntityEmbed Entity="MedkitRadiationFilled" Caption="противорадиационная аптечка"/>
+<GuideEntityEmbed Entity="MedkitBurnFilled" Caption="противоожоговая аптечка"/>
+<GuideEntityEmbed Entity="MedkitToxinFilled" Caption="токсикологическая аптечка"/>
 </Box>
 
 <Box>
@@ -55,7 +55,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 <GuideEntityEmbed Entity="Gauze"/>
 </Box>
 
-## Базовое лечение и сортировка пострадавших
+## Базовое Лечение и Сортировка Пострадавших
 Осмотрите пациента и отметьте важные детали: жив ли он? Кровоточит ли? Какой тип урона?
 
 Если он жив, лечите его как можно лучше. Пациенты находятся в критическом состоянии при 100 единицах урона и мертвы при 200. Учитывайте это при выборе способа лечения. Аварийные ручки и эпинефрин часто используются для стабилизации пациентов.
@@ -65,7 +65,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 <GuideEntityEmbed Entity="MedicalBed"/>
 <GuideEntityEmbed Entity="StasisBed"/>
 </Box>
-## Оценка состояния трупов
+## Оценка Состояния Трупов
 Спасти получится не всех, иногда случается смерть. В зависимости от [color=#a4885c]состояния[/color] тела, можно предпринять несколько действий.
 
 1. Присоединена ли к телу душа? Это можно узнать, если при осмотре отображается фраза: «Их душа покинула тело». Если эта фраза не отображается, значит, есть игрок, которого ещё можно воскресить.

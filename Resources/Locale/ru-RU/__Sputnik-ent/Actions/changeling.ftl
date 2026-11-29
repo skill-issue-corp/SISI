@@ -1,2 +1,2 @@
-ent-ActionRetractableItemArmBlade = Рука-клинок
-    .desc = Сбросьте плоть и превратите её в мясной клинок.
+ent-ActionRetractableItemArmblade = Рука-Клинок
+    .desc = Отделите часть своей плоти и превратите её в клинок. Действие доступно даже без сознания.

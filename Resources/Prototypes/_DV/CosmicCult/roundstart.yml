@@ -8,7 +8,7 @@
   - type: LoadMapRule
     mapPath: /Maps/_DV/Nonstations/cosmicvoid.yml
   - type: GameRule
-    minPlayers: 20
+    minPlayers: 35
   - type: AntagObjectives
     objectives:
     - CosmicFinalityObjective
@@ -19,7 +19,7 @@
     - !type:LinearAntagCount
       proto: CosmicCultist
       range:
-        min: 3
+        min: 5
         max: 8
       playerRatio: 7
   - type: AntagPlayerEffects

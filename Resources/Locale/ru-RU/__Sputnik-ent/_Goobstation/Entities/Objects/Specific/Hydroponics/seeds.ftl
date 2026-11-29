@@ -1,4 +1,2 @@
-ent-StrangeBerrySeeds = пакет семян (странные ягоды)
-    .desc = { ent-SeedBase.desc }
-ent-BluespaceTomatoSeeds = пакет семян (синие томаты)
+ent-BluespaceTomatoSeeds = пакет семян синих томатов
     .desc = { ent-SeedBase.desc }

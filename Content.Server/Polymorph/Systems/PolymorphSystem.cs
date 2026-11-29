@@ -1,6 +1,4 @@
 // <Trauma>
-using Content.Shared.Actions.Components;
-using Content.Shared.Inventory;
 using Content.Shared.NameModifier.Components;
 using Content.Shared.Polymorph.Systems;
 using Content.Shared.Random.Helpers;
@@ -8,7 +6,6 @@ using Content.Trauma.Common.Polymorph;
 using Content.Trauma.Common.Wizard;
 using Robust.Shared.Random;
 using Robust.Shared.Serialization.Manager;
-using System.Linq;
 // </Trauma>
 using Content.Server.Actions;
 using Content.Server.Inventory;
@@ -41,7 +38,6 @@ public sealed partial class PolymorphSystem : SharedPolymorphSystem // Trauma - 
     // <Trauma>
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private ISerializationManager _serialization = default!;
-    [Dependency] private BodySystem _body = default!;
     // </Trauma>
     [Dependency] private SharedMapSystem _map = default!;
     [Dependency] private IGameTiming _gameTiming = default!;
@@ -49,7 +45,7 @@ public sealed partial class PolymorphSystem : SharedPolymorphSystem // Trauma - 
     [Dependency] private AudioSystem _audio = default!;
     [Dependency] private SharedBuckleSystem _buckle = default!;
     [Dependency] private ContainerSystem _container = default!;
-    [Dependency] private DamageableSystem _damageable = default!;
+    // [Dependency] private DamageableSystem _damageable = default!; // Trauma - no longer used
     [Dependency] private MobStateSystem _mobState = default!;
     [Dependency] private MobThresholdSystem _mobThreshold = default!;
     [Dependency] private ServerInventorySystem _inventory = default!;
@@ -239,7 +235,7 @@ public sealed partial class PolymorphSystem : SharedPolymorphSystem // Trauma - 
                     return null;
             }
 
-            proto = entities.Pick(_random);
+            proto = entities.Pick(_random).Id;
         }
         var child = Spawn(proto, _transform.GetMapCoordinates(uid, targetTransformComp), rotation: _transform.GetWorldRotation(uid));
 
@@ -266,30 +262,19 @@ public sealed partial class PolymorphSystem : SharedPolymorphSystem // Trauma - 
             _container.Remove(uid, cont);
             _container.Insert(child, cont);
         }
-        // </Trauma>
 
+        if (configuration.TransferDamage)
+            _mobThreshold.TransferDamage(uid, child);
+        /*
         //Transfers all damage from the original to the new one
         if (configuration.TransferDamage &&
-            TryComp<DamageableComponent>(child, out var damageChild) &&
-            _mobThreshold.GetScaledDamage(uid, child, out var damage, out var organDamages) &&
+            TryComp<DamageableComponent>(child, out var damageParent) &&
+            _mobThreshold.GetScaledDamage(uid, child, out var damage) &&
             damage != null)
         {
-            // <Trauma> - update new bodys limb damage with old one
-            if (TryComp<BodyComponent>(child, out var childBody))
-            {
-                var organs = _body.GetOrgans((child, childBody));
-                var count = organs.Count();
-                foreach (var organ in organs)
-                {
-                    if (organ.Comp.Category is not {} category || organDamages == null || !organDamages.TryGetValue(category, out var organDamage))
-                        organDamage = damage / count;
-                    _damageable.SetDamage(organ.Owner, organDamage);
-                }
-
-            }
-            // </Trauma>
-            _damageable.SetDamage((child, damageChild), damage);
+            _damageable.SetDamage((child, damageParent), damage);
         }
+        </Trauma> */
 
         // DeltaV - Drop MindContainer entities on polymorph
         var beforePolymorphedEv = new BeforePolymorphedEvent();
@@ -297,38 +282,22 @@ public sealed partial class PolymorphSystem : SharedPolymorphSystem // Trauma - 
 
         if (configuration.Inventory == PolymorphInventoryChange.Transfer)
         {
-            // Goob edit start
-            if (TryComp(uid, out InventoryComponent? inventory1))
+            // <Trauma>
+            TransferInventoryBehavior(uid, child);
+            /*
+            _inventory.TransferEntityInventories(uid, child);
+            foreach (var hand in _hands.EnumerateHeld(uid))
             {
-                if (TryComp(child, out InventoryComponent? inventory2))
-                {
-                    _inventory.TransferEntityInventories((uid, inventory1), (child, inventory2), false);
-                    foreach (var hand in _hands.EnumerateHeld(uid))
-                    {
-                        _hands.TryDrop(uid, hand, checkActionBlocker: false);
-                        _hands.TryPickupAnyHand(child, hand);
-                    }
-                }
-                else
-                {
-                    if (_inventory.TryGetContainerSlotEnumerator((uid, inventory1), out var enumerator))
-                    {
-                        while (enumerator.MoveNext(out var slot))
-                        {
-                            _inventory.TryUnequip(uid, slot.ID, true, true);
-                        }
-                    }
-
-                    foreach (var held in _hands.EnumerateHeld(uid))
-                    {
-                        _hands.TryDrop(uid, held);
-                    }
-                }
+                _hands.TryDrop(uid, hand, checkActionBlocker: false);
+                _hands.TryPickupAnyHand(child, hand);
             }
-            // Goob edit end
+            </Trauma> */
         }
         else if (configuration.Inventory == PolymorphInventoryChange.Drop)
         {
+            // <Trauma>
+            DropInventoryBehavior(uid);
+            /*
             if (_inventory.TryGetContainerSlotEnumerator(uid, out var enumerator))
             {
                 while (enumerator.MoveNext(out var slot))
@@ -341,6 +310,7 @@ public sealed partial class PolymorphSystem : SharedPolymorphSystem // Trauma - 
             {
                 _hands.TryDrop(uid, held);
             }
+            </Trauma> */
         }
 
         if (configuration.TransferName && TryComp(uid, out MetaDataComponent? targetMeta))
@@ -462,39 +432,37 @@ public sealed partial class PolymorphSystem : SharedPolymorphSystem // Trauma - 
 
         component.Reverted = true;
 
+        // <Trauma>
+        if (component.Configuration.TransferDamage)
+            _mobThreshold.TransferDamage(uid, parent);
+        /*
         if (component.Configuration.TransferDamage &&
             TryComp<DamageableComponent>(parent, out var damageParent) &&
-            _mobThreshold.GetScaledDamage(uid, parent, out var damage, out var organDamages) &&
+            _mobThreshold.GetScaledDamage(uid, parent, out var damage) &&
             damage != null)
         {
-            // <Trauma> - update old bodys limb damage with reverted one
-            if (TryComp<BodyComponent>(parent, out var parentBody))
-            {
-                var organs = _body.GetOrgans((parent, parentBody));
-                var count = organs.Count();
-                foreach (var organ in organs)
-                {
-                    if (organ.Comp.Category is not {} category || organDamages == null || !organDamages.TryGetValue(category, out var organDamage))
-                        organDamage = damage / count;
-                    _damageable.SetDamage(organ.Owner, organDamage);
-                }
-
-            }
-            // </Trauma>
             _damageable.SetDamage((parent, damageParent), damage);
         }
+        </Trauma> */
 
         if (component.Configuration.Inventory == PolymorphInventoryChange.Transfer)
         {
+            // <Trauma>
+            TransferInventoryBehavior(uid, parent);
+            /*
             _inventory.TransferEntityInventories(uid, parent);
             foreach (var held in _hands.EnumerateHeld(uid))
             {
                 _hands.TryDrop(uid, held);
                 _hands.TryPickupAnyHand(parent, held, checkActionBlocker: false);
             }
+            </Trauma> */
         }
         else
         {
+            // <Trauma>
+            DropInventoryBehavior(uid);
+            /*
             if (_inventory.TryGetContainerSlotEnumerator(uid, out var enumerator))
             {
                 while (enumerator.MoveNext(out var slot))
@@ -507,6 +475,7 @@ public sealed partial class PolymorphSystem : SharedPolymorphSystem // Trauma - 
             {
                 _hands.TryDrop(uid, held);
             }
+            </Trauma> */
         }
 
         // <Trauma>

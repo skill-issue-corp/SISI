@@ -12,6 +12,7 @@ public sealed partial class ClientCurrencyManager : ICommonCurrencyManager, IEnt
 {
     [Dependency] private IEntityManager _ent = default!;
     [Dependency] private IPlayerManager _playMan = default!;
+    [Dependency] private IClientNetManager _net = default!; // SIS-Replay_fix // SIS-TODO: Порт фикса реплеев Травме
 
     private static int _cachedBalance = -1;
     public event Action? ClientBalanceChange;
@@ -42,7 +43,7 @@ public sealed partial class ClientCurrencyManager : ICommonCurrencyManager, IEnt
 
     private void OnStatusChanged(object? sender, SessionStatusEventArgs e)
     {
-        if (e.NewStatus != SessionStatus.InGame)
+        if (e.NewStatus != SessionStatus.InGame || e.Session != _playMan.LocalSession || !_net.IsConnected) // SIS-Replay_fix // SIS-TODO: Порт фикса реплеев Травме
             return;
 
         var ev = new PlayerBalanceRequestEvent();

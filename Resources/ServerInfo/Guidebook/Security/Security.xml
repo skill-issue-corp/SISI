@@ -12,20 +12,20 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
 <Document>
-# Служба безопасности
+# Служба Безопасности
 Обеспечение безопасности станции и экипажа - главная задача [color=#cb0000]Службы Безопасности[/color]. Они готовы к любой ситуации, и [color=#cb0000]Служба Безопасности[/color] всегда рядом, чтобы поддерживать порядок и контролировать толпу.
 
 Им противостоят [textlink="Агенты Синдиката" link="Traitors"], [textlink="Ядерные Оперативники" link="NuclearOperatives"], [textlink="Зомби" link="Zombies"] и непокорный персонал.
 
 ## Персонал
-Штат [color=#cb0000]Службы Безопасности[/color] состоит из курсантов службы безопасности, офицеров службы безопасности, детектива и бриг-медика. [color=#cb0000]Службой Безопасности[/color] руководят варден и глава службы безопасности.
+Штат [color=#cb0000]Службы Безопасности[/color] состоит из Кадетов СБ, Офицеров СБ, детектива и бриг-медика. [color=#cb0000]Службой Безопасности[/color] руководят варден и Глава СБ.
 
   <Box>
-    <GuideEntityEmbed Entity="ToyFigurineSecurity" Caption="Secoff"/>
-    <GuideEntityEmbed Entity="ToyFigurineDetective" Caption="Detective"/>
-    <GuideEntityEmbed Entity="ToyFigurineBrigmedic" Caption="Brigmedic"/>
-    <GuideEntityEmbed Entity="ToyFigurineWarden" Caption="Warden"/>
-    <GuideEntityEmbed Entity="ToyFigurineHeadOfSecurity" Caption="HoS"/>
+    <GuideEntityEmbed Entity="ToyFigurineSecurity" Caption="Офицер СБ"/>
+    <GuideEntityEmbed Entity="ToyFigurineDetective" Caption="Детектив"/>
+    <GuideEntityEmbed Entity="ToyFigurineBrigmedic" Caption="Бригмедик"/>
+    <GuideEntityEmbed Entity="ToyFigurineWarden" Caption="Смотритель"/>
+    <GuideEntityEmbed Entity="ToyFigurineHeadOfSecurity" Caption="ГСБ"/>
   </Box>
 
 ## Снаряжение
@@ -50,7 +50,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     <GuideEntityEmbed Entity="GrenadeFlashBang"/>
   </Box>
 
-## Летальное оружие
+## Летальное Оружие
 Если того потребует ситуация, [color=#cb0000]Служба Безопасности[/color] имеет доступ к лазерным винтовкам, дробовикам, пистолетам и автоматическим винтовкам, способным вести существенный огонь против любого, кто выступит против станции.
   <Box>
     <GuideEntityEmbed Entity="WeaponLaserCarbine"/>

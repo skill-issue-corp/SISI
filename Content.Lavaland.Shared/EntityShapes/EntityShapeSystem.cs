@@ -18,6 +18,8 @@ public sealed partial class EntityShapeSystem : EntitySystem
     [Dependency] private EntityQuery<ShapeSpawnerComponent> _spawnerQuery = default!;
     [Dependency] private EntityQuery<ShapeSpawnerCounterComponent> _counterQuery = default!;
 
+    [Dependency] private SharedTransformSystem _transform = default!; // SIS-Replay_fix // SIS-TODO: Порт фикса реплеев Травме
+
     public override void Initialize()
     {
         base.Initialize();
@@ -41,7 +43,7 @@ public sealed partial class EntityShapeSystem : EntitySystem
 
             if (counterComp.Counter == counterComp.MaxCounter)
             {
-                PredictedQueueDel(uid);
+                QueueDel(uid);
                 continue;
             }
 
@@ -71,7 +73,7 @@ public sealed partial class EntityShapeSystem : EntitySystem
         spawned = new List<EntityUid>();
 
         // dont troll spawn menu
-        if (!coords.IsValid(EntityManager))
+        if (!coords.IsValid(EntityManager) || _transform.GetMapId(coords) == MapId.Nullspace) // SIS-Replay_fix // SIS-TODO: Порт фикса реплеев Травме
             return;
 
         var result = shape.GetShape(GetRandom(coords.EntityId), ProtoMan);

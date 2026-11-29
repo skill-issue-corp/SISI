@@ -4,7 +4,7 @@ using Content.Shared.Dataset;
 using Robust.Shared.Random;
 // </inky>
 using System.Linq;
-using Content.Client.GameTicking.Managers;
+using Content.Client.GameTicking;
 using Content.Shared.GameTicking;
 using Content.Shared.Roles;
 using Robust.Client.ResourceManagement;
@@ -14,8 +14,9 @@ namespace Content.Trauma.Client.RoundEndCredits;
 [GenerateTypedNameReferences]
 public sealed partial class EndRoundCreditsControl : ScrollContainer
 {
-    [Dependency] private IEntitySystemManager _entitySystem = default!;
-    private readonly ClientGameTicker _gameTicker;
+    [Dependency] private IEntityManager _ent = default!;
+    private ClientGameTicker _ticker;
+
     // <inky>
     [Dependency] private IRobustRandom _gamba = default!;
     // </inky>
@@ -39,15 +40,14 @@ public sealed partial class EndRoundCreditsControl : ScrollContainer
     {
         RobustXamlLoader.Load(this);
         IoCManager.InjectDependencies(this);
-        _gameTicker = _entitySystem.GetEntitySystem<ClientGameTicker>();
+        _ticker = _ent.System<ClientGameTicker>();
     }
 
     public void Populate(RoundEndMessageEvent message, IResourceCache cache, IPrototypeManager proto, string shoutout, bool debug = false)
     {
+        var stationName = "Неизвестная станция"; // SIS-TODO: Анхаркод локали
 
-        var stationName = "Unknown";
-
-        foreach (var (_, name) in _gameTicker.StationNames)
+        foreach (var (_, name) in _ticker.StationNames)
         {
             stationName = name;
             break;
@@ -165,7 +165,7 @@ public sealed partial class EndRoundCreditsControl : ScrollContainer
         var text = new Label
         {
             Name = playerInfo.PlayerICName,
-            Text = fullInfo ? Loc.GetString("round-end-credits-trauma-player-name-role", ("name", playerInfo.PlayerICName ?? "Unknown"), ("role", role), ("player", playerInfo.PlayerOOCName)) : playerInfo.PlayerICName,
+            Text = fullInfo ? Loc.GetString("round-end-credits-trauma-player-name-role", ("name", playerInfo.PlayerICName ?? "Неизвестно"), ("role", role), ("player", playerInfo.PlayerOOCName)) : playerInfo.PlayerICName, // SIS-TODO: Анхаркод локали
             Align = Label.AlignMode.Center,
             FontOverride = font,
             FontColorOverride = color,
@@ -339,7 +339,7 @@ public sealed partial class EndRoundCreditsControl : ScrollContainer
                 box.AddChild(new Label
                 {
                     FontOverride = font,
-                    Text = Loc.GetString("round-end-credits-trauma-lastwords", ("words", player.LastWords), ("player", player.PlayerICName ?? "Unknown")),
+                    Text = Loc.GetString("round-end-credits-trauma-lastwords", ("words", player.LastWords), ("player", player.PlayerICName ?? "Неизвестно")), // SIS-TODO: Анхаркод локали
                     Align = Label.AlignMode.Center,
                 });
             }

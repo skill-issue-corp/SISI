@@ -1,23 +1,14 @@
-ent-PartBase = { ent-BaseItem }
-    .desc = { ent-BaseItem.desc }
+ent-PartBase = { ent-MaterialBase }
+    .desc = { ent-MaterialBase.desc }
+
 ent-PartRodMetal = металлический стержень
-    .suffix = Полный
     .desc = { ent-PartBase.desc }
+    .suffix = Полностью заполнено
+
 ent-PartRodMetal10 = металлический стержень
+    .desc = { ent-PartRodMetal.desc }
     .suffix = 10
-    .desc = { ent-PartRodMetal.desc }
+
 ent-PartRodMetal1 = металлический стержень
-    .suffix = Один
     .desc = { ent-PartRodMetal.desc }
-ent-PartRodMetalLingering0 = { ent-PartRodMetal }
-    .suffix = Не исчезают закончившись, 0
-    .desc = { ent-PartRodMetal.desc }
-ent-FloorTileItemSteelLingering0 = { ent-FloorTileItemSteel }
-    .suffix = Не исчезают закончившись, 0
-    .desc = { ent-FloorTileItemSteel.desc }
-ent-FloorTileItemWhiteLingering0 = { ent-FloorTileItemWhite }
-    .suffix = Не исчезают закончившись, 0
-    .desc = { ent-FloorTileItemWhite.desc }
-ent-FloorTileItemDarkLingering0 = { ent-FloorTileItemDark }
-    .suffix = Не исчезают закончившись, 0
-    .desc = { ent-FloorTileItemDark.desc }
+    .suffix = Один предмет
