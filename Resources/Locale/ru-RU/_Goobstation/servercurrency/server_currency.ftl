@@ -6,8 +6,10 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Trauma - changed all Goob Coin to Evil Coin // inky - no
-server-currency-name-singular = Монета Инки
-server-currency-name-plural = Монеты Инки
+# SIS-Start
+server-currency-name-singular = СИСИ Коин
+server-currency-name-plural = СИСИ Коины
+# SIS-End
 
 ## Commands
 
@@ -66,19 +68,22 @@ gs-balanceui-shop-token-label = Токены
 gs-balanceui-shop-tittle-label = Титулы
 
 gs-balanceui-shop-buy-token-antag = Купить Токен Антага - {$price} { $price ->
-    [one] Монета Инки
-    [few] Монеты Инки
-   *[other] Монет Инки
+    [one] Коин Инки
+    [few] Коина Инки
+    [many] Коинов Инки
+   *[other] Коина Инки
 }
 gs-balanceui-shop-buy-token-admin-abuse = Купить Токен Админского Произвола - {$price} { $price ->
-    [one] Монета Инки
-    [few] Монеты Инки
-   *[other] Монет Инки
+    [one] Коин Инки
+    [few] Коина Инки
+    [many] Коинов Инки
+   *[other] Коина Инки
 }
 gs-balanceui-shop-buy-token-hat = Купить Токен Шляпы - {$price} { $price ->
-    [one] Монета Инки
-    [few] Монеты Инки
-   *[other] Монет Инки
+    [one] Коин Инки
+    [few] Коина Инки
+    [many] Коинов Инки
+   *[other] Коина Инки
 }
 
 gs-balanceui-shop-token-antag = Токен Антага Высокого Уровня

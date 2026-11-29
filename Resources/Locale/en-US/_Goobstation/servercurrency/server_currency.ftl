@@ -6,8 +6,10 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Trauma - changed all Goob Coin to Evil Coin // inky - no
-server-currency-name-singular = Inky Coin
-server-currency-name-plural = Inky Coins
+# SIS-Start
+server-currency-name-singular = SISI Coin
+server-currency-name-plural = SISI Coins
+# SIS-Start
 
 ## Commands
 

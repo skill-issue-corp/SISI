@@ -1,27 +1,32 @@
 trauma-balanceui-shop-buy-minor-roundstart-token-antag = Купить Токен Малого Антага на Начало Раунда - {$price} { $price ->
-    [one] Злая Монета
-    [few] Злые Монеты
-   *[other] Злых Монет
+    [one] Злой Коин
+    [few] Злых Коина
+    [many] Злых Коинов
+   *[other] Злого Коина
 }
 trauma-balanceui-shop-buy-major-roundstart-token-antag = Купить Токен Крупного Антага на Начало Раунда - {$price} { $price ->
-    [one] Злая Монета
-    [few] Злые Монеты
-   *[other] Злых Монет
+    [one] Злой Коин
+    [few] Злых Коина
+    [many] Злых Коинов
+   *[other] Злого Коина
 }
 trauma-balanceui-shop-buy-minor-midround-token-antag = Купить Токен Малого Антага на Середину Раунда - {$price} { $price ->
-    [one] Злая Монета
-    [few] Злые Монеты
-   *[other] Злых Монет
+    [one] Злой Коин
+    [few] Злых Коина
+    [many] Злых Коинов
+   *[other] Злого Коина
 }
 trauma-balanceui-shop-buy-major-midround-token-antag = Купить Токен Крупного Антага на Середину Раунда - {$price} { $price ->
-    [one] Злая Монета
-    [few] Злые Монеты
-   *[other] Злых Монет
+    [one] Злой Коин
+    [few] Злых Коина
+    [many] Злых Коинов
+   *[other] Злого Коина
 }
 trauma-balanceui-shop-buy-wizard-token-antag = Купить Токен Антага-Волшебника - {$price} { $price ->
-    [one] Злая Монета
-    [few] Злые Монеты
-   *[other] Злых Монет
+    [one] Злой Коин
+    [few] Злых Коина
+    [many] Злых Коинов
+   *[other] Злого Коина
 }
 
 trauma-balanceui-shop-minor-roundstart-token-antag = Токен Малого Антага на Начало Раунда
