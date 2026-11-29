@@ -3,7 +3,7 @@ ent-BookBase = книга
 
 ent-BaseGuidebook = { ent-BaseItem }
     .desc = { ent-BaseItem.desc }
-    .suffix = справочник
+    .suffix = руководство
 
 ent-BookSpaceEncyclopedia = космическая энциклопедия
     .desc = Энциклопедия, в которой собраны все знания. Автор неизвестен.
@@ -23,8 +23,8 @@ ent-BookLeafLoversSecret = секрет любителя листьев
 ent-BookEngineersHandbook = справочник инженера
     .desc = Справочник по инженерному делу, составленный NanoTrasen.
 
-ent-BookScientistsGuidebook = справочник учёного
-    .desc = Справочник по науке, составленный NanoTrasen.
+ent-BookScientistsGuidebook = руководство учёного
+    .desc = Руководство по науке, составленное NanoTrasen.
 
 ent-BookSecurity = безопасность 101
     .desc = Книга о службе безопасности, составленная NanoTrasen. Заляпана кровью. Похоже, её чаще использовали как оружие, чем читали.

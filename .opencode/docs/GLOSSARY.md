@@ -44,6 +44,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | ghoul | гуль |
 | greytider | грейтайдер |
 | grounding rod | заземляющий стержень |
+| guidebook | руководство |
 | hardsuit | скафандр |
 | head revolutionary | глава революции |
 | hitscan | хитскан |

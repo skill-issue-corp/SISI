@@ -12867,7 +12867,7 @@ Entries:
   - type: Tweak
     message: Время действия кражи шпиона дольше в зависимости от сложности награды.
   - type: Tweak
-    message: Обновлён гайдбук шпиона.
+    message: Обновлено руководство шпиона.
   id: 1415
   time: '2026-08-09T12:30:08.0000000+00:00'
   url: https://github.com/Trauma-Station/Trauma-Station/pull/4006
