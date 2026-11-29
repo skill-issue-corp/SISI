@@ -4,8 +4,8 @@ ent-CrateVendingMachineRestockEngineeringFilled = ящик пополнения 
 ent-CrateVendingMachineRestockMedicalFilled = ящик пополнения «НаноМед»
     .desc = Содержит коробку пополнения, совместимую с «НаноМед» и «НаноМедПлюс».
 
-ent-CrateVendingMachineRestockChemVendFilled = ящик пополнения «ХимоМата»
-    .desc = Содержит коробку пополнения для «ХимоМата».
+ent-CrateVendingMachineRestockChemVendFilled = ящик пополнения «ХимкоМата»
+    .desc = Содержит коробку пополнения для «ХимкоМата».
 
 ent-CrateVendingMachineRestockNutriMaxFilled = ящик пополнения «НутриМакс»
     .desc = Содержит коробку пополнения для торгового автомата «НутриМакс».

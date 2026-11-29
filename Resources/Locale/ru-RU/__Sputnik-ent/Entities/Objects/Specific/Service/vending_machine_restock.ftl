@@ -76,5 +76,5 @@ ent-VendingMachineRestockRobotics = коробка пополнения «Роб
 ent-VendingMachineRestockHappyHonk = коробка пополнения «Хэппи Хонк»
     .desc = Вставьте эту полную веселья коробку в отсек пополнения Раздатчика «Хэппи Хонк».
 
-ent-VendingMachineRestockChemVend = коробка пополнения «ХимоМата»
+ent-VendingMachineRestockChemVend = коробка пополнения «ХимкоМата»
     .desc = Коробка с химикатами, покрытая угрожающими ромбами NFPA. Для начала загрузите в «ХимоМат».
