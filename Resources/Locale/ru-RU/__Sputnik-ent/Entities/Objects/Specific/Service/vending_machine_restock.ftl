@@ -7,8 +7,8 @@ ent-VendingMachineRestockBooze = коробка пополнения «Бухл�
 ent-VendingMachineRestockChang = коробка пополнения «Мистера Чанга»
     .desc = Коробка сплошь в белых этикетках с крупными красными Китайскими иероглифами. Готова к загрузке в ближайший автомат «Мистер Чанг».
 
-ent-VendingMachineRestockChefvend = коробка пополнения «ШефВенда»
-    .desc = Пополните «ШефВенд». Только больше не разбивайте яйца.
+ent-VendingMachineRestockChefvend = коробка пополнения «ШефМата»
+    .desc = Пополните «ШефМат». Только больше не разбивайте яйца.
 
 ent-VendingMachineRestockCondimentStation = коробка пополнения станции приправ
     .desc = Пополните станцию приправ. М-м-м, холодный соус.
@@ -28,7 +28,7 @@ ent-VendingMachineRestockDiscountDans = коробка пополнения «Д
 ent-VendingMachineRestockDonut = коробка пополнения «Робастных Пончиков»
     .desc = Коробка полна жареных колец из теста для пополнения торгового автомата. Использовать только по инструкции ООО «Робаст Индастриз».
 
-ent-VendingMachineRestockEngineering = коробка пополнения «ИнжиВенда»
+ent-VendingMachineRestockEngineering = коробка пополнения «ИнжеМата»
     .desc = Только для сертифицированных специалистов.
 
 ent-VendingMachineRestockGames = коробка пополнения «Хорошего Чистого Веселья»
@@ -76,5 +76,5 @@ ent-VendingMachineRestockRobotics = коробка пополнения «Роб
 ent-VendingMachineRestockHappyHonk = коробка пополнения «Хэппи Хонк»
     .desc = Вставьте эту полную веселья коробку в отсек пополнения Раздатчика «Хэппи Хонк».
 
-ent-VendingMachineRestockChemVend = коробка пополнения «ХимВенда»
-    .desc = Коробка с химикатами, покрытая угрожающими ромбами NFPA. Для начала загрузите в «ХимВенд».
+ent-VendingMachineRestockChemVend = коробка пополнения «ХимоМата»
+    .desc = Коробка с химикатами, покрытая угрожающими ромбами NFPA. Для начала загрузите в «ХимоМат».

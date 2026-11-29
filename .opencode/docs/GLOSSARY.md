@@ -94,6 +94,8 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | token | токен |
 | uplink | аплинк |
 | valid | валид |
+| -Vend (vending machine names) | -Мат |
+| Vendomat | Вендомат |
 | voiceless dead | безмолвный мертвец |
 | warp (teleportation) | телепорт |
 | waste network | сеть отходов |

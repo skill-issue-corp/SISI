@@ -6,8 +6,8 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-advertisement-magivend-1 = Колдуйте как полагается с МагиВендом!
-advertisement-magivend-2 = Станьте сами себе Гудини! Воспользуйтесь МагиВендом!
+advertisement-magivend-1 = Колдуйте как полагается с МагиМатом!
+advertisement-magivend-2 = Станьте сами себе Гудини! Воспользуйтесь МагиМатом!
 advertisement-magivend-3 = АФЖДФЫЖ
 advertisement-magivend-4 = ФЫВЖДФЫВЖ
 advertisement-magivend-5 = >МОЁ ЛИЦО
