@@ -46,7 +46,7 @@ ent-RandomHumanoidVisitorTechnicalAssistant = роль призрака: при�
 ent-RandomHumanoidVisitorEngineer = роль призрака: прибывший инженер
     .desc = { "" }
 
-ent-RandomHumanoidVisitorMedicalIntern = роль призрака: прибывший медицинский интерн
+ent-RandomHumanoidVisitorMedicalIntern = роль призрака: прибывший интерн
     .desc = { "" }
 
 ent-RandomHumanoidVisitorMedicalDoctor = роль призрака: прибывший врач

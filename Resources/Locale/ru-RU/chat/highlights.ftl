@@ -25,7 +25,7 @@ highlights-technicalassistant = Технический Ассистент, Те�
 # Medical
 highlights-chemist = Химик, Химия, "Хим", Медотсек, Медицинский, "Мед"
 highlights-medicaldoctor = Врач, Доктор, "Док", Медотсек, Медицинский, "Мед"
-highlights-medicalintern = Медицинский Интерн, Интерн, Медотсек, Медицинский, "Мед"
+highlights-medicalintern = Интерн, Медотсек, Медицинский, "Мед"
 highlights-paramedic = Парамедик, "Парамед", "Медик", Медотсек, Медицинский, "Мед"
 
 # Science

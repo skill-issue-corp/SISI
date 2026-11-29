@@ -16,7 +16,7 @@ ent-PassengerPDA = КПК пассажира
 ent-TechnicalAssistantPDA = КПК технического ассистента
     .desc = Почему он не жёлтый?
 
-ent-MedicalInternPDA = КПК медицинского интерна
+ent-MedicalInternPDA = КПК интерна
     .desc = Почему он не белый?
 
 ent-SecurityCadetPDA = КПК курсанта службы безопасности

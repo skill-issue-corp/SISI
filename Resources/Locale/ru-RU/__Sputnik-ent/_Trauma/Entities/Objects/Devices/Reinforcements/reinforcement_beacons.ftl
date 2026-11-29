@@ -63,7 +63,7 @@ ent-ReinforcementBeaconPsychologist = { ent-BaseReinforcementBeacon }
 
 ent-ReinforcementBeaconMedicalIntern = { ent-BaseReinforcementBeacon }
     .desc = { ent-BaseReinforcementBeacon.desc }
-    .suffix = Медицинский Интерн
+    .suffix = Интерн
 
 ent-ReinforcementBeaconSci = { ent-BaseReinforcementBeacon }
     .desc = { ent-BaseReinforcementBeacon.desc }

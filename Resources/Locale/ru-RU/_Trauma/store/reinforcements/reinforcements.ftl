@@ -48,8 +48,8 @@ reinforcement-virologist-desc = Нанять вирусолога, чтобы о
 reinforcement-psychologist-name = Нанять Психолога
 reinforcement-psychologist-desc = Нанять психолога, чтобы он помогал экипажу сохранить рассудок в тяжёлых ситуациях. Прибудет не раньше чем через три минуты.
 
-reinforcement-medical-intern-name = Нанять Медицинского Интерна
-reinforcement-medical-intern-desc = Нанять медицинского интерна, чтобы он помогал врачам и учился на практике. Прибудет не раньше чем через три минуты.
+reinforcement-medical-intern-name = Нанять Интерна
+reinforcement-medical-intern-desc = Нанять интерна, чтобы он помогал врачам и учился на практике. Прибудет не раньше чем через три минуты.
 
 reinforcement-scientist-name = Нанять Учёного
 reinforcement-scientist-desc = Нанять учёного для проведения опасных экспериментов и развития науки на станции. Прибудет не раньше чем через три минуты.

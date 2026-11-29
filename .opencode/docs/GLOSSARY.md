@@ -217,6 +217,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | mansus link | связь мансуса |
 | maroon (objective) | не дать покинуть станцию |
 | medbay / med bay | медотсек / медбей |
+| medical intern | интерн |
 | midround | мидраунд |
 | mime malaise | мимическая апатия |
 | minebot | майнбот |

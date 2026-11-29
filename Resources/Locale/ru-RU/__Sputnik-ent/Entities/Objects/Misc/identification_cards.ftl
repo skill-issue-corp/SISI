@@ -7,7 +7,7 @@ ent-PassengerIDCard = ID-карта ассистента
 ent-TechnicalAssistantIDCard = ID-карта технического ассистента
     .desc = { ent-PassengerIDCard.desc }
 
-ent-MedicalInternIDCard = ID-карта медицинского интерна
+ent-MedicalInternIDCard = ID-карта интерна
     .desc = { ent-PassengerIDCard.desc }
 
 ent-ResearchAssistantIDCard = ID-карта научного ассистента

@@ -26,7 +26,7 @@ ent-SpawnPointPassenger = пассажир
 ent-SpawnPointTechnicalAssistant = технический ассистент
     .desc = { ent-SpawnPointJobBase.desc }
 
-ent-SpawnPointMedicalIntern = медицинский интерн
+ent-SpawnPointMedicalIntern = интерн
     .desc = { ent-SpawnPointJobBase.desc }
 
 ent-SpawnPointSecurityCadet = кадет СБ

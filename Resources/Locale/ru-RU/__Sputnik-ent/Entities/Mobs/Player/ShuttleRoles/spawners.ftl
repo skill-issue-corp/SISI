@@ -64,7 +64,7 @@ ent-VisitingMedicalSpawner = точка спавна посетителя из �
 ent-VisitorChemistSpawner = точка спавна прибывшего химика
     .desc = { ent-MarkerBase.desc }
 
-ent-VisitorMedicalInternSpawner = точка спавна прибывшего медицинского интерна
+ent-VisitorMedicalInternSpawner = точка спавна прибывшего интерна
     .desc = { ent-MarkerBase.desc }
 
 ent-VisitorMedicalDoctorSpawner = точка спавна прибывшего врача

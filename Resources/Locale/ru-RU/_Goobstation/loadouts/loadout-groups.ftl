@@ -24,9 +24,9 @@ loadout-group-medical-doctor-envirosuit = Врача: экокостюм
 loadout-group-medical-doctor-envirogloves = Врача: экоперчатки
 
 # Medical Intern
-loadout-group-medical-intern-envirohelm = Медицинского Интерна: экошлем
-loadout-group-medical-intern-envirosuit = Медицинского Интерна: экокостюм
-loadout-group-medical-intern-envirogloves = Медицинского Интерна: экоперчатки
+loadout-group-medical-intern-envirohelm = Интерна: экошлем
+loadout-group-medical-intern-envirosuit = Интерна: экокостюм
+loadout-group-medical-intern-envirogloves = Интерна: экоперчатки
 
 # Paramedic
 loadout-group-paramedic-envirohelm = Парамедика: экошлем

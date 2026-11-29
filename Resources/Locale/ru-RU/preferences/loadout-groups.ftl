@@ -193,7 +193,7 @@ loadout-group-medical-doctor-backpack = Рюкзак Врача
 loadout-group-medical-doctor-shoes = Обувь Врача
 loadout-group-medical-doctor-id = ID-карта Врача
 
-loadout-group-medical-intern-jumpsuit = Комбинезон Медицинского интерна
+loadout-group-medical-intern-jumpsuit = Комбинезон интерна
 
 loadout-group-chemist-jumpsuit = Комбинезон Химика
 loadout-group-chemist-outerclothing = Верхняя одежда Химика
