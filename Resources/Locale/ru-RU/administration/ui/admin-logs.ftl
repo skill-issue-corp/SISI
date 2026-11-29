@@ -24,7 +24,7 @@ admin-logs-select-none = Ни одного
 
 # Players
 admin-logs-search-players-placeholder = Поиск Игроков (ИЛИ)
-admin-logs-include-non-player = Включить Объекты без игроков
+admin-logs-include-non-player = Включая не-игроков
 
 # Logs
 admin-logs-search-logs-placeholder = Поиск по Логам
