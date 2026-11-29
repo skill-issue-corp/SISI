@@ -10,7 +10,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 admin-player-actions-reason = Причина
-admin-player-actions-logs = Журнал игрока
+admin-player-actions-logs = Логи игрока
 admin-player-actions-notes = Примечания
 admin-player-actions-kick = Кикнуть
 admin-player-actions-ban = Забанить

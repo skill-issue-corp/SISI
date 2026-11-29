@@ -217,6 +217,7 @@ For weapon names, translate generic descriptions and weapon types (`double-barre
 | lavaland | лаваленд |
 | lesser form | форма обезьяны |
 | ling | линг |
+| log | логи |
 | loneop / lone op | лон / лон оп |
 | lord singuloth | лорд сингулот |
 | lunarmind | лунный разум |

@@ -178,9 +178,9 @@ nano-chat-cancel = Отмена
 nano-chat-create = Создать
 
 # LogProbe additions
-log-probe-scan-nanochat = Журналы НаноЧата карты {$card} считаны
-log-probe-header-access = Сканер Журнала Доступа
-log-probe-header-nanochat = Сканер Журнала НаноЧата
+log-probe-scan-nanochat = Логи НаноЧата карты {$card} считаны
+log-probe-header-access = Сканер Логов Доступа
+log-probe-header-nanochat = Сканер Логов НаноЧата
 log-probe-label-message = Сообщение
 log-probe-card-number = Карта: {$number}
 log-probe-recipients = Получателей: {$count}

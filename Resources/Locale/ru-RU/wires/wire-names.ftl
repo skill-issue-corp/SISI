@@ -93,4 +93,4 @@ wire-name-bomb-boom = БУМ
 wire-name-bomb-bolt = БЛОК
 wire-name-speech = ДИН
 wire-name-listen = МИК
-wire-name-log = ЖУРН
+wire-name-log = ЛОГИ

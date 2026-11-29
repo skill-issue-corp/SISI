@@ -32,14 +32,14 @@ net-probe-label-address = Адрес
 net-probe-label-frequency = Частота
 net-probe-label-network = Сеть
 
-log-probe-program-name = ЖурналДоступа
-log-probe-scan = Журналы загружены с {$device}!
+log-probe-program-name = ЛогСканер
+log-probe-scan = Логи загружены с {$device}!
 log-probe-label-time = Время
 log-probe-label-accessor = Вошёл
 log-probe-label-number = #
-log-probe-print-button = Распечатать Журналы
+log-probe-print-button = Распечатать Логи
 log-probe-printout-device = Просканированное Устройство: {$name}
-log-probe-printout-header = Последние записи:
+log-probe-printout-header = Последние логи:
 log-probe-printout-entry = #{$number} / {$time} / {$accessor}
 
 astro-nav-program-name = АстроНав
