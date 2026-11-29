@@ -5,5 +5,5 @@
 #
 # SPDX-License-Identifier: MIT
 
-extended-title = Продлённая смена
+extended-title = Расширенный
 extended-description = Спокойная смена. Нужно вмешательство администрации.
