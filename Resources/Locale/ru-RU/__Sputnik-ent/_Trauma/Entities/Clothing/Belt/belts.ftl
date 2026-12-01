@@ -17,7 +17,7 @@ ent-BaseSheathCounterAttackStrong = { ent-BaseSheathCounterAttackWeak }
     .desc = { ent-BaseSheathCounterAttackWeak.desc }
 
 ent-ClothingBeltSheathKatana = ножны для катаны
-    .desc = Ножны для офицерского клинка.
+    .desc = Ножны для корпоративного самурая. Надевая их, ты принимаешь путь: бой только лицом к лицу, никакого огнестрела. Только честь, слава и Корпоративный Закон.
 
 ent-ClothingBeltSheathKatanaFilled = { ent-ClothingBeltSheathKatana }
     .desc = { ent-ClothingBeltSheathKatana.desc }
