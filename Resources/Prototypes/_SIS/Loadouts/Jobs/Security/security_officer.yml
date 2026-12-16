@@ -1,0 +1,4 @@
+- type: loadout
+  id: SecurityKatanaLoadout
+  equipment:
+    belt: ClothingBeltSheathKatanaFilled

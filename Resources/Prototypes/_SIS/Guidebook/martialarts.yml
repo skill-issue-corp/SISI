@@ -1,0 +1,5 @@
+- type: guideEntry
+  id: Dodge
+  name: guide-entry-dodge
+  text: "/ServerInfo/_SIS/Guidebook/MartialArts/Dodge.xml"
+  priority: 1
