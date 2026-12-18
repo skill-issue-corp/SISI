@@ -438,7 +438,7 @@
     startAudio:
       path: /Audio/_SIS/Announcements/aliens.ogg # SIS
     earliestStart: 20
-    minimumPlayers: 15
+    minimumPlayers: 6 # SIS
     weight: 7 # Trauma - was 5
     duration: 5
     maxDuration: 20
@@ -459,7 +459,7 @@
     startAudio:
       path: /Audio/_SIS/Announcements/attention.ogg # SIS
     earliestStart: 20
-    minimumPlayers: 15
+    minimumPlayers: 6 # SIS
     weight: 5
     duration: 5
     maxDuration: 20
@@ -482,7 +482,7 @@
     startAudio:
       path: /Audio/_SIS/Announcements/aliens.ogg # SIS
     earliestStart: 20
-    minimumPlayers: 15
+    minimumPlayers: 6 # SIS
     weight: 5
     duration: 5
     maxDuration: 20
@@ -501,7 +501,7 @@
     startAudio:
       path: /Audio/_SIS/Announcements/attention.ogg # SIS
     earliestStart: 20
-    minimumPlayers: 20
+    minimumPlayers: 6 # SIS
     weight: 1.5
     duration: 5
     maxDuration: 20
