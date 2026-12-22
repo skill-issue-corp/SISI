@@ -23,6 +23,16 @@
   - type: LoadMapRule
     gridPath: /Maps/_SIS/Shuttles/AdminSpawn/ERT-HECU.yml
 
+- type: entity
+  parent: SpawnHECU
+  id: SpawnHECURoundEnd
+  components:
+  - type: RoundEndRule
+  - type: AlertLevelInterceptionRule
+    alertLevel: Gamma
+    overrideAlert: true
+    locked: true
+
 # CBURN
 
 - type: entity
