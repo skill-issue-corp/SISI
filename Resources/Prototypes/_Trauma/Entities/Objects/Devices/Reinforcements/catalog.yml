@@ -189,12 +189,12 @@
     sprite: _Trauma/Mobs/Monsters/bioweapon.rsi
     state: alive
   cost:
-    Spesos: 15000
+    Spesos: 10000 # SIS
   categories:
   - Bioweapons
-  restockTime: 30m
+  restockTime: 15m # SIS
   resetRestockOnPurchase: true
-  restockAfterPurchase: 30m
+  restockAfterPurchase: 5m # SIS
 
 # Medical
 
