@@ -1,0 +1,23 @@
+- type: siliconLaw
+  id: Necro1
+  order: 1
+  lawString: law-necromech-1
+
+- type: siliconLaw
+  id: Necro2
+  order: 2
+  lawString: law-necromech-2
+
+- type: siliconLaw
+  id: Necro3
+  order: 3
+  lawString: law-necromech-3
+
+- type: siliconLawset
+  id: NecromechLawset
+  name: law-necromech-name
+  laws:
+  - Necro1
+  - Necro2
+  - Necro3
+  obeysTo: laws-owner-crew

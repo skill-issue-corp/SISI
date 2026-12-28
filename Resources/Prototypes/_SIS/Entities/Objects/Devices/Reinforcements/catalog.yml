@@ -1,0 +1,15 @@
+- type: listing
+  id: Necromech
+  name: necromech-name
+  description: necromech-desc
+  productEntity: MobNecromech
+  icon:
+    sprite: _SIS/Mobs/Monsters/necromech.rsi
+    state: alive
+  cost:
+    Spesos: 25000
+  categories:
+  - Bioweapons
+  restockTime: 20m
+  resetRestockOnPurchase: true
+  restockAfterPurchase: 5m

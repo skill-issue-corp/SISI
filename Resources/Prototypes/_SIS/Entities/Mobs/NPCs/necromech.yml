@@ -1,0 +1,135 @@
+- type: entity
+  parent: [ AppearanceBioweapon, BaseMobAnimal, SimpleMobBase, MobNightVision ]
+  id: MobNecromech
+  description: A modern prototype of bioweapon, purchased by NanoTrasen from the Earth government. The prototype’s low strength is compensated for by its high mobility, built‑in automatic weaponry, and weak artificial intelligence, which allows the prototype to understand orders in ordinary language. This prototype is programmed to serve the security department.
+  name: Necromech
+  components:
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 4
+    baseSprintSpeed: 6
+  - type: Sprite
+    sprite: _SIS/Mobs/Monsters/necromech.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: alive
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: FootstepThud
+  - type: Physics
+    bodyType: KinematicController
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.40
+        density: 100
+        mask:
+          - MobMask
+        layer:
+          - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      150: Dead
+  - type: Gun
+    minAngle: 24
+    maxAngle: 30
+    angleIncrease: 3
+    angleDecay: 16
+    fireRate: 12
+    selectedMode: FullAuto
+    availableModes:
+      - FullAuto
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/lmg.ogg
+    soundEmpty:
+      path: /Audio/Weapons/Guns/Empty/lmg_empty.ogg
+  - type: BasicEntityAmmoProvider
+    proto: BulletLightRifle
+    capacity: 9999
+    count: 9999
+  - type: StaticPrice
+    price: 3000
+  - type: Bloodstream
+    bloodReferenceSolution:
+      reagents:
+      - ReagentId: AdvancedMutationToxin
+        Quantity: 300
+    bleedReductionAmount: 30
+  - type: Prying
+    speedModifier: 15
+    pryPowered: true
+    useSound: /Audio/Machines/airlock_creaking.ogg
+  - type: LanguageSpeaker
+    speaks:
+    - Miltech
+    understands:
+    - Miltech
+    - TauCetiBasic
+  - type: Stamina
+    baseCritThreshold: 9999
+  - type: FlashImmunity
+  - type: GhostRole
+    name: ghost-role-information-necromech-name
+    description: ghost-role-information-necromech-desc
+    rules: ghost-role-information-necromech-rules
+    mindRoles:
+    - MindRoleSiliconBrain
+    raffle:
+      settings: short
+  - type: GhostTakeoverAvailable
+  - type: NoSlip
+  - type: Explosive
+    explosionType: Default
+    maxIntensity: 10
+    intensitySlope: 3
+    totalIntensity: 120
+    canCreateVacuum: false
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:TriggerBehavior
+  - type: TimerTrigger
+    keysIn:
+    - trigger
+    delay: 2
+    initialBeepDelay: 0
+    beepSound: /Audio/Machines/Nuke/general_beep.ogg
+  - type: ExplodeOnTrigger
+    keysIn:
+    - timer
+  - type: Targeting
+  - type: Tag
+    tags:
+    - DoorBumpOpener
+    - FootstepSound
+  - type: Puller
+    needsHands: false
+  - type: HTN
+    rootTask:
+      task: IdleCompound
+  - type: Climbing
+  - type: UserInterface
+    interfaces:
+      enum.SiliconLawsUiKey.Key:
+        type: SiliconLawBoundUserInterface
+        requireInputValidation: false
+  - type: SiliconLawBound
+  - type: SiliconLawProvider
+    laws: NecromechLawset
+  - type: ActionGrant
+    actions:
+    - ActionViewLaws
+  - type: NpcFactionMember
+    factions:
+    - Passive
